@@ -1,0 +1,102 @@
+/**
+ * Family Meals — Google Apps Script backend.
+ * Paste into Extensions > Apps Script on a new Google Sheet.
+ * Set Script Property FAMILY_KEY (Project Settings > Script properties),
+ * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
+ *
+ * Sheets created automatically:
+ *   Log   — one row per person, day and meal slot (Ate / Swapped / Skipped)
+ *   Ticks — shared check-offs for the grocery list and prep sessions
+ */
+const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'updated'];
+const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
+
+function doGet(e) {
+  const p = (e && e.parameter) || {};
+  if (!okKey_(p.key)) return out_({ ok: false, error: 'bad_key' });
+  return out_(state_());
+}
+
+function doPost(e) {
+  let b;
+  try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
+  if (!okKey_(b.key)) return out_({ ok: false, error: 'bad_key' });
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    if (b.action === 'log') {
+      const id = [b.person, b.date, b.slot].join('|');
+      upsert_('Log', LOG_H, id, b.status ? {
+        id: id, date: b.date, person: b.person, slot: b.slot, status: b.status,
+        kcal: num_(b.kcal), protein: num_(b.protein), fat: num_(b.fat), carbs: num_(b.carbs)
+      } : null);
+    } else if (b.action === 'tick') {
+      const id = b.list + '|' + b.item;
+      upsert_('Ticks', TICK_H, id, b.done ? { id: id, list: b.list, item: b.item, done: true } : null);
+    } else {
+      return out_({ ok: false, error: 'bad_action' });
+    }
+    return out_(state_());
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function state_() {
+  return { ok: true, log: rows_('Log', LOG_H), ticks: rows_('Ticks', TICK_H) };
+}
+
+function okKey_(key) {
+  const k = PropertiesService.getScriptProperties().getProperty('FAMILY_KEY');
+  return !!k && key === k;
+}
+
+function num_(v) {
+  const n = Number(v);
+  return isFinite(n) ? n : 0;
+}
+
+function sheet_(name, headers) {
+  const ss = SpreadsheetApp.getActive();
+  let sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    sh.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight('bold');
+    sh.getRange('A:D').setNumberFormat('@'); // keep ids and dates as plain text
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+function rows_(name, headers) {
+  const sh = sheet_(name, headers);
+  const v = sh.getDataRange().getValues();
+  const h = v.shift() || [];
+  const tz = Session.getScriptTimeZone();
+  return v.filter(function (r) { return r[0] !== ''; }).map(function (r) {
+    const o = {};
+    h.forEach(function (k, i) {
+      o[k] = r[i] instanceof Date ? Utilities.formatDate(r[i], tz, "yyyy-MM-dd'T'HH:mm:ss") : r[i];
+    });
+    if (name === 'Log' && /T/.test(String(o.date))) o.date = String(o.date).slice(0, 10);
+    return o;
+  });
+}
+
+function upsert_(name, headers, id, obj) {
+  const sh = sheet_(name, headers);
+  const ids = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues().map(function (r) { return String(r[0]); });
+  const at = ids.indexOf(id); // 0-based; row = at + 1
+  if (!obj) {
+    if (at > 0) sh.deleteRow(at + 1);
+    return;
+  }
+  obj.updated = new Date();
+  const row = headers.map(function (k) { return obj[k] === undefined ? '' : obj[k]; });
+  if (at > 0) sh.getRange(at + 1, 1, 1, row.length).setValues([row]);
+  else sh.appendRow(row);
+}
+
+function out_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
