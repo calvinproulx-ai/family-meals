@@ -5,10 +5,11 @@
  * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
  *
  * Sheets created automatically:
- *   Log   — one row per person, day and meal slot (Ate / Swapped / Skipped)
+ *   Log   — one row per person, day and meal slot. status is ate (as planned),
+ *           swap (different; note says what was eaten instead) or skip (skipped; note says why)
  *   Ticks — shared check-offs for the grocery list and prep sessions
  */
-const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'updated'];
+const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
 
 function doGet(e) {
@@ -28,7 +29,7 @@ function doPost(e) {
       const id = [b.person, b.date, b.slot].join('|');
       upsert_('Log', LOG_H, id, b.status ? {
         id: id, date: b.date, person: b.person, slot: b.slot, status: b.status,
-        kcal: num_(b.kcal), protein: num_(b.protein), fat: num_(b.fat), carbs: num_(b.carbs)
+        kcal: num_(b.kcal), protein: num_(b.protein), fat: num_(b.fat), carbs: num_(b.carbs), note: text_(b.note)
       } : null);
     } else if (b.action === 'tick') {
       const id = b.list + '|' + b.item;
@@ -51,9 +52,16 @@ function okKey_(key) {
   return !!k && key === k;
 }
 
+// Blank stays blank, so "calories not entered" is different from zero
 function num_(v) {
+  if (v === '' || v === null || v === undefined) return '';
   const n = Number(v);
-  return isFinite(n) ? n : 0;
+  return isFinite(n) ? n : '';
+}
+
+// Short free text. Leading = + @ are dropped so a note can never run as a formula
+function text_(v) {
+  return String(v === null || v === undefined ? '' : v).replace(/^[=+@\s]+/, '').slice(0, 300);
 }
 
 function sheet_(name, headers) {
@@ -63,9 +71,31 @@ function sheet_(name, headers) {
     sh = ss.insertSheet(name);
     sh.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight('bold');
     sh.getRange('A:D').setNumberFormat('@'); // keep ids and dates as plain text
+    plainNote_(sh, headers);
     sh.setFrozenRows(1);
   }
   return sh;
+}
+
+// The sheet's own header row. Columns added to the script later are appended at the end
+function head_(sh, headers) {
+  const head = sh.getRange(1, 1, 1, Math.max(sh.getLastColumn(), 1)).getValues()[0]
+    .map(String).filter(function (h) { return h !== ''; });
+  let added = false;
+  headers.forEach(function (h) {
+    if (head.indexOf(h) < 0) {
+      head.push(h);
+      sh.getRange(1, head.length).setValue(h).setFontWeight('bold');
+      added = true;
+    }
+  });
+  if (added) plainNote_(sh, head);
+  return head;
+}
+
+function plainNote_(sh, head) {
+  const at = head.indexOf('note');
+  if (at >= 0) sh.getRange(1, at + 1, sh.getMaxRows(), 1).setNumberFormat('@');
 }
 
 function rows_(name, headers) {
@@ -85,6 +115,7 @@ function rows_(name, headers) {
 
 function upsert_(name, headers, id, obj) {
   const sh = sheet_(name, headers);
+  const head = head_(sh, headers);
   const ids = sh.getRange(1, 1, Math.max(sh.getLastRow(), 1), 1).getValues().map(function (r) { return String(r[0]); });
   const at = ids.indexOf(id); // 0-based; row = at + 1
   if (!obj) {
@@ -92,7 +123,7 @@ function upsert_(name, headers, id, obj) {
     return;
   }
   obj.updated = new Date();
-  const row = headers.map(function (k) { return obj[k] === undefined ? '' : obj[k]; });
+  const row = head.map(function (k) { return obj[k] === undefined ? '' : obj[k]; });
   if (at > 0) sh.getRange(at + 1, 1, 1, row.length).setValues([row]);
   else sh.appendRow(row);
 }
