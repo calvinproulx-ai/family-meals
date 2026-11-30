@@ -74,4 +74,8 @@ PAGE.write_text(new, encoding="utf-8")
 arch = ROOT / "data" / "archive" / f"week-{w['week_start']}.json"
 arch.parent.mkdir(parents=True, exist_ok=True)
 shutil.copyfile(WEEK, arch)
+
+# List the archived weeks so the Past tab can find earlier plans
+weeks = sorted(p.stem[len("week-"):] for p in arch.parent.glob("week-*.json"))
+(arch.parent / "index.json").write_text(json.dumps({"weeks": weeks}) + "\n", encoding="utf-8")
 print(f"OK: {w['title']} checked, embedded in index.html, archived to {arch.relative_to(ROOT)}")
