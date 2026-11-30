@@ -1,6 +1,6 @@
 # Family meals
 
-A weekly meal plan, tracker, prep list and shared grocery list for our family.
+A weekly meal plan, tracker, prep list and shared grocery list for our family. Mom and Dad mark each meal as planned, different or skipped, and the Past tab shows plan v actual for every day.
 The page runs on GitHub Pages. Meal logs and check-offs are saved to a Google Sheet through Google Apps Script, so both of us see the same record from any phone or computer.
 
 ## What's in this repository
@@ -26,7 +26,7 @@ The page runs on GitHub Pages. Meal logs and check-offs are saved to a Google Sh
 4. Click Deploy > New deployment. Choose type "Web app", set "Execute as" to **Me** and "Who has access" to **Anyone**, then Deploy. Approve the permission prompt.
 5. Copy the web app URL. It ends in `/exec`.
 
-The Sheet gets two tabs on first use: **Log** for meals marked Ate, Swapped or Skipped, and **Ticks** for grocery and prep check-offs.
+The Sheet gets two tabs on first use: **Log** for meals marked As planned, Different or Skipped, and **Ticks** for grocery and prep check-offs.
 
 ### 3. Connect each phone
 1. Open the site and tap **Settings**.
