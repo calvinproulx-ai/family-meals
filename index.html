@@ -90,6 +90,24 @@ details.ing ul{margin:6px 0 2px;padding-left:18px}
 .swap label{display:flex;flex-direction:column;font-size:.8rem;color:var(--muted);gap:3px}
 .swap input{width:84px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit}
 .primary{background:var(--olive);color:var(--olive-ink);border:0;border-radius:8px;padding:7px 14px}
+.act.diff[aria-pressed="true"]{background:var(--lemon);border-color:var(--lemon);color:#1E2619}
+.swap label.wide{flex:1 1 100%}
+.swap label.wide input{width:100%}
+.swap .hint{flex:1 1 100%;margin:0}
+.logline{font-size:.875rem;margin-top:8px}
+.why{display:block;width:100%;margin-top:8px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;font-size:.9rem}
+
+/* Past: each day, plan v actual */
+.pday-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pday-head h2{margin-bottom:0}
+.pperson{padding:12px 0 0;margin-top:12px;border-top:1px solid var(--line)}
+.pperson-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pill{display:inline-block;font-size:.75rem;border:1px solid var(--leaf);color:var(--leaf);border-radius:999px;padding:1px 9px;white-space:nowrap}
+.pill.warn{border-color:var(--tomato);color:var(--tomato)}
+.pill.none{border-color:var(--line);color:var(--muted)}
+ul.changes{margin:8px 0 0;padding-left:18px;font-size:.9rem}
+ul.changes li{margin-bottom:5px}
+.pperson .tot{margin-top:6px}
 
 .tablewrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:.875rem}
@@ -122,7 +140,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
   padding:8px 14px;border-radius:999px;font-size:.875rem;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.show{opacity:1}
 [hidden]{display:none!important}
-@media (max-width:520px){ h1{font-size:1.75rem} .plate .lbl{font-size:13px} }
+@media (max-width:520px){ h1{font-size:1.75rem} .plate .lbl{font-size:13px} nav.tabs button{padding:12px 7px 10px;font-size:.94rem} }
 @media print{ nav.tabs,.gear,.who,.acts,.row-actions{display:none} section[hidden]{display:block!important} }
 </style>
 </head>
@@ -146,6 +164,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button role="tab" data-tab="today" aria-selected="true">Today</button>
     <button role="tab" data-tab="week" aria-selected="false">Week</button>
+    <button role="tab" data-tab="past" aria-selected="false">Past</button>
     <button role="tab" data-tab="prep" aria-selected="false">Prep</button>
     <button role="tab" data-tab="groceries" aria-selected="false">Groceries</button>
     <button role="tab" data-tab="notes" aria-selected="false">Notes</button>
@@ -156,7 +175,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
     <div class="block">
       <h2 id="day-title"></h2>
       <div class="stats" id="day-stats"></div>
-      <p class="muted small" style="margin:10px 0 0">“Ate it” counts that meal’s planned budget. Use “Swapped” to enter what you actually had.</p>
+      <p class="muted small" style="margin:10px 0 0">“As planned” counts that meal’s planned budget. Tap “Different” to note what you had instead, and add calories if you know them. The Past tab shows plan v actual for each day.</p>
     </div>
     <div class="block">
       <h2>Mom’s iron today (planned)</h2>
@@ -197,6 +216,15 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
       <h2>Daily targets</h2>
       <div class="stats" id="targets"></div>
     </div>
+  </section>
+
+  <section id="past" data-panel="past" hidden>
+    <div class="block">
+      <h2>Plan v actual</h2>
+      <p class="muted small" style="margin:0">What Mom and Dad marked for each day, newest first: as planned, different or skipped. Mark meals on the Today tab; tap a day’s plate there to fix an earlier day.</p>
+    </div>
+    <div id="past-list"></div>
+    <div class="row-actions"><button class="ghost" id="past-more" hidden>Show an earlier week</button></div>
   </section>
 
   <section id="prep" data-panel="prep" hidden>
@@ -276,6 +304,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
   const KID_SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack'];
   const TIMES = {'Breakfast': '7:30 AM', 'AM snack': '10:00 AM', 'Lunch': '12:30 PM', 'PM snack': '3:30 PM', 'Dinner': '6:00 PM'};
   const fmt = (n) => Math.round(Number(n) || 0).toLocaleString('en-US');
+  const hasNum = (v) => v !== '' && v != null && isFinite(Number(v));
   const $ = (s) => document.querySelector(s);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -292,6 +321,8 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
 
   const cfg = () => store.get('cfg', {url: '', key: ''});
   const connected = () => !!cfg().url && !!cfg().key;
+  // true while someone is typing in a box on the page, so a background refresh doesn't wipe it
+  const typing = () => { const a = document.activeElement; return !!a && a.tagName === 'INPUT' && a.type !== 'checkbox' && !a.closest('dialog'); };
 
   function toast(msg) {
     const t = $('#toast'); t.textContent = msg; t.classList.add('show');
@@ -309,7 +340,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
       if (!j.ok) throw new Error(j.error || 'error');
       S = {log: j.log || [], ticks: j.ticks || []}; store.set('state', S);
       setStatus('Synced ' + new Date().toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}));
-      if (!swapOpen) render();
+      if (!swapOpen && !typing()) render();
     } catch (e) {
       setStatus(e.message === 'bad_key' ? 'The family key doesn’t match. Check it in Settings.' : 'Couldn’t reach the Google Sheet. Showing the last saved copy.', true);
     }
@@ -323,7 +354,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
       if (!j.ok) throw new Error(j.error || 'error');
       S = {log: j.log || [], ticks: j.ticks || []}; store.set('state', S);
       setStatus('Synced ' + new Date().toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}));
-      render();
+      if (!typing()) render();
       return true;
     } catch (e) {
       toast('Not saved. Check your connection and try again.');
@@ -349,9 +380,9 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
   const ticked = (list) => new Set(S.ticks.filter((r) => r.list === wk(list) && (r.done === true || r.done === 'TRUE' || r.done === 'true')).map((r) => String(r.item)));
 
   // ---------- calculations ----------
-  function targetsFor(p) { const t = {}; W.targets.filter((r) => r.person === p).forEach((r) => { t[r.slot] = r; }); return t; }
-  function dayTotals(p, date) {
-    const t = targetsFor(p);
+  function targetsFor(p, w) { const t = {}; (w || W).targets.filter((r) => r.person === p).forEach((r) => { t[r.slot] = r; }); return t; }
+  function dayTotals(p, date, w) {
+    const t = targetsFor(p, w);
     const tot = {kcal: 0, protein: 0, fat: 0, carbs: 0};
     const tgt = {kcal: 0, protein: 0, fat: 0, carbs: 0};
     Object.values(t).forEach((r) => { for (const k in tgt) tgt[k] += Number(r[k]); });
@@ -446,8 +477,8 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
       if (person) {
         const cur = logRow(day, slot);
         const acts = el('div', 'acts');
-        [['ate', 'Ate it', ''], ['swap', 'Swapped', ''], ['skip', 'Skipped', 'skip']].forEach(([st, label, cls]) => {
-          const b = el('button', 'act ' + cls, st === 'swap' && cur && cur.status === 'swap' ? 'Swapped (' + fmt(cur.kcal) + ' kcal)' : label);
+        [['ate', 'As planned', ''], ['swap', 'Different', 'diff'], ['skip', 'Skipped', 'skip']].forEach(([st, label, cls]) => {
+          const b = el('button', 'act ' + cls, label);
           b.setAttribute('aria-pressed', cur && cur.status === st ? 'true' : 'false');
           b.addEventListener('click', () => {
             if (st === 'swap') { swapOpen = swapOpen === slot ? null : slot; render(); return; }
@@ -456,17 +487,37 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
           acts.append(b);
         });
         li.append(acts);
+        const wasSwap = !!cur && cur.status === 'swap';
+        if (wasSwap && swapOpen !== slot) li.append(el('div', 'logline', hadText(cur)));
+        if (cur && cur.status === 'skip') {
+          const why = el('input', 'why'); why.type = 'text'; why.maxLength = 200; why.placeholder = 'Why? (optional)'; why.value = cur.note || '';
+          why.setAttribute('aria-label', 'Why was ' + slot + ' skipped?');
+          const p0 = person, d0 = day;
+          why.addEventListener('change', () => {
+            const note = why.value.trim();
+            // wait a moment so a tap on another button still lands before the list redraws
+            setTimeout(() => {
+              const now = S.log.find((r) => r.person === p0 && r.date === d0 && r.slot === slot);
+              if (now && now.status === 'skip' && (now.note || '') !== note) saveLog({date: d0, person: p0, slot, status: 'skip', note});
+            }, 250);
+          });
+          li.append(why);
+        }
         const form = el('div', 'swap' + (swapOpen === slot ? ' open' : ''));
+        const noteLabel = el('label', 'wide', 'What did you have instead?');
+        const note = el('input'); note.type = 'text'; note.maxLength = 200; note.value = wasSwap ? (cur.note || '') : '';
+        noteLabel.append(note); form.append(noteLabel);
         const inputs = {};
         [['kcal', 'Calories'], ['protein', 'Protein (g)'], ['fat', 'Fat (g)'], ['carbs', 'Carbs (g)']].forEach(([k, label]) => {
           const l = el('label', null, label); const i = el('input'); i.type = 'number'; i.min = '0'; i.inputMode = 'numeric';
-          i.value = cur && cur.status === 'swap' ? (cur[k] ?? '') : '';
+          i.value = wasSwap ? (cur[k] ?? '') : '';
           inputs[k] = i; l.append(i); form.append(l);
         });
-        const save = el('button', 'primary', 'Save swap');
+        form.append(el('p', 'muted small hint', 'Calories and macros are optional. Leave them blank if you don’t know them.'));
+        const save = el('button', 'primary', 'Save');
         save.addEventListener('click', () => {
-          const b = {date: day, person, slot, status: 'swap'};
-          for (const k in inputs) b[k] = inputs[k].value === '' ? 0 : Number(inputs[k].value);
+          const b = {date: day, person, slot, status: 'swap', note: note.value.trim()};
+          for (const k in inputs) b[k] = inputs[k].value === '' ? '' : Number(inputs[k].value);
           swapOpen = null; saveLog(b);
         });
         const cancel = el('button', 'ghost', 'Cancel'); cancel.addEventListener('click', () => { swapOpen = null; render(); });
@@ -475,6 +526,10 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
       }
       ul.append(li);
     });
+  }
+
+  function hadText(r) {
+    return 'Had instead: ' + (r.note || 'not noted') + ' · ' + (hasNum(r.kcal) ? fmt(r.kcal) + ' kcal' : 'calories not entered');
   }
 
   function renderKidMeals() {
@@ -604,12 +659,84 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
     return txt;
   }
 
+  // ---------- past days: plan v actual ----------
+  let olderWeeks = [];  // earlier weeks' plans, read from data/archive
+  let olderQueue = [];  // week_start dates not loaded yet, newest first
+  const todayIso = () => { const n = new Date(); return n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0'); };
+  const shortMeal = (m) => String(m || '').split(' · ')[0];
+  function personDay(p, date, w) {
+    const box = el('div', 'pperson');
+    const rows = SLOTS.map((slot) => {
+      const who = (slot === 'Breakfast' || slot === 'Dinner') ? 'Family' : 'Adults';
+      return {
+        slot,
+        plan: w.plan.find((r) => r.date === date && r.slot === slot && r.who === who),
+        log: S.log.find((r) => r.person === p && r.date === date && r.slot === slot)
+      };
+    });
+    const logged = rows.filter((r) => r.log);
+    const changes = logged.filter((r) => r.log.status === 'swap' || r.log.status === 'skip');
+    const head = el('div', 'pperson-head'); head.append(el('span', 'slot', p));
+    if (!logged.length) head.append(el('span', 'pill none', 'Nothing marked'));
+    else if (changes.length) head.append(el('span', 'pill warn', changes.length + (changes.length > 1 ? ' changes' : ' change')));
+    else head.append(el('span', 'pill', logged.length === rows.length ? 'All as planned' : logged.length + ' of ' + rows.length + ' as planned'));
+    box.append(head);
+    if (changes.length) {
+      const ul = el('ul', 'changes');
+      changes.forEach((r) => {
+        const li = el('li'); li.append(el('b', null, r.slot + ': '));
+        const planned = r.plan ? shortMeal(r.plan.meal) : 'nothing planned';
+        if (r.log.status === 'skip') {
+          li.append(document.createTextNode('skipped '), el('span', 'muted', planned));
+          if (r.log.note) li.append(document.createTextNode(' — ' + r.log.note));
+        } else {
+          li.append(document.createTextNode('planned '), el('span', 'muted', planned), document.createTextNode(' → had ' + (r.log.note || 'something else (not noted)') + (hasNum(r.log.kcal) ? ' (' + fmt(r.log.kcal) + ' kcal)' : '')));
+        }
+        ul.append(li);
+      });
+      box.append(ul);
+    }
+    if (logged.length) {
+      const missing = rows.filter((r) => !r.log).map((r) => r.slot);
+      const noKcal = logged.filter((r) => r.log.status === 'swap' && !hasNum(r.log.kcal)).length;
+      const {tot, tgt} = dayTotals(p, date, w);
+      box.append(el('div', 'muted small num tot', fmt(tot.kcal) + ' / ' + fmt(tgt.kcal) + ' kcal · ' + fmt(tot.protein) + ' / ' + fmt(tgt.protein) + ' g protein'
+        + (noKcal ? ' · ' + noKcal + (noKcal > 1 ? ' different meals' : ' different meal') + ' without calories' : '')
+        + (missing.length ? ' · not marked: ' + missing.join(', ') : '')));
+    }
+    return box;
+  }
+  function renderPast() {
+    const box = $('#past-list'); box.replaceChildren();
+    const today = todayIso();
+    [W].concat(olderWeeks).forEach((w) => {
+      w.days.filter((d) => d[0] <= today).reverse().forEach((d) => {
+        const b = el('div', 'block');
+        const head = el('div', 'pday-head'); head.append(el('h2', null, d[2]));
+        if (d[0] === today) head.append(el('span', 'muted small', 'Today'));
+        b.append(head, personDay('Mom', d[0], w), personDay('Dad', d[0], w));
+        box.append(b);
+      });
+    });
+    if (!box.children.length) box.append(el('p', 'muted', 'Nothing to show yet. Days appear here once they start.'));
+    $('#past-more').hidden = !olderQueue.length;
+  }
+  async function loadOlderWeek() {
+    const ws = olderQueue.shift(); if (!ws) return;
+    try {
+      const r = await fetch('data/archive/week-' + ws + '.json', {cache: 'no-cache'});
+      if (!r.ok) throw new Error();
+      olderWeeks.push(await r.json());
+    } catch (e) { toast('Couldn’t load the week of ' + ws + '.'); }
+    renderPast();
+  }
+
   function render() {
     if (!W) return;
     document.querySelectorAll('.who button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.person === person ? 'true' : 'false'));
     renderPlates(); renderStats();
     $('#iron-today').replaceChildren(ironLine(day));
-    renderAdultMeals(); renderKidMeals(); renderWeek(); renderPrep(); renderGroceries();
+    renderAdultMeals(); renderKidMeals(); renderWeek(); renderPast(); renderPrep(); renderGroceries();
   }
 
   // ---------- wiring ----------
@@ -638,6 +765,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
     a.download = 'grocery-order-' + W.week_start + '.txt'; document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
+  $('#past-more').addEventListener('click', loadOlderWeek);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pull(); });
   setInterval(() => { if (document.visibilityState === 'visible') pull(); }, 30000);
 
@@ -650,6 +778,11 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
     day = W.days.some((d) => d[0] === iso) ? iso : W.days[0][0];
     const h = location.hash.slice(1); if (document.querySelector('[data-panel="' + h + '"]')) showTab(h);
     render(); pull();
+    // earlier weeks for the Past tab; the newest one loads straight away
+    fetch('data/archive/index.json', {cache: 'no-cache'}).then((r) => (r.ok ? r.json() : {weeks: []})).then((j) => {
+      olderQueue = (j.weeks || []).filter((s) => s < W.week_start).sort().reverse();
+      if (olderQueue.length) loadOlderWeek(); else renderPast();
+    }).catch(() => {});
   }).catch(() => { $('#week-title').textContent = 'Couldn’t load data/week.json. Check that it was uploaded to the repository.'; });
 })();
 </script>
