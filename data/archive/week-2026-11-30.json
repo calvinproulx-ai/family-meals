@@ -3421,14 +3421,14 @@
    "session": "Sunday prep",
    "date": "2026-11-29",
    "task": "Cook 3 cups dry brown rice; cool and refrigerate",
-   "covers": "Mon lunch, kids’ lunch, Mon fried rice (cold rice fries best)"
+   "covers": "Mon lunch, Lily’s lunchbox, Mon fried rice (cold rice fries best)"
   },
   {
    "id": "p02",
    "session": "Sunday prep",
    "date": "2026-11-29",
-   "task": "Cook 1⅓ lb chicken breast; slice and refrigerate",
-   "covers": "Mon adult and kids’ lunches, Teddy’s Wed lunch"
+   "task": "Cook 1 lb chicken breast; slice and refrigerate",
+   "covers": "Mon adult lunches, Lily’s Mon lunchbox"
   },
   {
    "id": "p03",
@@ -3473,13 +3473,6 @@
    "covers": "Fri kids’ breakfast, Sat parfait"
   },
   {
-   "id": "p09",
-   "session": "Sunday prep",
-   "date": "2026-11-29",
-   "task": "Bake soft apple cinnamon bites; hard-cook 2 eggs",
-   "covers": "Kids’ Mon snacks"
-  },
-  {
    "id": "p10",
    "session": "Sunday prep",
    "date": "2026-11-29",
@@ -3497,8 +3490,8 @@
    "id": "p12",
    "session": "Wednesday prep",
    "date": "2026-12-02",
-   "task": "Make and bake the chicken meatballs; set aside 4 small ones",
-   "covers": "Wed dinner, Thu lunches, Teddy’s Fri lunch"
+   "task": "Make and bake the chicken meatballs",
+   "covers": "Wed dinner, Thu lunches"
   },
   {
    "id": "p13",
@@ -3527,13 +3520,6 @@
    "date": "2026-12-02",
    "task": "Cook the frozen berries into a compote; refrigerate",
    "covers": "Fri breakfast"
-  },
-  {
-   "id": "p17",
-   "session": "Wednesday prep",
-   "date": "2026-12-02",
-   "task": "Freeze kids’ yogurt popsicles",
-   "covers": "Kids’ Thu PM snack"
   },
   {
    "id": "p18",
