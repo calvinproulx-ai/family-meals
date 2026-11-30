@@ -1,4 +1,8 @@
 /**
+ * @OnlyCurrentDoc Limits this script to the spreadsheet it lives in, so Google asks for access to this one sheet only.
+ */
+
+/**
  * Family Meals — Google Apps Script backend.
  * Paste into Extensions > Apps Script on a new Google Sheet.
  * Set Script Property FAMILY_KEY (Project Settings > Script properties),
