@@ -1,0 +1,3764 @@
+{
+ "week_start": "2026-11-30",
+ "title": "Week of November 30 – December 6, 2026",
+ "iron_target": 18,
+ "days": [
+  [
+   "2026-11-30",
+   "Mon",
+   "Monday, November 30"
+  ],
+  [
+   "2026-12-01",
+   "Tue",
+   "Tuesday, December 1"
+  ],
+  [
+   "2026-12-02",
+   "Wed",
+   "Wednesday, December 2"
+  ],
+  [
+   "2026-12-03",
+   "Thu",
+   "Thursday, December 3"
+  ],
+  [
+   "2026-12-04",
+   "Fri",
+   "Friday, December 4"
+  ],
+  [
+   "2026-12-05",
+   "Sat",
+   "Saturday, December 5"
+  ],
+  [
+   "2026-12-06",
+   "Sun",
+   "Sunday, December 6"
+  ]
+ ],
+ "plan": [
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Tropical mango-banana smoothie bowl · Mom adds a bowl of iron-fortified cereal",
+   "iron_mg": 8.8
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Chocolate raspberry smoothie (Greek yogurt, cocoa, berries, milk)",
+   "iron_mg": 1.3
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Mediterranean chicken and brown rice bowl with carrots, broccoli, edamame and cooked spinach",
+   "iron_mg": 7.5
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Crispbreads with white bean dip and peppers",
+   "iron_mg": 2.6
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Chicken fried rice with brown rice, eggs, extra edamame, spinach, seaweed, glass noodles and broccoli · cook 3 extra portions for tomorrow’s lunch (Mom, Dad, Lily)",
+   "iron_mg": 5.0
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Tropical smoothie bowl"
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Soft apple cinnamon bites"
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily and Teddy: Chicken rice bowl (nanny's fried rice ingredients) · Lily’s lunchbox also gets a small juice and a snack"
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Yogurt or cooked egg"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Apple-cinnamon Bircher muesli · Mom adds a bowl of iron-fortified cereal",
+   "iron_mg": 10.0
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Steamed edamame (1 cup) with lemon and salt",
+   "iron_mg": 3.5
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers: chicken fried rice",
+   "iron_mg": 5.0
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Whole-wheat pita triangles with beetroot yogurt dip",
+   "iron_mg": 1.5
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Lean beef hamburgers, whole-wheat buns, oven-baked fries and green beans · cook 3 extra portions for tomorrow’s lunch (Mom, Dad, Lily)",
+   "iron_mg": 5.8
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Yogurt bowl or Bircher muesli"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Berries or soft fruit"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftover chicken fried rice · Teddy: Cauliflower mac and cheese with chickpea pasta and peas · Lily’s lunchbox also gets a small juice and a snack"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Whole-grain crackers and cheese"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Mushroom, spinach and ricotta bruschetta with scrambled eggs · Mom adds a bowl of iron-fortified cereal",
+   "iron_mg": 11.8
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Mango and peach smoothie",
+   "iron_mg": 0.5
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers: burgers, fries and green beans",
+   "iron_mg": 5.8
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Tomato and mozzarella toastie",
+   "iron_mg": 1.5
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Greek-style chicken meatballs, whole-wheat couscous, roasted carrots and chickpeas · cook 3 extra portions for tomorrow’s lunch (Mom, Dad, Lily)",
+   "iron_mg": 5.5
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Fortified whole-grain cereal and milk, or family bruschetta"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Pear slices"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftover burgers, fries and green beans · Teddy: Chicken, peas and egg noodles · Lily’s lunchbox also gets a small juice and a snack"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Pasteurized yogurt"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Egg, black bean and avocado breakfast burrito",
+   "iron_mg": 5.4
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Banana and peanut butter toast with Greek yogurt (allergy-safe peanut butter only)",
+   "iron_mg": 1.2
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers: chicken meatballs, couscous, carrots and chickpeas",
+   "iron_mg": 5.5
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Apple-cinnamon smoothie",
+   "iron_mg": 0.3
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Whole-wheat spaghetti with lean beef and lentil meat sauce, French bread and cooked spinach · cook 3 extra portions for tomorrow’s lunch (Mom, Dad, Lily)",
+   "iron_mg": 11.7
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Breakfast burrito, deconstructed if preferred"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Orange slices"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftover chicken meatballs, couscous, carrots and chickpeas · Teddy: Black bean and cheese quesadilla with refried beans · Lily’s lunchbox also gets a small juice and a snack"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Homemade yogurt popsicles"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Chia berry yogurt with iron-fortified cereal (in place of muesli)",
+   "iron_mg": 9.0
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Cinnamon pear with Greek yogurt",
+   "iron_mg": 0.3
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers: beef-and-lentil spaghetti with spinach",
+   "iron_mg": 11.7
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Rice crackers with homemade tzatziki",
+   "iron_mg": 0.3
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Chicken, sweet potato, caramelized onion and mozzarella pizza with roasted zucchini and peppers · cook the usual amount; any extra goes to Saturday’s leftovers lunch",
+   "iron_mg": 4.0
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Chia berry yogurt and nut-free muesli"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Apple with a thin spread of allergy-safe peanut butter, if tolerated"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftover beef-and-lentil spaghetti with spinach · Teddy: Spaghetti and meatballs, using this week's components · Lily’s lunchbox also gets a small juice and a snack"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Cheese and fruit"
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Warm berry and oat breakfast crumble · Mom adds a bowl of iron-fortified cereal",
+   "iron_mg": 10.2
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Peach and oat parfait",
+   "iron_mg": 1.2
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers lunch: clean out the fridge (Friday pizza and anything else from the week)",
+   "iron_mg": null
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Rice cakes with sun-dried tomatoes and ricotta",
+   "iron_mg": 0.8
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Lemon salmon with beetroot and spinach risotto and asparagus · cook 3 extra portions for tomorrow’s lunch (Mom, Dad, Lily)",
+   "iron_mg": 6.2
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Berry and oat breakfast crumble"
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Peach or banana"
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftovers from the fridge · Teddy: Tuna and white bean wrap (served separately if preferred)"
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Toast with avocado"
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Mediterranean breakfast stack with cooked eggs, spinach and avocado",
+   "iron_mg": 6.0
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Adults",
+   "slot": "AM snack",
+   "meal": "Steamed edamame (1 cup)",
+   "iron_mg": 3.5
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Leftovers: lemon salmon, beetroot-spinach risotto and asparagus",
+   "iron_mg": 6.2
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Adults",
+   "slot": "PM snack",
+   "meal": "Roasted carrot hummus and pita with a hard-cooked egg",
+   "iron_mg": 3.0
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Leftovers night: clean out the fridge · nothing new to cook",
+   "iron_mg": null
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Mediterranean egg breakfast"
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Apple compote or yogurt"
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily: leftover lemon salmon, beetroot-spinach risotto and asparagus · Teddy: Chicken, squash and quinoa bowl"
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Tree nut-free oat bites, or pita and hummus"
+  }
+ ],
+ "targets": [
+  {
+   "person": "Mom",
+   "slot": "Breakfast",
+   "kcal": 395,
+   "protein": 30,
+   "fat": 15,
+   "carbs": 35
+  },
+  {
+   "person": "Mom",
+   "slot": "AM snack",
+   "kcal": 222,
+   "protein": 15,
+   "fat": 10,
+   "carbs": 18
+  },
+  {
+   "person": "Mom",
+   "slot": "Lunch",
+   "kcal": 480,
+   "protein": 35,
+   "fat": 20,
+   "carbs": 40
+  },
+  {
+   "person": "Mom",
+   "slot": "PM snack",
+   "kcal": 230,
+   "protein": 15,
+   "fat": 10,
+   "carbs": 20
+  },
+  {
+   "person": "Mom",
+   "slot": "Dinner",
+   "kcal": 475,
+   "protein": 40,
+   "fat": 15,
+   "carbs": 45
+  },
+  {
+   "person": "Dad",
+   "slot": "Breakfast",
+   "kcal": 542,
+   "protein": 40,
+   "fat": 18,
+   "carbs": 55
+  },
+  {
+   "person": "Dad",
+   "slot": "AM snack",
+   "kcal": 290,
+   "protein": 20,
+   "fat": 10,
+   "carbs": 30
+  },
+  {
+   "person": "Dad",
+   "slot": "Lunch",
+   "kcal": 620,
+   "protein": 45,
+   "fat": 20,
+   "carbs": 65
+  },
+  {
+   "person": "Dad",
+   "slot": "PM snack",
+   "kcal": 290,
+   "protein": 20,
+   "fat": 10,
+   "carbs": 30
+  },
+  {
+   "person": "Dad",
+   "slot": "Dinner",
+   "kcal": 758,
+   "protein": 60,
+   "fat": 22,
+   "carbs": 80
+  }
+ ],
+ "grocery": [
+  {
+   "id": "g01",
+   "section": "Meat, fish and eggs",
+   "item": "Boneless chicken breasts",
+   "qty": "5½–6 lb",
+   "note": "",
+   "change": "Sunday kebab dinner dropped for leftovers night"
+  },
+  {
+   "id": "g02",
+   "section": "Meat, fish and eggs",
+   "item": "Ground chicken",
+   "qty": "2¼ lb",
+   "note": "",
+   "change": "Was 1¼ lb; meatballs make 3 lunch portions too"
+  },
+  {
+   "id": "g03",
+   "section": "Meat, fish and eggs",
+   "item": "Lean ground beef",
+   "qty": "3½ lb",
+   "note": "",
+   "change": "Was 3 lb; extra burgers and sauce for next-day lunches"
+  },
+  {
+   "id": "g04",
+   "section": "Meat, fish and eggs",
+   "item": "Salmon fillets",
+   "qty": "1¾ lb",
+   "note": "",
+   "change": "Was 1¼ lb; Sunday lunch leftovers"
+  },
+  {
+   "id": "g06",
+   "section": "Meat, fish and eggs",
+   "item": "Canned light tuna",
+   "qty": "1 × 5 oz can",
+   "note": "",
+   "change": "Was 4; adult tuna lunches replaced by leftovers"
+  },
+  {
+   "id": "g07",
+   "section": "Meat, fish and eggs",
+   "item": "Eggs",
+   "qty": "2½ dozen (30)",
+   "note": "",
+   "change": "Was 2 dozen; recipes total about 29"
+  },
+  {
+   "id": "g08",
+   "section": "Fresh vegetables",
+   "item": "Broccoli",
+   "qty": "2 heads",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g09",
+   "section": "Fresh vegetables",
+   "item": "Carrots",
+   "qty": "3 lb",
+   "note": "",
+   "change": "Was 2 lb; Wed dinner uses 1½ lb"
+  },
+  {
+   "id": "g10",
+   "section": "Fresh vegetables",
+   "item": "Baby spinach",
+   "qty": "10 oz",
+   "note": "",
+   "change": "Frozen spinach added below for the iron swaps"
+  },
+  {
+   "id": "g92",
+   "section": "Fresh vegetables",
+   "item": "Frozen chopped spinach",
+   "qty": "3 × 10 oz boxes",
+   "note": "Cooked into lunches and the risotto",
+   "change": "Was 2; Thu dinner adds a box"
+  },
+  {
+   "id": "g11",
+   "section": "Fresh vegetables",
+   "item": "Green beans",
+   "qty": "1½ lb",
+   "note": "",
+   "change": "Was 1 lb; Wednesday lunch leftovers"
+  },
+  {
+   "id": "g12",
+   "section": "Fresh vegetables",
+   "item": "Bell peppers",
+   "qty": "2",
+   "note": "",
+   "change": "Was 3"
+  },
+  {
+   "id": "g13",
+   "section": "Fresh vegetables",
+   "item": "Avocados",
+   "qty": "3",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g14",
+   "section": "Fresh vegetables",
+   "item": "Yellow or red onions",
+   "qty": "6",
+   "note": "",
+   "change": "Was 3; recipes use 5½"
+  },
+  {
+   "id": "g15",
+   "section": "Fresh vegetables",
+   "item": "Garlic",
+   "qty": "2 bulbs",
+   "note": "",
+   "change": "Was 1"
+  },
+  {
+   "id": "g16",
+   "section": "Fresh vegetables",
+   "item": "Sweet potatoes",
+   "qty": "1 lb",
+   "note": "",
+   "change": "Was 2 lb"
+  },
+  {
+   "id": "g17",
+   "section": "Fresh vegetables",
+   "item": "Russet potatoes",
+   "qty": "2 lb",
+   "note": "",
+   "change": "Was 3 lb"
+  },
+  {
+   "id": "g18",
+   "section": "Fresh vegetables",
+   "item": "Cauliflower",
+   "qty": "1 small head or 12 oz florets",
+   "note": "",
+   "change": "Only 1 cup needed"
+  },
+  {
+   "id": "g19",
+   "section": "Fresh vegetables",
+   "item": "Mushrooms",
+   "qty": "8 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g20",
+   "section": "Fresh vegetables",
+   "item": "Asparagus",
+   "qty": "2 bunches",
+   "note": "",
+   "change": "Was 1; Sunday lunch leftovers"
+  },
+  {
+   "id": "g21",
+   "section": "Fresh vegetables",
+   "item": "Beets",
+   "qty": "2 lb",
+   "note": "",
+   "change": "Was 1–1½ lb; bigger risotto"
+  },
+  {
+   "id": "g22",
+   "section": "Fresh vegetables",
+   "item": "Butternut squash",
+   "qty": "1 small",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g23",
+   "section": "Fresh vegetables",
+   "item": "Tomatoes",
+   "qty": "3",
+   "note": "",
+   "change": "Was 4"
+  },
+  {
+   "id": "g24",
+   "section": "Fresh vegetables",
+   "item": "Cucumbers",
+   "qty": "1",
+   "note": "",
+   "change": "Was 2; only the tzatziki needs it"
+  },
+  {
+   "id": "g25",
+   "section": "Fresh vegetables",
+   "item": "Zucchini",
+   "qty": "1",
+   "note": "",
+   "change": "Was 2; kebab vegetables dropped"
+  },
+  {
+   "id": "g27",
+   "section": "Fresh vegetables",
+   "item": "Lemons",
+   "qty": "5",
+   "note": "",
+   "change": "Was 3"
+  },
+  {
+   "id": "g28",
+   "section": "Fruit",
+   "item": "Bananas",
+   "qty": "8",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g29",
+   "section": "Fruit",
+   "item": "Apples",
+   "qty": "6–8",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g30",
+   "section": "Fruit",
+   "item": "Pears",
+   "qty": "3",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g31",
+   "section": "Fruit",
+   "item": "Oranges",
+   "qty": "2",
+   "note": "",
+   "change": "Was 4"
+  },
+  {
+   "id": "g32",
+   "section": "Fruit",
+   "item": "Frozen mixed berries",
+   "qty": "2 lb",
+   "note": "Cook for Mom unless her team OKs raw",
+   "change": ""
+  },
+  {
+   "id": "g33",
+   "section": "Fruit",
+   "item": "Frozen mango",
+   "qty": "1 lb",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g34",
+   "section": "Fruit",
+   "item": "Frozen peaches",
+   "qty": "1 lb",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g35",
+   "section": "Fruit",
+   "item": "Frozen raspberries",
+   "qty": "12 oz",
+   "note": "Cook for Mom unless her team OKs raw",
+   "change": ""
+  },
+  {
+   "id": "g36",
+   "section": "Dairy and refrigerated",
+   "item": "Plain Greek yogurt (pasteurized)",
+   "qty": "6 × 32 oz tubs",
+   "note": "",
+   "change": "Was 3; recipes total about 22 cups"
+  },
+  {
+   "id": "g37",
+   "section": "Dairy and refrigerated",
+   "item": "Milk (pasteurized)",
+   "qty": "1 gallon",
+   "note": "Recipes use about 8 cups; buy more if the kids drink milk daily",
+   "change": ""
+  },
+  {
+   "id": "g95",
+   "section": "Dairy and refrigerated",
+   "item": "Low-fat (1%) milk, for cereal",
+   "qty": "½ gallon",
+   "note": "Cereal mornings for Mom and the kids",
+   "change": "Added"
+  },
+  {
+   "id": "g38",
+   "section": "Dairy and refrigerated",
+   "item": "Ricotta (pasteurized)",
+   "qty": "15 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g39",
+   "section": "Dairy and refrigerated",
+   "item": "Feta (pasteurized)",
+   "qty": "6 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g40",
+   "section": "Dairy and refrigerated",
+   "item": "Shredded mozzarella (pasteurized)",
+   "qty": "16 oz",
+   "note": "",
+   "change": "Back to 16 oz; no third pizza"
+  },
+  {
+   "id": "g41",
+   "section": "Dairy and refrigerated",
+   "item": "Shredded cheddar (pasteurized)",
+   "qty": "16 oz",
+   "note": "",
+   "change": "Label check added"
+  },
+  {
+   "id": "g42",
+   "section": "Dairy and refrigerated",
+   "item": "Pizza dough",
+   "qty": "2 balls",
+   "note": "",
+   "change": "Back to 2; Saturday lunch is leftovers"
+  },
+  {
+   "id": "g43",
+   "section": "Dairy and refrigerated",
+   "item": "Butter",
+   "qty": "Check supply",
+   "note": "Nanny's cookies and cooking",
+   "change": ""
+  },
+  {
+   "id": "g44",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-grain bread",
+   "qty": "2 loaves",
+   "note": "",
+   "change": "Was 1; recipes use about 20 slices"
+  },
+  {
+   "id": "g45",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-wheat hamburger buns",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g46",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-wheat tortillas",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g47",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-wheat pita bread",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g48",
+   "section": "Bread, grains and pasta",
+   "item": "French bread",
+   "qty": "1 loaf",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g49",
+   "section": "Bread, grains and pasta",
+   "item": "Rolled oats",
+   "qty": "2 × 18 oz",
+   "note": "Also for nut-free muesli",
+   "change": "Was 18 oz; recipes total about 6½ cups"
+  },
+  {
+   "id": "g50",
+   "section": "Bread, grains and pasta",
+   "item": "Brown rice",
+   "qty": "2 lb",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g51",
+   "section": "Bread, grains and pasta",
+   "item": "Arborio rice",
+   "qty": "1 lb",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g52",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-wheat couscous",
+   "qty": "2 boxes (10 oz)",
+   "note": "",
+   "change": "Was 1; 2 cups dry for 7 portions"
+  },
+  {
+   "id": "g53",
+   "section": "Bread, grains and pasta",
+   "item": "Quinoa",
+   "qty": "Small bag",
+   "note": "",
+   "change": "Only ¼ cup needed now"
+  },
+  {
+   "id": "g54",
+   "section": "Bread, grains and pasta",
+   "item": "Chickpea pasta",
+   "qty": "1 × 8 oz box",
+   "note": "",
+   "change": "Was 2; adult pasta bowl replaced by leftovers"
+  },
+  {
+   "id": "g55",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-wheat spaghetti",
+   "qty": "2 lb",
+   "note": "",
+   "change": "Was 1 lb; Friday leftover lunch"
+  },
+  {
+   "id": "g93",
+   "section": "Bread, grains and pasta",
+   "item": "Iron-fortified cereal for adults",
+   "qty": "1 box",
+   "note": "At least 8 mg iron (45% DV) per serving; tree nut-free; Mom 5 mornings",
+   "change": "Added for Mom’s iron"
+  },
+  {
+   "id": "g56",
+   "section": "Bread, grains and pasta",
+   "item": "Egg noodles",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g57",
+   "section": "Bread, grains and pasta",
+   "item": "Glass noodles",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g58",
+   "section": "Bread, grains and pasta",
+   "item": "Whole-grain crispbreads",
+   "qty": "1 box",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g59",
+   "section": "Bread, grains and pasta",
+   "item": "Rice crackers",
+   "qty": "1 package",
+   "note": "",
+   "change": "Split from rice cakes; both are used"
+  },
+  {
+   "id": "g94",
+   "section": "Bread, grains and pasta",
+   "item": "Rice cakes",
+   "qty": "1 package",
+   "note": "",
+   "change": "Added; Saturday snack"
+  },
+  {
+   "id": "g60",
+   "section": "Beans, canned and frozen",
+   "item": "Chickpeas",
+   "qty": "3 cans",
+   "note": "",
+   "change": "Was 2 originally; Wed dinner (7 portions) and hummus"
+  },
+  {
+   "id": "g61",
+   "section": "Beans, canned and frozen",
+   "item": "White beans",
+   "qty": "1 can",
+   "note": "",
+   "change": "Was 2; adult tuna wrap replaced by leftovers"
+  },
+  {
+   "id": "g62",
+   "section": "Beans, canned and frozen",
+   "item": "Black beans",
+   "qty": "1 can",
+   "note": "",
+   "change": "Was 2; adult quesadillas replaced by leftovers"
+  },
+  {
+   "id": "g63",
+   "section": "Beans, canned and frozen",
+   "item": "Lentils",
+   "qty": "2 cans",
+   "note": "",
+   "change": "Was 1; extra sauce for Friday lunch"
+  },
+  {
+   "id": "g64",
+   "section": "Beans, canned and frozen",
+   "item": "Refried beans",
+   "qty": "1 can",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g65",
+   "section": "Beans, canned and frozen",
+   "item": "Crushed tomatoes or marinara",
+   "qty": "2 × 24 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g66",
+   "section": "Beans, canned and frozen",
+   "item": "Frozen shelled edamame",
+   "qty": "3 × 12 oz bags",
+   "note": "Steam fully for snacks",
+   "change": "Was 12 oz; edamame snacks Tue and Sun"
+  },
+  {
+   "id": "g67",
+   "section": "Beans, canned and frozen",
+   "item": "Frozen green peas",
+   "qty": "12 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g68",
+   "section": "Beans, canned and frozen",
+   "item": "Roasted seaweed",
+   "qty": "1 package",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g69",
+   "section": "Beans, canned and frozen",
+   "item": "Low-sodium chicken broth",
+   "qty": "32 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g70",
+   "section": "Beans, canned and frozen",
+   "item": "Sun-dried tomatoes",
+   "qty": "1 small jar",
+   "note": "Only if not on hand",
+   "change": ""
+  },
+  {
+   "id": "g71",
+   "section": "Pantry — buy only if needed",
+   "item": "Tahini",
+   "qty": "1 jar",
+   "note": "Sesame; check label for tree nut cross-contact",
+   "change": "Added for both hummus recipes"
+  },
+  {
+   "id": "g72",
+   "section": "Pantry — buy only if needed",
+   "item": "Extra virgin olive oil",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g73",
+   "section": "Pantry — buy only if needed",
+   "item": "Peanut butter",
+   "qty": "Check",
+   "note": "Only if tolerated and tree nut-safe",
+   "change": ""
+  },
+  {
+   "id": "g74",
+   "section": "Pantry — buy only if needed",
+   "item": "Honey",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g75",
+   "section": "Pantry — buy only if needed",
+   "item": "Chia seeds",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g76",
+   "section": "Pantry — buy only if needed",
+   "item": "Unsweetened cocoa powder",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g77",
+   "section": "Pantry — buy only if needed",
+   "item": "Cinnamon",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g78",
+   "section": "Pantry — buy only if needed",
+   "item": "Oregano",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g79",
+   "section": "Pantry — buy only if needed",
+   "item": "Paprika",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g80",
+   "section": "Pantry — buy only if needed",
+   "item": "Cumin",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g81",
+   "section": "Pantry — buy only if needed",
+   "item": "Vanilla extract",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g82",
+   "section": "Pantry — buy only if needed",
+   "item": "Low-sodium soy sauce",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g83",
+   "section": "Pantry — buy only if needed",
+   "item": "Balsamic vinegar",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g84",
+   "section": "Pantry — buy only if needed",
+   "item": "Salt and pepper",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g85",
+   "section": "Pantry — buy only if needed",
+   "item": "Iron-fortified whole-grain cereal",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g86",
+   "section": "Pantry — buy only if needed",
+   "item": "Dried dill or mint",
+   "qty": "Check",
+   "note": "Optional, for tzatziki",
+   "change": ""
+  },
+  {
+   "id": "g96",
+   "section": "Lily’s lunchbox",
+   "item": "Kids juice boxes (100% juice, 4–6 oz)",
+   "qty": "5 (one per school day)",
+   "note": "",
+   "change": "Added"
+  },
+  {
+   "id": "g97",
+   "section": "Lily’s lunchbox",
+   "item": "Lunchbox snacks: chips, crackers or fruit punch",
+   "qty": "5 single-serve",
+   "note": "Check labels for tree nuts",
+   "change": "Added"
+  },
+  {
+   "id": "g87",
+   "section": "Nanny's North Pole baking",
+   "item": "Powdered sugar",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g88",
+   "section": "Nanny's North Pole baking",
+   "item": "All-purpose flour",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g89",
+   "section": "Nanny's North Pole baking",
+   "item": "Peppermint extract",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g90",
+   "section": "Nanny's North Pole baking",
+   "item": "Cream of tartar",
+   "qty": "Check",
+   "note": "Play dough — keep separate from food",
+   "change": ""
+  },
+  {
+   "id": "g91",
+   "section": "Nanny's North Pole baking",
+   "item": "Red food coloring",
+   "qty": "Check",
+   "note": "",
+   "change": ""
+  }
+ ],
+ "ingredients": [
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Frozen mango",
+   "amount": "2 cups",
+   "id": "i001"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Bananas",
+   "amount": "2",
+   "id": "i002"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "2 cups",
+   "id": "i003"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Milk",
+   "amount": "1 cup",
+   "id": "i004"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Rolled oats (topping)",
+   "amount": "½ cup",
+   "id": "i005"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Chia seeds",
+   "amount": "2 tbsp",
+   "id": "i006"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Iron-fortified cereal (Mom)",
+   "amount": "1 serving",
+   "id": "i007"
+  },
+  {
+   "id": "i30m",
+   "date": "2026-11-30",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Low-fat milk (with cereal)",
+   "amount": "Mom 1 cup; kids as wanted"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "Mom ¾ cup · Dad 1 cup",
+   "id": "i008"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Milk",
+   "amount": "Mom ½ cup · Dad ¾ cup",
+   "id": "i009"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Frozen raspberries",
+   "amount": "Mom ½ cup · Dad ¾ cup",
+   "id": "i010"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Unsweetened cocoa",
+   "amount": "1 tbsp each",
+   "id": "i011"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Banana",
+   "amount": "Dad ½",
+   "id": "i012"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Cooked chicken breast",
+   "amount": "Mom 5 oz · Dad 6 oz",
+   "id": "i013"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Cooked brown rice",
+   "amount": "Mom ¾ cup · Dad 1¼ cups",
+   "id": "i014"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Broccoli",
+   "amount": "2 cups",
+   "id": "i015"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Carrots, sliced",
+   "amount": "1 cup",
+   "id": "i016"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Shelled edamame",
+   "amount": "1 cup",
+   "id": "i017"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Frozen spinach, cooked",
+   "amount": "½ box (5 oz)",
+   "id": "i018"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Olive oil",
+   "amount": "1 tbsp",
+   "id": "i019"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "½",
+   "id": "i020"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily & Teddy, plus Lily’s lunchbox extras",
+   "ingredient": "Cooked chicken breast",
+   "amount": "3 oz",
+   "id": "i021"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily & Teddy, plus Lily’s lunchbox extras",
+   "ingredient": "Cooked brown rice",
+   "amount": "1 cup",
+   "id": "i022"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily & Teddy, plus Lily’s lunchbox extras",
+   "ingredient": "Frozen peas",
+   "amount": "½ cup",
+   "id": "i023"
+  },
+  {
+   "id": "i30j",
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily & Teddy, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: kids juice box",
+   "amount": "1 (4–6 oz)"
+  },
+  {
+   "id": "i30s",
+   "date": "2026-11-30",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily & Teddy, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: lunchbox snack",
+   "amount": "1 single-serve"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Whole-grain crispbreads",
+   "amount": "Mom 3 · Dad 4",
+   "id": "i024"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "White beans (for dip)",
+   "amount": "¾ cup",
+   "id": "i025"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt (for dip)",
+   "amount": "½ cup",
+   "id": "i026"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Olive oil",
+   "amount": "1 tbsp",
+   "id": "i027"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "½",
+   "id": "i028"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Garlic",
+   "amount": "1 clove",
+   "id": "i029"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Bell pepper, strips",
+   "amount": "1",
+   "id": "i030"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Chicken breast, raw",
+   "amount": "2½ lb",
+   "id": "i031"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Cooked brown rice (cold)",
+   "amount": "6 cups (2 cups dry)",
+   "id": "i032"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Eggs",
+   "amount": "4",
+   "id": "i033"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Shelled edamame",
+   "amount": "2 cups",
+   "id": "i034"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Frozen spinach",
+   "amount": "½ box (5 oz)",
+   "id": "i035"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Broccoli",
+   "amount": "1 head",
+   "id": "i036"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Glass noodles, dry",
+   "amount": "4 oz",
+   "id": "i037"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Roasted seaweed",
+   "amount": "1 package",
+   "id": "i038"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Onion",
+   "amount": "1",
+   "id": "i039"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Garlic",
+   "amount": "3 cloves",
+   "id": "i040"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Low-sodium soy sauce",
+   "amount": "3 tbsp",
+   "id": "i041"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Oil",
+   "amount": "2 tbsp",
+   "id": "i042"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Rolled oats",
+   "amount": "½ cup",
+   "id": "i043"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Apple, grated",
+   "amount": "½",
+   "id": "i044"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Banana, mashed",
+   "amount": "½",
+   "id": "i045"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Plain Greek yogurt or hard-cooked eggs",
+   "amount": "½ cup or 2 eggs",
+   "id": "i046"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Rolled oats",
+   "amount": "2 cups",
+   "id": "i047"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Milk",
+   "amount": "1½ cups",
+   "id": "i048"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "1 cup",
+   "id": "i049"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Apples, grated",
+   "amount": "2",
+   "id": "i050"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Chia seeds",
+   "amount": "2 tbsp",
+   "id": "i051"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Honey",
+   "amount": "1 tbsp",
+   "id": "i052"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Iron-fortified cereal (Mom)",
+   "amount": "1 serving",
+   "id": "i053"
+  },
+  {
+   "id": "i01m",
+   "date": "2026-12-01",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Low-fat milk (with cereal)",
+   "amount": "Mom 1 cup; kids as wanted"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Shelled edamame, steamed",
+   "amount": "Mom 1 cup · Dad 1¼ cups",
+   "id": "i054"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "1 wedge each",
+   "id": "i055"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Chickpea pasta, dry",
+   "amount": "2 oz",
+   "id": "i056"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Cauliflower",
+   "amount": "1 cup",
+   "id": "i057"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Shredded cheddar",
+   "amount": "¼ cup",
+   "id": "i058"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Milk",
+   "amount": "¼ cup",
+   "id": "i059"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Frozen peas",
+   "amount": "¼ cup",
+   "id": "i060"
+  },
+  {
+   "id": "i01j",
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: kids juice box",
+   "amount": "1 (4–6 oz)"
+  },
+  {
+   "id": "i01s",
+   "date": "2026-12-01",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: lunchbox snack",
+   "amount": "1 single-serve"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Whole-wheat pita",
+   "amount": "Mom 1 · Dad 1½",
+   "id": "i061"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Roasted beets (for dip)",
+   "amount": "1 cup (2 medium)",
+   "id": "i062"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt (for dip)",
+   "amount": "1 cup",
+   "id": "i063"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Garlic",
+   "amount": "1 clove",
+   "id": "i064"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "½",
+   "id": "i065"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Lean ground beef",
+   "amount": "2 lb (8 patties)",
+   "id": "i066"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Whole-wheat buns",
+   "amount": "7",
+   "id": "i067"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Russet potatoes",
+   "amount": "2 lb",
+   "id": "i068"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Olive oil",
+   "amount": "2 tbsp",
+   "id": "i069"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Green beans",
+   "amount": "1½ lb",
+   "id": "i070"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Tomato, sliced",
+   "amount": "1",
+   "id": "i071"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Berries or soft fruit",
+   "amount": "½ cup",
+   "id": "i072"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Rice crackers",
+   "amount": "10",
+   "id": "i073"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Cheddar",
+   "amount": "1 oz",
+   "id": "i074"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Whole-grain bread",
+   "amount": "6 slices",
+   "id": "i075"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Ricotta",
+   "amount": "¾ cup",
+   "id": "i076"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Mushrooms",
+   "amount": "8 oz",
+   "id": "i077"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Baby spinach",
+   "amount": "3 oz",
+   "id": "i078"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Eggs, scrambled (side)",
+   "amount": "4",
+   "id": "i079"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Olive oil",
+   "amount": "1 tbsp",
+   "id": "i080"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Garlic",
+   "amount": "1 clove",
+   "id": "i081"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Iron-fortified cereal (Mom; kids may have cereal too)",
+   "amount": "1 serving",
+   "id": "i082"
+  },
+  {
+   "id": "i02m",
+   "date": "2026-12-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Low-fat milk (with cereal)",
+   "amount": "Mom 1 cup; kids as wanted"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "Mom ¾ cup · Dad 1 cup",
+   "id": "i083"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Milk",
+   "amount": "Mom ½ cup · Dad ¾ cup",
+   "id": "i084"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Frozen mango",
+   "amount": "½ cup each",
+   "id": "i085"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Frozen peaches",
+   "amount": "½ cup each",
+   "id": "i086"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Cooked chicken breast",
+   "amount": "2 oz",
+   "id": "i087"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Egg noodles, dry",
+   "amount": "1 oz",
+   "id": "i088"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Frozen peas",
+   "amount": "¼ cup",
+   "id": "i089"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Butter",
+   "amount": "1 tsp",
+   "id": "i090"
+  },
+  {
+   "id": "i02j",
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: kids juice box",
+   "amount": "1 (4–6 oz)"
+  },
+  {
+   "id": "i02s",
+   "date": "2026-12-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: lunchbox snack",
+   "amount": "1 single-serve"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Whole-grain bread",
+   "amount": "2 slices each",
+   "id": "i091"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Shredded mozzarella",
+   "amount": "Mom ¼ cup · Dad ⅓ cup",
+   "id": "i092"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Tomato",
+   "amount": "1, shared",
+   "id": "i093"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Ground chicken",
+   "amount": "2¼ lb",
+   "id": "i094"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Egg",
+   "amount": "1",
+   "id": "i095"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Rolled oats",
+   "amount": "⅓ cup",
+   "id": "i096"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Onion",
+   "amount": "½",
+   "id": "i097"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Garlic",
+   "amount": "2 cloves",
+   "id": "i098"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Feta",
+   "amount": "2 oz",
+   "id": "i099"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Whole-wheat couscous, dry",
+   "amount": "2 cups",
+   "id": "i100"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Carrots",
+   "amount": "1½ lb",
+   "id": "i101"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Chickpeas",
+   "amount": "2 cans, drained",
+   "id": "i102"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Olive oil",
+   "amount": "2 tbsp",
+   "id": "i103"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (set aside 4 small meatballs for Teddy on Friday)",
+   "ingredient": "Lemon",
+   "amount": "1",
+   "id": "i104"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Pear, soft and thin-sliced",
+   "amount": "1",
+   "id": "i105"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "½ cup each",
+   "id": "i106"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Eggs",
+   "amount": "8",
+   "id": "i107"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Black beans",
+   "amount": "¾ cup",
+   "id": "i108"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Whole-wheat tortillas",
+   "amount": "4",
+   "id": "i109"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Avocado",
+   "amount": "1",
+   "id": "i110"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Shredded cheddar",
+   "amount": "½ cup",
+   "id": "i111"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Whole-grain bread",
+   "amount": "Mom 1 · Dad 2 slices",
+   "id": "i112"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Peanut butter (allergy-safe)",
+   "amount": "Mom 1 tbsp · Dad 1½ tbsp",
+   "id": "i113"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Banana",
+   "amount": "Mom ½ · Dad 1",
+   "id": "i114"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt (side)",
+   "amount": "½ cup each",
+   "id": "i115"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Whole-wheat tortilla",
+   "amount": "1",
+   "id": "i116"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Black beans",
+   "amount": "¼ cup",
+   "id": "i117"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Shredded cheddar",
+   "amount": "¼ cup",
+   "id": "i118"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Refried beans",
+   "amount": "¼ cup",
+   "id": "i119"
+  },
+  {
+   "id": "i03j",
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: kids juice box",
+   "amount": "1 (4–6 oz)"
+  },
+  {
+   "id": "i03s",
+   "date": "2026-12-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: lunchbox snack",
+   "amount": "1 single-serve"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "Mom ¾ cup · Dad 1 cup",
+   "id": "i120"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Milk",
+   "amount": "Mom ½ cup · Dad ¾ cup",
+   "id": "i121"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Apple",
+   "amount": "1 each",
+   "id": "i122"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Rolled oats",
+   "amount": "Mom 2 tbsp · Dad ¼ cup",
+   "id": "i123"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Lean ground beef",
+   "amount": "1½ lb",
+   "id": "i124"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Lentils",
+   "amount": "2 cans, drained",
+   "id": "i125"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Crushed tomatoes",
+   "amount": "2 × 24 oz",
+   "id": "i126"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Onion",
+   "amount": "1",
+   "id": "i127"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Carrot",
+   "amount": "1",
+   "id": "i128"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Garlic",
+   "amount": "3 cloves",
+   "id": "i129"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Olive oil",
+   "amount": "1 tbsp",
+   "id": "i130"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Whole-wheat spaghetti, dry",
+   "amount": "1½ lb",
+   "id": "i131"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "French bread",
+   "amount": "½ loaf",
+   "id": "i132"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow (sauce made Wednesday)",
+   "ingredient": "Frozen spinach",
+   "amount": "1 box (10 oz)",
+   "id": "i133"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Orange",
+   "amount": "1",
+   "id": "i134"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "½ cup",
+   "id": "i135"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Frozen berries",
+   "amount": "¼ cup",
+   "id": "i136"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Honey",
+   "amount": "1 tsp",
+   "id": "i137"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "2½ cups",
+   "id": "i138"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Chia seeds",
+   "amount": "¼ cup",
+   "id": "i139"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Milk",
+   "amount": "½ cup",
+   "id": "i140"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Frozen mixed berries, cooked",
+   "amount": "2 cups",
+   "id": "i141"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Honey",
+   "amount": "1 tbsp",
+   "id": "i142"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Nut-free muesli (kids)",
+   "amount": "½ cup",
+   "id": "i143"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Iron-fortified cereal (Mom)",
+   "amount": "1 serving",
+   "id": "i144"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Pear",
+   "amount": "1 each",
+   "id": "i145"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "Mom ¾ cup · Dad 1 cup",
+   "id": "i146"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Rolled oats",
+   "amount": "Dad ¼ cup",
+   "id": "i147"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Whole-wheat spaghetti, dry",
+   "amount": "2 oz",
+   "id": "i148"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Reserved chicken meatballs",
+   "amount": "4 small",
+   "id": "i149"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Leftover meat sauce",
+   "amount": "¼ cup",
+   "id": "i150"
+  },
+  {
+   "id": "i04j",
+   "date": "2026-12-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: kids juice box",
+   "amount": "1 (4–6 oz)"
+  },
+  {
+   "id": "i04s",
+   "date": "2026-12-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy’s lunch, plus Lily’s lunchbox extras",
+   "ingredient": "Lily: lunchbox snack",
+   "amount": "1 single-serve"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Rice crackers",
+   "amount": "Mom 15 · Dad 20",
+   "id": "i151"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt (tzatziki)",
+   "amount": "1 cup",
+   "id": "i152"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Cucumber",
+   "amount": "½",
+   "id": "i153"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Garlic",
+   "amount": "1 clove",
+   "id": "i154"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "½",
+   "id": "i155"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Pizza dough",
+   "amount": "2 balls",
+   "id": "i156"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Chicken breast, raw",
+   "amount": "1 lb",
+   "id": "i157"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Sweet potato",
+   "amount": "1 lb",
+   "id": "i158"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Onions (caramelized)",
+   "amount": "2",
+   "id": "i159"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Shredded mozzarella",
+   "amount": "2 cups (8 oz)",
+   "id": "i160"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Olive oil",
+   "amount": "2 tbsp",
+   "id": "i161"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Zucchini, roasted",
+   "amount": "1",
+   "id": "i162"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Family of 4 (any extra goes to Saturday’s leftovers lunch)",
+   "ingredient": "Bell pepper, roasted",
+   "amount": "1",
+   "id": "i163"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Apple, thin slices",
+   "amount": "1",
+   "id": "i164"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Peanut butter, thin spread",
+   "amount": "1 tsp",
+   "id": "i165"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Cheddar",
+   "amount": "1 oz",
+   "id": "i166"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Banana",
+   "amount": "1",
+   "id": "i167"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Rolled oats",
+   "amount": "1½ cups",
+   "id": "i168"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Frozen mixed berries",
+   "amount": "3 cups",
+   "id": "i169"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Butter",
+   "amount": "2 tbsp",
+   "id": "i170"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Honey",
+   "amount": "2 tbsp",
+   "id": "i171"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Chia seeds",
+   "amount": "1 tbsp",
+   "id": "i172"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Plain Greek yogurt (to serve)",
+   "amount": "2 cups",
+   "id": "i173"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Iron-fortified cereal (Mom)",
+   "amount": "1 serving",
+   "id": "i174"
+  },
+  {
+   "id": "i05m",
+   "date": "2026-12-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4 (Mom also has fortified cereal)",
+   "ingredient": "Low-fat milk (with cereal)",
+   "amount": "Mom 1 cup; kids as wanted"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "Mom ¾ cup · Dad 1 cup",
+   "id": "i175"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Frozen peaches, warmed",
+   "amount": "Mom ½ cup · Dad ¾ cup",
+   "id": "i176"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Nut-free muesli",
+   "amount": "Mom 2 tbsp · Dad ¼ cup",
+   "id": "i177"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "Canned light tuna",
+   "amount": "½ can",
+   "id": "i178"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "White beans",
+   "amount": "2 tbsp",
+   "id": "i179"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "Whole-wheat tortilla",
+   "amount": "½",
+   "id": "i180"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Rice cakes",
+   "amount": "Mom 2 · Dad 3",
+   "id": "i181"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Ricotta",
+   "amount": "Mom ⅓ cup · Dad ½ cup",
+   "id": "i182"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Sun-dried tomatoes",
+   "amount": "2 tbsp each",
+   "id": "i183"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Salmon fillets",
+   "amount": "1¾ lb",
+   "id": "i184"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Lemon",
+   "amount": "1",
+   "id": "i185"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Olive oil",
+   "amount": "2 tbsp",
+   "id": "i186"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Arborio rice",
+   "amount": "2 cups",
+   "id": "i187"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Low-sodium chicken broth",
+   "amount": "32 oz + 2 cups water",
+   "id": "i188"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Roasted beets",
+   "amount": "1 lb",
+   "id": "i189"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Frozen spinach",
+   "amount": "1 box (10 oz)",
+   "id": "i190"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Onion",
+   "amount": "1",
+   "id": "i191"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Garlic",
+   "amount": "2 cloves",
+   "id": "i192"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Feta",
+   "amount": "2 oz",
+   "id": "i193"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "Cook 7 portions: 4 tonight + 3 lunches tomorrow",
+   "ingredient": "Asparagus",
+   "amount": "2 bunches",
+   "id": "i194"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Banana",
+   "amount": "1",
+   "id": "i195"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Whole-grain bread",
+   "amount": "1 slice",
+   "id": "i196"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Avocado",
+   "amount": "¼",
+   "id": "i197"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Eggs",
+   "amount": "6",
+   "id": "i198"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Whole-grain bread",
+   "amount": "6 slices",
+   "id": "i199"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Baby spinach, wilted",
+   "amount": "4 oz",
+   "id": "i200"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Avocado",
+   "amount": "1",
+   "id": "i201"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Tomato",
+   "amount": "1",
+   "id": "i202"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Family of 4",
+   "ingredient": "Olive oil",
+   "amount": "1 tbsp",
+   "id": "i203"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Shelled edamame, steamed",
+   "amount": "Mom 1 cup · Dad 1¼ cups",
+   "id": "i204"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "AM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Lemon",
+   "amount": "1 wedge each",
+   "id": "i205"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "Quinoa, dry",
+   "amount": "¼ cup",
+   "id": "i206"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "Roasted butternut squash",
+   "amount": "1 cup",
+   "id": "i207"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Teddy",
+   "ingredient": "Cooked chicken breast",
+   "amount": "2 oz",
+   "id": "i208"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Roasted carrot hummus",
+   "amount": "Mom ⅓ cup · Dad ½ cup (batch: 1 can chickpeas, ½ lb carrots, 2 tbsp tahini, ½ lemon, 1 clove garlic, 1 tbsp olive oil)",
+   "id": "i209"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Whole-wheat pita",
+   "amount": "Mom 1 · Dad 1½",
+   "id": "i210"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "PM snack",
+   "who": "Adults",
+   "serves": "Mom & Dad",
+   "ingredient": "Hard-cooked egg",
+   "amount": "1 each",
+   "id": "i211"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Apple, cooked into compote",
+   "amount": "1",
+   "id": "i212"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Whole-wheat pita",
+   "amount": "½",
+   "id": "i213"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily & Teddy",
+   "ingredient": "Roasted carrot hummus",
+   "amount": "¼ cup",
+   "id": "i214"
+  }
+ ],
+ "prep": [
+  {
+   "id": "p01",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Cook 3 cups dry brown rice; cool and refrigerate",
+   "covers": "Mon lunch, kids’ lunch, Mon fried rice (cold rice fries best)"
+  },
+  {
+   "id": "p02",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Cook 1⅓ lb chicken breast; slice and refrigerate",
+   "covers": "Mon adult and kids’ lunches, Teddy’s Wed lunch"
+  },
+  {
+   "id": "p03",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Roast 2 medium beets; make beetroot yogurt dip",
+   "covers": "Tue PM snack"
+  },
+  {
+   "id": "p04",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Make white bean dip",
+   "covers": "Mon PM snack"
+  },
+  {
+   "id": "p05",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Wash and chop broccoli, carrots, pepper strips, onion and garlic",
+   "covers": "Mon lunch and dinner"
+  },
+  {
+   "id": "p06",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Trim green beans; cut potatoes for fries and keep in water in the fridge",
+   "covers": "Tue dinner"
+  },
+  {
+   "id": "p07",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Shape 8 burger patties from 2 lb beef; wrap on the bottom shelf",
+   "covers": "Tue dinner (cook within 2 days)"
+  },
+  {
+   "id": "p08",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Mix a jar of nut-free muesli (oats and chia)",
+   "covers": "Fri kids’ breakfast, Sat parfait"
+  },
+  {
+   "id": "p09",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Bake soft apple cinnamon bites; hard-cook 2 eggs",
+   "covers": "Kids’ Mon snacks"
+  },
+  {
+   "id": "p10",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Portion edamame into snack bags",
+   "covers": "Tue AM snack"
+  },
+  {
+   "id": "p11",
+   "session": "Sunday prep",
+   "date": "2026-11-29",
+   "task": "Reminder for Monday night: soak the Bircher muesli",
+   "covers": "Tue breakfast"
+  },
+  {
+   "id": "p12",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Make and bake the chicken meatballs; set aside 4 small ones",
+   "covers": "Wed dinner, Thu lunches, Teddy’s Fri lunch"
+  },
+  {
+   "id": "p13",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Cook couscous; roast carrots and chickpeas",
+   "covers": "Wed dinner, Thu lunches"
+  },
+  {
+   "id": "p14",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Make the beef-and-lentil sauce; refrigerate",
+   "covers": "Thu dinner, Fri lunches"
+  },
+  {
+   "id": "p15",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Make tzatziki",
+   "covers": "Fri PM snack"
+  },
+  {
+   "id": "p16",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Cook the frozen berries into a compote; refrigerate",
+   "covers": "Fri breakfast"
+  },
+  {
+   "id": "p17",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Freeze kids’ yogurt popsicles",
+   "covers": "Kids’ Thu PM snack"
+  },
+  {
+   "id": "p18",
+   "session": "Wednesday prep",
+   "date": "2026-12-02",
+   "task": "Reminder for Thursday night: stir chia into yogurt and milk",
+   "covers": "Fri breakfast"
+  },
+  {
+   "id": "p19",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Cook 1¼ lb chicken breast; dice",
+   "covers": "Fri pizza, Teddy’s Sun lunch"
+  },
+  {
+   "id": "p20",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Caramelize 2 onions; roast sweet potato, zucchini and pepper",
+   "covers": "Fri pizza"
+  },
+  {
+   "id": "p21",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Roast 1 lb beets, ½ lb carrots and the butternut squash",
+   "covers": "Sat risotto, Sun hummus, Teddy’s Sun lunch"
+  },
+  {
+   "id": "p22",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Make roasted carrot hummus",
+   "covers": "Sun PM snacks"
+  },
+  {
+   "id": "p23",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Cook ¼ cup quinoa",
+   "covers": "Teddy’s Sun lunch"
+  },
+  {
+   "id": "p24",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Assemble the berry oat crumble; refrigerate unbaked",
+   "covers": "Sat breakfast"
+  },
+  {
+   "id": "p25",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Hard-cook 2 eggs",
+   "covers": "Sun PM snack"
+  },
+  {
+   "id": "p26",
+   "session": "Friday prep",
+   "date": "2026-12-04",
+   "task": "Move salmon to the fridge to thaw if frozen",
+   "covers": "Sat dinner"
+  }
+ ],
+ "farm_bag": {
+  "vendor": "Farm Bag",
+  "invoice": "58931",
+  "order_date": "2026-11-28",
+  "total": 86.5,
+  "items": [
+   {
+    "name": "Small Share (box)",
+    "producer": "Local Fare South",
+    "unit": "Small Share",
+    "qty": 1,
+    "total": 33.0,
+    "grocery_id": null,
+    "cover": "box",
+    "remaining": null,
+    "note": null
+   },
+   {
+    "name": "Beets, Red with Tops",
+    "producer": "Local Fare South",
+    "unit": "1 bunch",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": "g21",
+    "cover": "partial",
+    "remaining": "about 1 lb more",
+    "note": "A bunch is roughly 1 lb of roots; the week needs about 2 lb"
+   },
+   {
+    "name": "Broccoli",
+    "producer": "Local Fare South",
+    "unit": "1 portion",
+    "qty": 2,
+    "total": 0,
+    "grocery_id": "g08",
+    "cover": "full",
+    "remaining": null,
+    "note": "Covers both heads"
+   },
+   {
+    "name": "Kale, Red Curly",
+    "producer": "Local Fare South",
+    "unit": "1 bunch",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": null,
+    "cover": "extra",
+    "remaining": null,
+    "note": "Not on the plan: cook it into the fried rice, risotto or Sunday eggs in place of some spinach"
+   },
+   {
+    "name": "Onions, Baby Sweet with Tops",
+    "producer": "Local Fare South",
+    "unit": "1 bunch",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": "g14",
+    "cover": "partial",
+    "remaining": "3 more",
+    "note": "A bunch stands in for about 3 onions"
+   },
+   {
+    "name": "Potatoes, Sweet",
+    "producer": "Local Fare South",
+    "unit": "2.5 lbs",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": "g16",
+    "cover": "full",
+    "remaining": null,
+    "note": "Covers the pizza; 1½ lb extra"
+   },
+   {
+    "name": "Tangerines, Satsuma",
+    "producer": "Local Fare South",
+    "unit": "1 portion",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": "g31",
+    "cover": "full",
+    "remaining": null,
+    "note": "Use for the kids’ orange slices"
+   },
+   {
+    "name": "Ciabatta bread",
+    "producer": "The French Pantry",
+    "unit": "1 loaf",
+    "qty": 1,
+    "total": 0,
+    "grocery_id": "g48",
+    "cover": "full",
+    "remaining": null,
+    "note": "Use with Thursday’s spaghetti"
+   },
+   {
+    "name": "Eggs, Large Brown",
+    "producer": "Lake Meadow Naturals",
+    "unit": "1 dozen",
+    "qty": 2,
+    "total": 16.0,
+    "grocery_id": "g07",
+    "cover": "partial",
+    "remaining": "½ dozen more",
+    "note": "The week needs about 2½ dozen"
+   },
+   {
+    "name": "Pork, Ground Italian Sausage",
+    "producer": "Lake Meadow Naturals",
+    "unit": "1 lb",
+    "qty": 1,
+    "total": 9.0,
+    "grocery_id": null,
+    "cover": "extra",
+    "remaining": null,
+    "note": "Not on the plan; cook fully"
+   },
+   {
+    "name": "Pork, Uncured Bacon",
+    "producer": "Lake Meadow Naturals",
+    "unit": "12 oz",
+    "qty": 1,
+    "total": 10.5,
+    "grocery_id": null,
+    "cover": "extra",
+    "remaining": null,
+    "note": "Not on the plan; cook until crisp"
+   },
+   {
+    "name": "Micros, Broccoli",
+    "producer": "Pinky Greens Micros",
+    "unit": "3 oz",
+    "qty": 1,
+    "total": 7.0,
+    "grocery_id": null,
+    "cover": "extra",
+    "remaining": null,
+    "note": "Raw microgreens: check with Mom’s team before she eats them raw"
+   },
+   {
+    "name": "Rolls, French Baguette",
+    "producer": "The French Pantry",
+    "unit": "1 dozen",
+    "qty": 1,
+    "total": 5.0,
+    "grocery_id": null,
+    "cover": "extra",
+    "remaining": null,
+    "note": "Not on the plan; extra bread for lunches or dinners"
+   },
+   {
+    "name": "Sliced Deli Loaf, Sourdough",
+    "producer": "The French Pantry",
+    "unit": "1 loaf",
+    "qty": 1,
+    "total": 6.0,
+    "grocery_id": "g44",
+    "cover": "partial",
+    "remaining": "1 loaf more",
+    "note": "Stands in for one of the two loaves (sourdough, not whole grain)"
+   }
+  ]
+ }
+}
