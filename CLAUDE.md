@@ -69,6 +69,8 @@ Check-offs are stored per week (the list name includes `week_start`), so a new w
 - Wednesday covers Wednesday dinner through Friday morning.
 - Friday covers Friday dinner through Sunday.
 - Prep `date` values for Sunday prep are the Sunday *before* `week_start`.
+- The nanny makes Teddy’s AM snack, lunch and PM snack Monday–Friday, and the kids’ weekday snacks. Keep those meals on the plan and their ingredients on the grocery list, but give them no `prep` tasks. If the nanny’s menu uses something from a family dinner, note it on that dinner’s `serves` line instead.
+- Lily’s weekday lunchbox and all weekend kids’ food still get prep tasks.
 
 **Leftovers**
 - Monday–Thursday and Saturday dinners make 3 extra portions (Mom, Dad, Lily) for the next day's lunch. Those adult lunch rows read `Leftovers: <dinner>`.
