@@ -1,8 +1,8 @@
 # Family meals site — notes for Claude
 
-This repository is our family's weekly meal plan site: a menu with ingredient amounts, a meal tracker for Mom and Dad, prep-day checklists and a shared grocery list. It's published with GitHub Pages. Meal logs and check-offs are saved to a Google Sheet through Google Apps Script.
+This repository is our family's weekly meal plan site: a menu with ingredient amounts, a meal tracker for Mom and Dad (as planned, different or skipped, with a Past tab for plan v actual), prep-day checklists and a shared grocery list. It's published with GitHub Pages. Meal logs and check-offs are saved to a Google Sheet through Google Apps Script.
 
-**The usual job is the weekly update:** write the new `data/week.json`, run `python3 tools/build.py`, commit and push. Most weeks nothing else changes.
+**The usual job is the weekly update:** write the new `data/week.json`, run `python3 tools/build.py`, commit and push (the new archive copy and `data/archive/index.json` go with it). Most weeks nothing else changes.
 
 ## Files
 
@@ -11,7 +11,7 @@ This repository is our family's weekly meal plan site: a menu with ingredient am
 | `data/week.json` | Everything for one week: menu, targets, ingredients, prep tasks, grocery list, Farm Bag order | Every week |
 | `index.html` | The whole site: HTML, CSS and JS in one file, plus an embedded copy of `week.json` | Rarely; the embedded copy is refreshed by `tools/build.py` |
 | `tools/build.py` | Checks `week.json`, embeds it in `index.html`, archives it | Rarely |
-| `data/archive/` | One dated copy of each past week, written by `tools/build.py` | Every week (automatic) |
+| `data/archive/` | One dated copy of each past week plus `index.json`, the list of weeks the Past tab reads. Both written by `tools/build.py` | Every week (automatic) |
 | `apps-script/Code.gs` | Google Apps Script backend. It runs in Google, not from GitHub | Rarely |
 | `README.md` | One-time setup steps for people | Rarely |
 
@@ -20,11 +20,19 @@ This repository is our family's weekly meal plan site: a menu with ingredient am
 1. **Get the inputs.** Calvin will give some of these: next week's menu or changes to it, the Sunday Farm Bag order confirmation (pasted text), and anything new (a guest, a food someone is tired of, a schedule change). If no new menu is given, ask whether to repeat last week or plan a new one. Don't guess.
 2. **Write `data/week.json`** for the new week, following the household rules and the schema below. Start from the archived previous week so the structure carries over.
 3. **Run `python3 tools/build.py`.** It refuses to finish if a day is missing a meal, an id is duplicated, a Farm Bag item points at a missing grocery item, or Mom's planned iron is below target on any day. Fix and rerun until it prints `OK`.
-4. **Check the page.** Open `index.html` locally (for example `python3 -m http.server`) and click through Today, Week, Prep and Groceries, so a bad edit never goes live.
+4. **Check the page.** Open `index.html` locally (for example `python3 -m http.server`) and click through Today, Week, Past, Prep and Groceries, so a bad edit never goes live.
 5. **Commit and push** to `main`, with a message like `Week of Dec 7`. GitHub Pages republishes in about a minute.
 6. **Report back briefly:** the menu highlights, Mom's lowest iron day, grocery changes that matter (anything much bigger or smaller than usual), and anything you assumed.
 
 Check-offs are stored per week (the list name includes `week_start`), so a new week always starts with an empty grocery list and prep list. Don't clear the Google Sheet.
+
+## Plan v actual
+
+- On Today, Mom and Dad each mark their own meals: **As planned**, **Different** or **Skipped**. The kids' meals aren't tracked.
+- The Sheet's `Log` tab stores these as `ate`, `swap` and `skip`. Keep those values; old rows depend on them.
+- Different asks what was eaten instead (`note`), with calories and macros optional. Blank means not entered, and counts as zero in the totals.
+- Skipped can carry a short reason in `note`.
+- The Past tab lists every day up to today, newest first. It takes the plan from `week.json` and from `data/archive/` for earlier weeks, and the marks from the Sheet. Never delete archive files, or those weeks lose their plan.
 
 ## Household rules for planning
 
