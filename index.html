@@ -290,7 +290,7 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
     <label for="set-key">Family key</label>
     <input id="set-key" type="password" autocomplete="off">
     <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
-      <button class="ghost" value="cancel">Cancel</button>
+      <button class="ghost" type="button" id="cancel-settings">Cancel</button>
       <button class="primary" value="save" id="save-settings">Save and connect</button>
     </div>
   </form>
@@ -750,6 +750,8 @@ dialog input{width:100%;padding:8px 10px;border:1px solid var(--line);border-rad
   document.querySelectorAll('.who button').forEach((b) => b.addEventListener('click', () => { person = b.dataset.person; store.set('person', person); swapOpen = null; render(); }));
 
   const dlg = $('#settings');
+  // Cancel is a plain button, so pressing Enter in the form saves instead of cancelling
+  $('#cancel-settings').addEventListener('click', () => dlg.close('cancel'));
   $('#open-settings').addEventListener('click', () => { const c = cfg(); $('#set-url').value = c.url; $('#set-key').value = c.key; dlg.showModal(); });
   dlg.addEventListener('close', () => {
     if (dlg.returnValue !== 'save') return;
