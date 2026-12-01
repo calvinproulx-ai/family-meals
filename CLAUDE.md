@@ -14,6 +14,7 @@ This repository is our family's weekly meal plan site: a menu with ingredient am
 | `data/archive/` | One dated copy of each past week plus `index.json`, the list of weeks the Past tab reads. Both written by `tools/build.py` | Every week (automatic) |
 | `apps-script/Code.gs` | Google Apps Script backend. It runs in Google, not from GitHub | Rarely |
 | `README.md` | One-time setup steps for people | Rarely |
+| `config.js` | The Apps Script web app link, the site's only setting | Almost never |
 
 ## Weekly update, step by step
 
@@ -129,6 +130,7 @@ Ids only need to be unique within a week (`g01…` for grocery, `i001…` for in
 ## Don'ts
 
 - Don't edit the embedded `<script id="week-data">` block by hand. `tools/build.py` writes it.
-- Don't put the Apps Script URL, the family key or any medical diagnosis in this repository. It's public.
+- Don't put any medical diagnosis in this repository. It's public.
+- The Apps Script web app link lives in `config.js` and there is no passphrase. Calvin chose this so the site works like the nanny planner, with nothing to set up on a phone. It means anyone who has the site address can read and change the meal log and check-offs, so don't store anything more private in the Sheet.
 - Don't change `apps-script/Code.gs` unless asked. If you do, tell Calvin to redeploy with Deploy → Manage deployments → edit → New version, which keeps the same URL.
 - Don't rename the Sheet tabs (`Log`, `Ticks`) or their columns. The site depends on them.
