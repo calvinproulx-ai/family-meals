@@ -4,9 +4,12 @@
 
 /**
  * Family Meals — Google Apps Script backend.
- * Paste into Extensions > Apps Script on a new Google Sheet.
- * Set Script Property FAMILY_KEY (Project Settings > Script properties),
- * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
+ * Paste into Extensions > Apps Script on a new Google Sheet, then
+ * Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone)
+ * and put the web app URL in config.js.
+ *
+ * There is no passphrase, the same as the nanny planner: anyone who has the
+ * web app link can read and change the two tabs below, and nothing else.
  *
  * Sheets created automatically:
  *   Log   — one row per person, day and meal slot. status is ate (as planned),
@@ -15,17 +18,27 @@
  */
 const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
+const PEOPLE = ['Mom', 'Dad'];
+const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
+const STATUSES = ['ate', 'swap', 'skip'];
 
 function doGet(e) {
-  const p = (e && e.parameter) || {};
-  if (!okKey_(p.key)) return out_({ ok: false, error: 'bad_key' });
   return out_(state_());
 }
 
 function doPost(e) {
   let b;
   try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
-  if (!okKey_(b.key)) return out_({ ok: false, error: 'bad_key' });
+  if (!b || typeof b !== 'object') return out_({ ok: false, error: 'bad_json' });
+  // Only accept writes shaped like the ones the site sends
+  if (b.action === 'log') {
+    if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
+        (b.status && STATUSES.indexOf(b.status) < 0)) return out_({ ok: false, error: 'bad_request' });
+  } else if (b.action === 'tick') {
+    if (!/^[a-z]{1,20}:\d{4}-\d{2}-\d{2}$/.test(String(b.list)) || !/^[^\x00-\x1f|]{1,60}$/.test(String(b.item))) return out_({ ok: false, error: 'bad_request' });
+  } else {
+    return out_({ ok: false, error: 'bad_action' });
+  }
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
@@ -35,11 +48,9 @@ function doPost(e) {
         id: id, date: b.date, person: b.person, slot: b.slot, status: b.status,
         kcal: num_(b.kcal), protein: num_(b.protein), fat: num_(b.fat), carbs: num_(b.carbs), note: text_(b.note)
       } : null);
-    } else if (b.action === 'tick') {
-      const id = b.list + '|' + b.item;
-      upsert_('Ticks', TICK_H, id, b.done ? { id: id, list: b.list, item: b.item, done: true } : null);
     } else {
-      return out_({ ok: false, error: 'bad_action' });
+      const id = b.list + '|' + b.item;
+      upsert_('Ticks', TICK_H, id, b.done ? { id: id, list: String(b.list), item: String(b.item), done: true } : null);
     }
     return out_(state_());
   } finally {
@@ -51,16 +62,11 @@ function state_() {
   return { ok: true, log: rows_('Log', LOG_H), ticks: rows_('Ticks', TICK_H) };
 }
 
-function okKey_(key) {
-  const k = PropertiesService.getScriptProperties().getProperty('FAMILY_KEY');
-  return !!k && key === k;
-}
-
 // Blank stays blank, so "calories not entered" is different from zero
 function num_(v) {
   if (v === '' || v === null || v === undefined) return '';
   const n = Number(v);
-  return isFinite(n) ? n : '';
+  return isFinite(n) && n >= 0 && n < 100000 ? n : '';
 }
 
 // Short free text. Leading = + @ are dropped so a note can never run as a formula
