@@ -35,6 +35,16 @@ Check-offs are stored per week (the list name includes `week_start`), so a new w
 - Skipped can carry a short reason in `note`.
 - The Past tab lists every day up to today, newest first. It takes the plan from `week.json` and from `data/archive/` for earlier weeks, and the marks from the Sheet. Never delete archive files, or those weeks lose their plan.
 
+## Look and feel
+
+The site has a warm cookbook look, chosen by Calvin on Dec 1, 2026: cream paper, terracotta and deep green, Fraunces for headings and dish names, Instrument Sans for everything else.
+
+- Colors are CSS variables at the top of the style block in `index.html` (`--paper`, `--card`, `--panel`, `--terra`, `--green`, `--gold`, `--beet`), with a dark set under `prefers-color-scheme: dark`. Change colors there, not on single rules, and keep text contrast at 4.5:1 or better in both sets.
+- Terracotta is the accent (selected tab, Mom/Dad switch, labels). Green means done or on target, gold means "Different" or below target, beet means over target or a problem.
+- The drawn icons live in one hidden SVG sprite at the top of `<body>`: one for each meal slot (`i-breakfast`, `i-am-snack`, `i-lunch`, `i-pm-snack`, `i-dinner`) and one for each tab. A new meal slot or tab needs its own symbol.
+- Seasonal touches are automatic. `setSeason()` reads the month of the plan week's middle day and sets the small heading above the title, the ornament under it (`s-holiday`, `s-winter`, `s-spring`, `s-summer`, `s-autumn`) and the `--season` accent color. December is holiday, January and February winter, March to May spring, June to August summer, September to November autumn. Nothing in `week.json` controls it.
+- In Mom and Dad's meals, text after the first ` · ` in a meal name shows as an italic note under the dish. Put the dish first and any note after it.
+
 ## Household rules for planning
 
 **People**
