@@ -276,7 +276,8 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     <button role="tab" data-tab="notes" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-notes"/></svg><span>Notes</span></button>
   </nav>
 
-  <section id="today" data-panel="today">
+  <!-- The tab sections carry no id on purpose: an id matching the #tab in the address would make the browser jump past the header on load. -->
+  <section data-panel="today">
     <div class="plates" id="plates" role="group" aria-label="Pick a day"></div>
     <div class="block">
       <h2 id="day-title"></h2>
@@ -299,7 +300,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     </div>
   </section>
 
-  <section id="week" data-panel="week" hidden>
+  <section data-panel="week" hidden>
     <div class="block">
       <h2>This week so far</h2>
       <p class="muted small">Calories and protein logged against each day’s target.</p>
@@ -324,7 +325,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     </div>
   </section>
 
-  <section id="past" data-panel="past" hidden>
+  <section data-panel="past" hidden>
     <div class="block">
       <h2>Plan v actual</h2>
       <p class="muted small" style="margin:0">What Mom and Dad marked for each day, newest first: as planned, different or skipped. Mark meals on the Today tab; tap a day’s plate there to fix an earlier day.</p>
@@ -333,7 +334,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     <div class="row-actions"><button class="ghost" id="past-more" hidden>Show an earlier week</button></div>
   </section>
 
-  <section id="prep" data-panel="prep" hidden>
+  <section data-panel="prep" hidden>
     <div class="block">
       <h2>Prep days: Sunday, Wednesday, Friday</h2>
       <p class="muted small" style="margin:0">Each meal on Today lists its ingredients (spices left out). Family amounts are the whole batch. Plate Dad’s portion about 1½× Mom’s, and each child about half of Mom’s. Check-offs are shared, so you can split the work.</p>
@@ -352,7 +353,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     </div>
   </section>
 
-  <section id="groceries" data-panel="groceries" hidden>
+  <section data-panel="groceries" hidden>
     <div class="block" id="farmbag"></div>
     <div class="block">
       <h2>Grocery order — family of four</h2>
@@ -366,7 +367,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     </div>
   </section>
 
-  <section id="notes" data-panel="notes" hidden>
+  <section data-panel="notes" hidden>
     <div class="block">
       <h2>Food safety for Mom</h2>
       <ul class="notes">
