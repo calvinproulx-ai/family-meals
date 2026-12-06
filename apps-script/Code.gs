@@ -9,20 +9,29 @@
  * and put the web app URL in config.js.
  *
  * There is no passphrase, the same as the nanny planner: anyone who has the
- * web app link can read and change the two tabs below, and nothing else.
+ * web app link can read and change the tabs below, and nothing else.
  *
  * Sheets created automatically:
  *   Log   — one row per person, day and meal slot. status is ate (as planned),
  *           swap (different; note says what was eaten instead) or skip (skipped; note says why)
  *   Ticks — shared check-offs for the grocery list and prep sessions
+ *   Stock — shared on-hand quantities for the weekly grocery list
  */
 const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
+const STOCK_H = ['id', 'week', 'key', 'quantity', 'updated'];
 const PEOPLE = ['Mom', 'Dad'];
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
 
 function doGet(e) {
+  if (e && e.parameter && e.parameter.stock) {
+    const week = e.parameter.stock;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(week)) return out_({ ok: false, error: 'bad_request' });
+    const lock = LockService.getScriptLock();
+    lock.waitLock(10000);
+    try { return out_(stockState_(week)); } finally { lock.releaseLock(); }
+  }
   return out_(state_());
 }
 
@@ -30,6 +39,7 @@ function doPost(e) {
   let b;
   try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
   if (!b || typeof b !== 'object') return out_({ ok: false, error: 'bad_json' });
+  if (b.action === 'stock') return out_(saveStock_(b));
   // Only accept writes shaped like the ones the site sends
   if (b.action === 'log') {
     if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
@@ -56,6 +66,51 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
+}
+
+function stockState_(week) {
+  const items = rows_('Stock', STOCK_H).filter(function (row) { return String(row.week) === week; })
+    .map(function (row) { return [row.key, Number(row.quantity)]; });
+  return { ok: true, week: week, stock: items };
+}
+
+function validStockKey_(key) {
+  if (typeof key !== 'string' || key.length > 240 || /[\x00-\x1f]/.test(key)) return false;
+  try {
+    const parts = JSON.parse(key);
+    return Array.isArray(parts) && parts.length === 2 &&
+      parts.every(function (part) { return typeof part === 'string' && part.trim().length > 0; });
+  } catch (err) { return false; }
+}
+
+function saveStock_(b) {
+  if (typeof b.week !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(b.week) ||
+      !Array.isArray(b.changes) || b.changes.length < 1 || b.changes.length > 250 ||
+      !b.changes.every(function (row) {
+        return Array.isArray(row) && row.length === 2 && validStockKey_(row[0]) &&
+          typeof row[1] === 'number' && isFinite(row[1]) && row[1] >= 0 && row[1] <= 100000;
+      })) return { ok: false, error: 'bad_request' };
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sheet = sheet_('Stock', STOCK_H);
+    if (sheet.getLastRow() === 1) sheet.getRange('D:D').setNumberFormat('0.###');
+    const values = sheet.getDataRange().getValues().slice(1);
+    const indexes = new Map(values.map(function (row, i) { return [String(row[0]), i]; }));
+    const now = new Date();
+    b.changes.forEach(function (change) {
+      const id = b.week + '|' + change[0];
+      const row = [id, b.week, change[0], change[1], now];
+      if (indexes.has(id)) values[indexes.get(id)] = row;
+      else { indexes.set(id, values.length); values.push(row); }
+    });
+    const needed = values.length + 1 - sheet.getMaxRows();
+    if (needed > 0) sheet.insertRowsAfter(sheet.getMaxRows(), needed);
+    sheet.getRange(2, 1, values.length, STOCK_H.length).setValues(values);
+    SpreadsheetApp.flush();
+    return stockState_(b.week);
+  } finally { lock.releaseLock(); }
 }
 
 function state_() {
