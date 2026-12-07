@@ -90,6 +90,7 @@ The site has a warm cookbook look, chosen by Calvin on Dec 1, 2026: cream paper,
 - The drawn icons live in one hidden SVG sprite at the top of `<body>`: one for each meal slot (`i-breakfast`, `i-am-snack`, `i-lunch`, `i-pm-snack`, `i-dinner`) and one for each tab. A new meal slot or tab needs its own symbol.
 - Seasonal touches are automatic. `setSeason()` reads the month of the plan week's middle day and sets the small heading above the title, the ornament under it (`s-holiday`, `s-winter`, `s-spring`, `s-summer`, `s-autumn`) and the `--season` accent color. December is holiday, January and February winter, March to May spring, June to August summer, September to November autumn. Nothing in `week.json` controls it.
 - In Mom and Dad's meals and in desserts, text after the first ` · ` in a meal name shows as an italic note under the dish. Put the dish first and any note or method after it.
+- The "Family HQ" button at the top of the header (`a.home`) goes back to the family home page. The nanny tracker has the same button. Keep it when the header changes.
 - The tab sections carry no `id` on purpose. An id matching the `#tab` in the address would make the browser jump past the header.
 
 ## Household rules for planning
