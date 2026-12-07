@@ -16,10 +16,18 @@
  *           swap (different; note says what was eaten instead) or skip (skipped; note says why)
  *   Ticks — shared check-offs for the grocery list and prep sessions
  *   Stock — shared on-hand quantities for the weekly grocery list
+ *   Tasks — the Family HQ's shared task lists (one row per task)
+ *   Links — the Family HQ's quick links
+ *
+ * The Family HQ home page (repository family-hq) uses this same web app.
  */
 const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
 const STOCK_H = ['id', 'week', 'key', 'quantity', 'updated'];
+const TASK_H = ['id', 'list', 'due', 'owner', 'title', 'done', 'done_at', 'created', 'updated'];
+const LINK_H = ['id', 'label', 'url', 'updated'];
+const OWNERS = ['Mom', 'Dad', 'Either'];
+const HQ_MAX_ROWS = 1000;
 const PEOPLE = ['Mom', 'Dad'];
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
@@ -32,6 +40,7 @@ function doGet(e) {
     lock.waitLock(10000);
     try { return out_(stockState_(week)); } finally { lock.releaseLock(); }
   }
+  if (e && e.parameter && e.parameter.hq) return out_(hqState_());
   return out_(state_());
 }
 
@@ -40,6 +49,7 @@ function doPost(e) {
   try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
   if (!b || typeof b !== 'object') return out_({ ok: false, error: 'bad_json' });
   if (b.action === 'stock') return out_(saveStock_(b));
+  if (b.action === 'task' || b.action === 'link') return out_(saveHq_(b));
   // Only accept writes shaped like the ones the site sends
   if (b.action === 'log') {
     if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
@@ -111,6 +121,71 @@ function saveStock_(b) {
     SpreadsheetApp.flush();
     return stockState_(b.week);
   } finally { lock.releaseLock(); }
+}
+
+/* ---- Family HQ: shared task lists and quick links ---- */
+
+// Everything the HQ page needs in one reply. Ticks are included so it can show how much prep is done
+function hqState_() {
+  return { ok: true, hq: true, tasks: rows_('Tasks', TASK_H), links: rows_('Links', LINK_H), ticks: rows_('Ticks', TICK_H) };
+}
+
+// One line of plain text, trimmed to a length
+function hqText_(v, max) {
+  return text_(v).replace(/[\x00-\x1f]/g, ' ').trim().slice(0, max);
+}
+
+// Tasks and links are kept as text, so a title such as 12/25 is never turned into a date
+function hqSheet_(name, headers) {
+  const sh = sheet_(name, headers);
+  if (sh.getLastRow() === 1) sh.getRange(name === 'Tasks' ? 'A:E' : 'A:C').setNumberFormat('@');
+  return sh;
+}
+
+/**
+ * { action: 'task', op: 'save', id, list, title, owner: Mom|Dad|Either, due: 'YYYY-MM-DD' or '', done: true|false }
+ * { action: 'link', op: 'save', id, label, url: 'https://…' }
+ * { action: 'task' | 'link', op: 'delete', id }
+ * The page makes up the id (lowercase letters and digits). Every reply is the full HQ state.
+ */
+function saveHq_(b) {
+  if (typeof b.id !== 'string' || !/^[a-z0-9]{6,24}$/.test(b.id) || (b.op !== 'save' && b.op !== 'delete')) return { ok: false, error: 'bad_request' };
+  const isTask = b.action === 'task';
+  const name = isTask ? 'Tasks' : 'Links', headers = isTask ? TASK_H : LINK_H;
+  let row = null;
+  if (b.op === 'save' && isTask) {
+    const title = hqText_(b.title, 200), list = hqText_(b.list, 40);
+    const due = b.due === undefined || b.due === null ? '' : String(b.due);
+    if (!title || !list || OWNERS.indexOf(b.owner) < 0 || !/^(\d{4}-\d{2}-\d{2})?$/.test(due) || typeof b.done !== 'boolean') return { ok: false, error: 'bad_request' };
+    row = { id: b.id, list: list, due: due, owner: b.owner, title: title, done: b.done };
+  } else if (b.op === 'save') {
+    const label = hqText_(b.label, 40), url = String(b.url === undefined || b.url === null ? '' : b.url).trim();
+    // https only, so a link can never run a script or open a file
+    if (!label || url.length > 300 || !/^https:\/\/[^\s"'<>\\]+$/.test(url)) return { ok: false, error: 'bad_request' };
+    row = { id: b.id, label: label, url: url };
+  }
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sh = hqSheet_(name, headers);
+    if (row) {
+      // the row as it is now, if the task or link already exists, so its dates carry over untouched
+      const head = head_(sh, headers);
+      const old = sh.getDataRange().getValues().filter(function (r, i) { return i > 0 && String(r[0]) === b.id; })[0];
+      const was = function (k) { return old && head.indexOf(k) >= 0 ? old[head.indexOf(k)] : ''; };
+      if (!old && sh.getLastRow() > HQ_MAX_ROWS) return { ok: false, error: 'full' };
+      if (isTask) {
+        const now = new Date();
+        const wasDone = was('done') === true || String(was('done')).toUpperCase() === 'TRUE';
+        row.created = was('created') !== '' ? was('created') : now;
+        row.done_at = row.done ? (wasDone && was('done_at') !== '' ? was('done_at') : now) : '';
+      }
+    }
+    upsert_(name, headers, b.id, row);
+    return hqState_();
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 function state_() {
