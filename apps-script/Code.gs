@@ -28,6 +28,8 @@ const TASK_H = ['id', 'list', 'due', 'owner', 'title', 'done', 'done_at', 'creat
 const LINK_H = ['id', 'label', 'url', 'updated'];
 const OWNERS = ['Mom', 'Dad', 'Either'];
 const HQ_MAX_ROWS = 1000;
+// Columns that must stay exactly as typed. Without this, Sheets turns a title such as 12/25 or a due date such as 2026-12-07 into a date
+const TEXT_COLS = { Tasks: ['id', 'list', 'due', 'owner', 'title'], Links: ['id', 'label', 'url'] };
 const PEOPLE = ['Mom', 'Dad'];
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
@@ -135,7 +137,8 @@ function hqText_(v, max) {
   return text_(v).replace(/[\x00-\x1f]/g, ' ').trim().slice(0, max);
 }
 
-// Tasks and links are kept as text, so a title such as 12/25 is never turned into a date
+// Tasks and links are kept as text (see TEXT_COLS). The column format set here covers rows typed into the Sheet by hand;
+// rows the script writes get the text format cell by cell in upsert_, because appendRow ignores the column's format
 function hqSheet_(name, headers) {
   const sh = sheet_(name, headers);
   if (sh.getLastRow() === 1) sh.getRange(name === 'Tasks' ? 'A:E' : 'A:C').setNumberFormat('@');
@@ -249,6 +252,7 @@ function rows_(name, headers) {
       o[k] = r[i] instanceof Date ? Utilities.formatDate(r[i], tz, "yyyy-MM-dd'T'HH:mm:ss") : r[i];
     });
     if (name === 'Log' && /T/.test(String(o.date))) o.date = String(o.date).slice(0, 10);
+    if (name === 'Tasks' && /T/.test(String(o.due))) o.due = String(o.due).slice(0, 10);   // a due date typed into the Sheet by hand
     return o;
   });
 }
@@ -264,7 +268,14 @@ function upsert_(name, headers, id, obj) {
   }
   obj.updated = new Date();
   const row = head.map(function (k) { return obj[k] === undefined ? '' : obj[k]; });
-  if (at > 0) sh.getRange(at + 1, 1, 1, row.length).setValues([row]);
+  const keep = TEXT_COLS[name];
+  if (keep) {
+    // mark the text cells as plain text first, then write; appendRow would read "12/25" or "2026-12-07" as a date
+    const rowNo = at > 0 ? at + 1 : sh.getLastRow() + 1;
+    if (rowNo > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 1);
+    head.forEach(function (k, i) { if (keep.indexOf(k) >= 0) sh.getRange(rowNo, i + 1).setNumberFormat('@'); });
+    sh.getRange(rowNo, 1, 1, row.length).setValues([row]);
+  } else if (at > 0) sh.getRange(at + 1, 1, 1, row.length).setValues([row]);
   else sh.appendRow(row);
 }
 
