@@ -1,5 +1,5 @@
 {
- "version": "2026.12.07.5",
+ "version": "2026.12.07.6",
  "week_start": "2026-12-07",
  "title": "Week of December 7 – 13, 2026",
  "iron_target": 18,
@@ -2532,63 +2532,158 @@
    "session": "Sunday prep",
    "date": "2026-12-06",
    "task": "Chop taco peppers, wash produce and set out lunchbox supplies; set aside the shelf-stable snacks and mini treats",
-   "covers": "Monday dinner and school lunches"
+   "covers": "Monday dinner and school lunches",
+   "steps": [
+    "Slice 3 bell peppers for Monday’s taco bowls and refrigerate them covered.",
+    "Wash the produce for Monday and Tuesday: 2 limes, 4 lemons, 1 cucumber, 2.5 lb baby potatoes and 1.5 lb green beans. Trim the green beans.",
+    "Set out the lunchbox supplies for the school week: 5 juice boxes, 2 applesauce pouches, 2 meat sticks, 1 pack of yogurt melts, 6 mini marshmallows and 4 mini chocolate candies."
+   ]
   },
   {
    "id": "p2",
    "session": "Sunday prep",
    "date": "2026-12-06",
    "task": "Portion cooked turkey, cucumber and berries for Lily’s Monday lunchbox",
-   "covers": "Monday lunch"
+   "covers": "Monday lunch",
+   "steps": [
+    "Portion 3 oz cooked turkey breast and cut ¼ cucumber into thin sticks for the pinwheels. Set out 1 tortilla.",
+    "Wash ½ cup fresh berries and pack them in a small container.",
+    "On Monday morning add 1 applesauce pouch, 2 mini marshmallows and 1 juice box."
+   ]
   },
   {
    "id": "p3",
    "session": "Sunday prep",
    "date": "2026-12-06",
    "task": "Set aside lunch containers for taco beef and lemon chicken; pack after dinner",
-   "covers": "Tuesday and Wednesday lunches"
+   "covers": "Tuesday and Wednesday lunches",
+   "steps": [
+    "Set out 3 lunch containers for Monday night’s taco bowls (Mom, Dad, and taco beef for Lily’s roll-up) and 3 for Tuesday night’s lemon chicken (Mom, Dad, and chicken for Lily’s wrap).",
+    "After each dinner, also set aside Teddy’s portion for the next day: a taco bowl on Monday night, chicken for his quesadilla on Tuesday night.",
+    "Pack right after dinner in shallow containers and refrigerate within 2 hours."
+   ]
+  },
+  {
+   "id": "p10",
+   "session": "Wednesday prep",
+   "date": "2026-12-09",
+   "task": "Cut the vegetables and mix the sauce for tonight’s salmon",
+   "covers": "Wednesday dinner",
+   "steps": [
+    "Cut 2 lb broccoli into florets.",
+    "Peel 2.5 lb sweet potatoes and cut them into 1-inch cubes.",
+    "Grate the fresh ginger and juice 1 lime. Stir both into 2 tbsp sesame oil and 3 tbsp reduced-sodium soy sauce."
+   ]
   },
   {
    "id": "p4",
    "session": "Wednesday prep",
    "date": "2026-12-09",
    "task": "Reserve salmon for the adults. Pack a turkey and cucumber sourdough sandwich for Thursday’s school lunch",
-   "covers": "Thursday lunch"
+   "covers": "Thursday lunch",
+   "steps": [
+    "After dinner, set aside 2 portions of salmon with broccoli and sweet potatoes for Mom’s and Dad’s Thursday lunches. Refrigerate within 2 hours.",
+    "Make Lily’s sandwich: 3 oz cooked turkey breast and ¼ cucumber, sliced, on 2 slices of sourdough.",
+    "Wash ½ cup grapes and pack them in a small container.",
+    "Add 1 applesauce pouch, 2 mini chocolate candies and 1 juice box."
+   ]
   },
   {
    "id": "p5",
    "session": "Wednesday prep",
    "date": "2026-12-09",
    "task": "Measure oats and set out the pancake ingredients",
-   "covers": "Thursday breakfast"
+   "covers": "Thursday breakfast",
+   "steps": [
+    "Measure 1½ cups rolled oats into a covered bowl.",
+    "Set out 2 ripe bananas. Keep 3 eggs and 1 cup regular milk together in the fridge."
+   ]
   },
   {
    "id": "p6",
    "session": "Wednesday prep",
    "date": "2026-12-09",
    "task": "Measure Thursday meatball ingredients; reserve cooked meatballs and noodles Thursday night",
-   "covers": "Friday lunches and sliders"
+   "covers": "Friday lunches and sliders",
+   "steps": [
+    "Measure ½ cup rolled oats for the meatballs. Set out 2 jars of marinara and 1 lb whole-wheat pasta.",
+    "If the 2.5 lb ground turkey is frozen, move it to the fridge now so it thaws by Thursday. The 1 lb of peas stays in the freezer.",
+    "Thursday night, before serving, set aside 3 lunch portions of meatballs, pasta and peas (Mom, Dad, Lily’s thermos), Teddy’s Friday lunch (plain noodles, meatballs and peas), and enough meatballs for 6 slider buns on Friday.",
+    "Refrigerate everything within 2 hours."
+   ]
+  },
+  {
+   "id": "p11",
+   "session": "Wednesday prep",
+   "date": "2026-12-09",
+   "task": "Mid-week check: eggs, avocado and bread",
+   "covers": "Thursday and Friday",
+   "steps": [
+    "Count the eggs: Thursday and Friday need 12 (3 for pancakes, 2 for meatballs, 7 for Friday’s scramble).",
+    "Check the avocado for Friday’s toast (1 needed). Leave it on the counter if it is still firm.",
+    "Count the sourdough: Thursday and Friday need 7 slices (2 for Lily’s sandwich, 5 for Friday’s toast)."
+   ]
+  },
+  {
+   "id": "p12",
+   "session": "Friday prep",
+   "date": "2026-12-11",
+   "task": "Cook the berries for tonight’s dessert",
+   "covers": "Friday dessert",
+   "steps": [
+    "Simmer 1 cup frozen berries until soft and saucy, then cool them in the fridge.",
+    "Set out 1 cup plain Greek yogurt and 1 tsp vanilla extract for the kids to swirl in at dessert."
+   ]
   },
   {
    "id": "p7",
    "session": "Friday prep",
    "date": "2026-12-11",
    "task": "Assemble sliders and roast carrots; reserve Saturday lunch portions",
-   "covers": "Friday dinner and Saturday lunch"
+   "covers": "Friday dinner and Saturday lunch",
+   "steps": [
+    "Peel 1 lb carrots and cut them into sticks. Toss with 1 tbsp olive oil and roast until tender.",
+    "Reheat the reserved Thursday meatballs until steaming hot all the way through (165°F).",
+    "Split 6 slider buns and assemble the sliders.",
+    "Before serving, set aside Saturday’s lunch portions of sliders and carrots."
+   ]
   },
   {
    "id": "p8",
    "session": "Friday prep",
    "date": "2026-12-11",
    "task": "Portion fruit and yogurt and set aside weekend breakfast ingredients",
-   "covers": "Weekend meals and snacks"
+   "covers": "Weekend meals and snacks",
+   "steps": [
+    "Portion plain Greek yogurt for Saturday: 1 cup for the breakfast bowls and two ¾-cup tubs for the kids’ morning and afternoon snacks.",
+    "Measure 1½ cups rolled oats for Saturday’s oat bowls. The 2 cups of frozen berries stay in the freezer until morning.",
+    "Wash 2 oranges for Saturday (the kids’ morning snack and lunch).",
+    "For Sunday’s hash, wash 1 lb baby potatoes and check that there are 8 eggs (7 for the hash, 1 for Teddy’s lunch)."
+   ]
   },
   {
    "id": "p9",
    "session": "Friday prep",
    "date": "2026-12-11",
    "task": "Set aside pork, apples and vegetables; reserve cooked pork Saturday for Sunday",
-   "covers": "Saturday dinner and Sunday meals"
+   "covers": "Saturday dinner and Sunday meals",
+   "steps": [
+    "If the 2.75 lb pork tenderloin is frozen, move it to the fridge now so it thaws by Saturday.",
+    "Set out 3 apples, 2 lb sweet potatoes and 3 cans of green beans (14.5 oz each) for Saturday’s dinner. Cut the apples and sweet potatoes on Saturday, right before cooking.",
+    "Saturday night, set aside 3 lunch portions for Sunday (Mom, Dad, Lily) and refrigerate the rest of the pork and vegetables for Sunday’s leftovers dinner, within 2 hours."
+   ]
+  },
+  {
+   "id": "p13",
+   "session": "Friday prep",
+   "date": "2026-12-11",
+   "task": "Weekend check: avocado, bananas and bread",
+   "covers": "Saturday and Sunday",
+   "steps": [
+    "Check the avocado for Sunday (1 needed: half for Teddy’s lunch, half for the crispbread snack). Leave it on the counter if it is still firm.",
+    "Keep 4 bananas for the weekend: 1 for Saturday’s snack, 1 for Sunday’s snack and 2 for Sunday’s dessert.",
+    "Count the sourdough: Sunday needs 7 slices (2 for the kids’ snack, 1 for Teddy’s lunch, 4 for dinner)."
+   ]
   }
  ],
  "adult_slots": [
