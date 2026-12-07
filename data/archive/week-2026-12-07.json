@@ -1,5 +1,5 @@
 {
- "version": "2026.12.07.4",
+ "version": "2026.12.07.5",
  "week_start": "2026-12-07",
  "title": "Week of December 7 – 13, 2026",
  "iron_target": 18,
@@ -322,7 +322,7 @@
    "day": "Sat",
    "who": "Family",
    "slot": "Dinner",
-   "meal": "Pork tenderloin with apples, sweet potatoes and green beans · reserve next-day lunch portions",
+   "meal": "Pork tenderloin with apples, sweet potatoes and canned green beans · reserve next-day lunch portions",
    "iron_mg": 2
   },
   {
@@ -366,7 +366,7 @@
    "day": "Sun",
    "who": "Adults",
    "slot": "Lunch",
-   "meal": "Leftovers: Pork tenderloin with apples, sweet potatoes and green beans",
+   "meal": "Leftovers: Pork tenderloin with apples, sweet potatoes and canned green beans",
    "iron_mg": null
   },
   {
@@ -396,7 +396,7 @@
    "day": "Sun",
    "who": "Kids",
    "slot": "Lunch",
-   "meal": "Lily: pork, sweet potatoes and green beans · Teddy: egg and avocado sourdough toast"
+   "meal": "Lily: pork, sweet potatoes and canned green beans · Teddy: egg and avocado sourdough toast"
   },
   {
    "date": "2026-12-13",
@@ -1565,8 +1565,8 @@
    "slot": "Dinner",
    "who": "Family",
    "serves": "Family of 4 plus 3 lunches",
-   "ingredient": "Green beans",
-   "amount": "1.5 lb"
+   "ingredient": "Canned green beans",
+   "amount": "3 cans (14.5 oz each, drained)"
   },
   {
    "id": "i119",
@@ -2230,6 +2230,14 @@
    "change": "Adjusted for the revised week"
   },
   {
+   "id": "g64",
+   "section": "Pantry — buy only if needed",
+   "item": "Canned green beans",
+   "qty": "3 cans",
+   "note": "14.5 oz each. For Saturday’s pork dinner and Sunday leftovers.",
+   "change": "Swapped in for Saturday’s fresh green beans."
+  },
+  {
    "id": "g01",
    "section": "Pantry — buy only if needed",
    "item": "Rolled oats",
@@ -2457,9 +2465,9 @@
    "id": "g36",
    "section": "Produce",
    "item": "Green beans",
-   "qty": "3 lb",
-   "note": "",
-   "change": ""
+   "qty": "1.5 lb",
+   "note": "For Tuesday’s lemon chicken.",
+   "change": "Saturday uses canned green beans."
   },
   {
    "id": "g40",
