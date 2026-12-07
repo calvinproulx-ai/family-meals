@@ -201,6 +201,7 @@ Ids only need to be unique within a week.
 
 - The Sheet has three tabs made by the script: `Log` (meal marks), `Ticks` (prep and grocery check-offs) and `Stock` (on-hand amounts by week). The Family HQ adds `Tasks` and `Links`.
 - The site reads everything with a plain GET and writes with a POST whose body is JSON with an `action`: `log`, `tick` or `stock` for this site; `task` and `link` for the Family HQ.
+- Text that people type for the Family HQ (task titles, list names, due dates, link names) is written cell by cell as plain text (`TEXT_COLS` in the script). Google Sheets otherwise turns `12/25` or `2026-12-07` into a date, and `appendRow` does that even in a column formatted as plain text. Keep that in mind for any new tab that stores typed text.
 - `apps-script/Code.gs` in this repository is the copy of record. After changing it, paste it into the Apps Script editor attached to the Sheet and redeploy with Deploy → Manage deployments → edit → New version, which keeps the same address. A new deployment would change the address and break both sites until `config.js` is updated in both.
 
 ## Don'ts
