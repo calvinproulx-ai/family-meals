@@ -18,8 +18,9 @@
  *   Stock — shared on-hand quantities for the weekly grocery list
  *   Tasks — the Family HQ's shared task lists (one row per task)
  *   Links — the Family HQ's quick links
+ *   Thermo — the Thermo To Do planner's shared list (one row per entry; see "shared planner lists" below)
  *
- * The Family HQ home page (repository family-hq) uses this same web app.
+ * The Family HQ home page (repository family-hq) and the Thermo To Do page (repository thermo-to-do) use this same web app.
  */
 const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
@@ -31,6 +32,9 @@ const HQ_MAX_ROWS = 1000;
 // Columns that must stay exactly as typed. Without this, Sheets turns a title such as 12/25 or a due date such as 2026-12-07 into a date
 const TEXT_COLS = { Tasks: ['id', 'list', 'due', 'owner', 'title'], Links: ['id', 'label', 'url'] };
 const PEOPLE = ['Mom', 'Dad'];
+const PLAN_H = ['id', 'json', 'updated'];
+const PLAN_TABS = { thermo: 'Thermo' };   // the name a page asks for -> the tab that holds its list
+const PLAN_MAX_ROWS = 2000;
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
 
@@ -43,6 +47,11 @@ function doGet(e) {
     try { return out_(stockState_(week)); } finally { lock.releaseLock(); }
   }
   if (e && e.parameter && e.parameter.hq) return out_(hqState_());
+  if (e && e.parameter && e.parameter.plan) {
+    const lock = LockService.getScriptLock();
+    lock.waitLock(20000);
+    try { return out_(planState_(String(e.parameter.plan))); } finally { lock.releaseLock(); }
+  }
   return out_(state_());
 }
 
@@ -52,6 +61,7 @@ function doPost(e) {
   if (!b || typeof b !== 'object') return out_({ ok: false, error: 'bad_json' });
   if (b.action === 'stock') return out_(saveStock_(b));
   if (b.action === 'task' || b.action === 'link') return out_(saveHq_(b));
+  if (b.action === 'plan') return out_(savePlan_(b));
   // Only accept writes shaped like the ones the site sends
   if (b.action === 'log') {
     if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
@@ -186,6 +196,64 @@ function saveHq_(b) {
     }
     upsert_(name, headers, b.id, row);
     return hqState_();
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/* ---------- shared planner lists (the Thermo To Do page) ----------
+ * One tab per planner, one row per entry: the page's own id for the entry, and the entry itself as JSON text.
+ * The page decides what is inside an entry; this script only keeps the rows and their order.
+ *
+ * GET  ?plan=thermo                                  -> { ok, plan, items: [{ id, json }] }, in the order of the rows
+ * POST { action: 'plan', plan: 'thermo', ops: [ { op: 'save', id, json }, { op: 'delete', id } ] }
+ *                                                    -> the same reply, as the list stands after the changes
+ * A save for an id that is already there replaces that row where it is; a new id is added at the end.
+ */
+function planState_(name) {
+  const tab = PLAN_TABS[name];
+  if (!tab) return { ok: false, error: 'bad_request' };
+  const sh = sheet_(tab, PLAN_H);
+  const last = sh.getLastRow();
+  const rows = last > 1 ? sh.getRange(2, 1, last - 1, 2).getValues() : [];
+  return { ok: true, plan: name, items: rows.filter(function (r) { return r[0] !== ''; }).map(function (r) { return { id: String(r[0]), json: String(r[1]) }; }) };
+}
+
+function savePlan_(b) {
+  const tab = PLAN_TABS[b.plan];
+  if (!tab || !Array.isArray(b.ops) || b.ops.length > 500) return { ok: false, error: 'bad_request' };
+  for (let i = 0; i < b.ops.length; i++) {
+    const o = b.ops[i];
+    // ids start with a letter, so Sheets can never read one as a number or a date
+    if (!o || typeof o.id !== 'string' || !/^[A-Za-z][A-Za-z0-9_-]{0,39}$/.test(o.id) || (o.op !== 'save' && o.op !== 'delete')) return { ok: false, error: 'bad_request' };
+    if (o.op === 'save') {
+      if (typeof o.json !== 'string' || o.json.length > 40000 || o.json.charAt(0) !== '{') return { ok: false, error: 'bad_request' };
+      try { JSON.parse(o.json); } catch (err) { return { ok: false, error: 'bad_request' }; }
+    }
+  }
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const sh = sheet_(tab, PLAN_H);
+    const last = sh.getLastRow();
+    const rows = (last > 1 ? sh.getRange(2, 1, last - 1, 3).getValues() : []).filter(function (r) { return r[0] !== ''; })
+      .map(function (r) { return [String(r[0]), String(r[1]), String(r[2])]; });
+    const now = Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "yyyy-MM-dd'T'HH:mm:ss");
+    b.ops.forEach(function (o) {
+      let at = -1;
+      for (let i = 0; i < rows.length; i++) if (rows[i][0] === o.id) { at = i; break; }
+      if (o.op === 'delete') { if (at >= 0) rows.splice(at, 1); }
+      else if (at < 0) rows.push([o.id, o.json, now]);
+      else if (rows[at][1] !== o.json) rows[at] = [o.id, o.json, now];
+    });
+    if (rows.length > PLAN_MAX_ROWS) return { ok: false, error: 'full' };
+    // the new rows are written over the old ones in one go, and only what is left below them is cleared, so the list is never empty in between
+    if (rows.length) {
+      if (rows.length + 1 > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), rows.length + 1 - sh.getMaxRows());
+      sh.getRange(2, 1, rows.length, 3).setNumberFormat('@').setValues(rows);
+    }
+    if (last - 1 > rows.length) sh.getRange(rows.length + 2, 1, last - 1 - rows.length, 3).clearContent();
+    return planState_(b.plan);
   } finally {
     lock.releaseLock();
   }
