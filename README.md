@@ -28,7 +28,7 @@ It is one part of our Family HQ: https://calvinproulx-ai.github.io/family-hq/
 3. Click Deploy > New deployment. Choose type "Web app", set "Execute as" to **Me** and "Who has access" to **Anyone**, then Deploy. Approve the permission prompt.
 4. Copy the web app URL. It ends in `/exec`. Paste it between the quotes in `config.js` and commit.
 
-The Sheet gets its tabs on first use: **Log** for meals marked As planned, Different or Skipped, **Ticks** for grocery and prep check-offs, and **Stock** for on-hand grocery amounts. The Family HQ adds **Tasks** and **Links**.
+The Sheet gets its tabs on first use: **Log** for meals marked As planned, Different or Skipped, **Ticks** for grocery and prep check-offs, and **Stock** for on-hand grocery amounts. The Family HQ adds **Tasks** and **Links**, and the Thermo To Do planner adds **Thermo**.
 
 ### 3. On each phone
 Nothing to set up. Open the site and tap Mom or Dad at the top; the site remembers it on that device. Tip: add the site to your home screen.
@@ -43,4 +43,4 @@ Use Deploy > Manage deployments > edit (pencil) > Version: New version. This kee
 
 ## Privacy
 - A public repository means anyone with the link can see the menu, notes and grocery list. Make the repository private if you prefer; GitHub Pages on a private repository needs a paid GitHub plan.
-- Logs, check-offs, on-hand amounts and the Family HQ's tasks and links live in your Google Sheet, reached through the link in `config.js`. There is no passphrase, the same as the nanny planner, so anyone who has the site address can read and change them. The script can touch only that one spreadsheet.
+- Logs, check-offs, on-hand amounts, the Family HQ's tasks and links and the Thermo To Do list live in your Google Sheet, reached through the link in `config.js`. There is no passphrase, the same as the nanny planner, so anyone who has the site address can read and change them. The script can touch only that one spreadsheet.
