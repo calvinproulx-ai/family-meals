@@ -16,11 +16,13 @@
  *           swap (different; note says what was eaten instead) or skip (skipped; note says why)
  *   Ticks — shared check-offs for the grocery list and prep sessions
  *   Stock — shared on-hand quantities for the weekly grocery list
- *   Tasks — the Family HQ's shared task lists (one row per task)
+ *   Tasks — the task lists the Family HQ used to show (one row per task; kept, no page shows them now)
  *   Links — the Family HQ's quick links
  *   Thermo — the Thermo To Do planner's shared list (one row per entry; see "shared planner lists" below)
+ *   Family — the Family To Do planner's shared list, kept the same way
  *
- * The Family HQ home page (repository family-hq) and the Thermo To Do page (repository thermo-to-do) use this same web app.
+ * The Family HQ home page (repository family-hq), the Thermo To Do page (repository thermo-to-do) and the Family To Do page
+ * (repository family-to-do) use this same web app.
  */
 const LOG_H = ['id', 'date', 'person', 'slot', 'status', 'kcal', 'protein', 'fat', 'carbs', 'note', 'updated'];
 const TICK_H = ['id', 'list', 'item', 'done', 'updated'];
@@ -33,7 +35,7 @@ const HQ_MAX_ROWS = 1000;
 const TEXT_COLS = { Tasks: ['id', 'list', 'due', 'owner', 'title'], Links: ['id', 'label', 'url'] };
 const PEOPLE = ['Mom', 'Dad'];
 const PLAN_H = ['id', 'json', 'updated'];
-const PLAN_TABS = { thermo: 'Thermo' };   // the name a page asks for -> the tab that holds its list
+const PLAN_TABS = { thermo: 'Thermo', family: 'Family' };   // the name a page asks for -> the tab that holds its list
 const PLAN_MAX_ROWS = 2000;
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
@@ -201,11 +203,11 @@ function saveHq_(b) {
   }
 }
 
-/* ---------- shared planner lists (the Thermo To Do page) ----------
+/* ---------- shared planner lists (the Thermo To Do and Family To Do pages) ----------
  * One tab per planner, one row per entry: the page's own id for the entry, and the entry itself as JSON text.
  * The page decides what is inside an entry; this script only keeps the rows and their order.
  *
- * GET  ?plan=thermo                                  -> { ok, plan, items: [{ id, json }] }, in the order of the rows
+ * GET  ?plan=thermo (or family)                      -> { ok, plan, items: [{ id, json }] }, in the order of the rows
  * POST { action: 'plan', plan: 'thermo', ops: [ { op: 'save', id, json }, { op: 'delete', id } ] }
  *                                                    -> the same reply, as the list stands after the changes
  * A save for an id that is already there replaces that row where it is; a new id is added at the end.
