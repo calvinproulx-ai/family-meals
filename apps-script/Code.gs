@@ -20,6 +20,7 @@
  *   Links — the Family HQ's quick links
  *   Thermo — the Thermo To Do planner's shared list (one row per entry; see "shared planner lists" below)
  *   Family — the Family To Do planner's shared list, kept the same way
+ *   Elves  — the words of the December plan shown by the Family HQ's "Mischief Dept." page (family-hq/mischief), kept the same way
  *
  * The Family HQ home page (repository family-hq), the Thermo To Do page (repository thermo-to-do) and the Family To Do page
  * (repository family-to-do) use this same web app.
@@ -35,7 +36,7 @@ const HQ_MAX_ROWS = 1000;
 const TEXT_COLS = { Tasks: ['id', 'list', 'due', 'owner', 'title'], Links: ['id', 'label', 'url'] };
 const PEOPLE = ['Mom', 'Dad'];
 const PLAN_H = ['id', 'json', 'updated'];
-const PLAN_TABS = { thermo: 'Thermo', family: 'Family' };   // the name a page asks for -> the tab that holds its list
+const PLAN_TABS = { thermo: 'Thermo', family: 'Family', elves: 'Elves' };   // the name a page asks for -> the tab that holds its list
 const PLAN_MAX_ROWS = 2000;
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
@@ -207,7 +208,7 @@ function saveHq_(b) {
  * One tab per planner, one row per entry: the page's own id for the entry, and the entry itself as JSON text.
  * The page decides what is inside an entry; this script only keeps the rows and their order.
  *
- * GET  ?plan=thermo (or family)                      -> { ok, plan, items: [{ id, json }] }, in the order of the rows
+ * GET  ?plan=thermo (or family, elves)               -> { ok, plan, items: [{ id, json }] }, in the order of the rows
  * POST { action: 'plan', plan: 'thermo', ops: [ { op: 'save', id, json }, { op: 'delete', id } ] }
  *                                                    -> the same reply, as the list stands after the changes
  * A save for an id that is already there replaces that row where it is; a new id is added at the end.
