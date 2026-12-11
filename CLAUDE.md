@@ -51,6 +51,12 @@ Check-offs and on-hand amounts are stored per week (their keys include `week_sta
 - The Past tab lists every day up to today, newest first. It takes the plan from `week.json` and from `data/archive/` for earlier weeks, and the marks from the Sheet. Never delete archive files, or those weeks lose their plan.
 - Which meals Mom and Dad track comes from `adult_slots` in each week's file, so an older week with snacks still shows its snacks.
 
+## Week Review
+
+Open Week → Week Review. Each scheduled breakfast, lunch and dinner is rated separately for Mom & Dad and for Lily & Teddy. For shared dinners both columns use the family dinner. The week selector opens earlier menus. The buttons save to the shared Ticks tab under `review:<week_start>`; the item is `<meal-date>:<slot>:<group>:<yes|no>:<unique suffix>` and the last appended choice for the same meal date, slot and group wins. No Apps Script change is needed.
+
+Before writing a future menu, read the shared review ticks or use **Copy meal preferences**, which joins ratings to their current and archived menus. Exclude meals with an effective No for the relevant group, including leftovers and the same dish under a slightly different name. Yes meals are eligible to repeat. Keep unreviewed meals eligible and let No win when separate occurrences disagree.
+
 ## Groceries tab
 
 - **What each item is for.** Under every item, a "For" line lists the meals that use it; tapping it shows each meal with its day and amount. The site builds this from `ingredients`: an ingredient belongs to a grocery item when the two names are the same, or when the ingredient carries that item's `grocery_id`. So name each grocery item exactly like its ingredient. If they must differ (the list says "Boneless chicken breasts", the recipe says "Cooked chicken breast"), put `grocery_id` on the ingredient rows.
