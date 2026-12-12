@@ -74,9 +74,15 @@ header.top{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-ite
 .home:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
 .kicker{font:600 .74rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--season);margin:0 0 6px}
 #week-title{font-family:var(--serif);font-style:italic;font-size:1.02rem;margin:6px 0 0}
-.who{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
-.who button{border:0;background:none;padding:6px 16px;border-radius:999px}
-.who button[aria-pressed="true"]{background:var(--terra);color:var(--on)}
+.weekpick{display:flex;align-items:center;justify-content:center;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px 4px;background:var(--card);width:100%;max-width:340px;margin:0 auto;box-sizing:border-box}
+header.top{grid-template-columns:minmax(0,1fr)}
+.weekpick button{border:0;background:none;padding:4px 11px;border-radius:999px;font-size:1.15rem;line-height:1.1}
+.weekpick button:disabled{opacity:.3}
+.weekpick select{border:0;background:none;color:inherit;font:inherit;padding:4px 2px;min-width:0;flex:0 1 auto;max-width:100%;text-align:center}
+.backnote{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:10px 0 0;padding:9px 14px;border:1px dashed var(--terra);border-radius:var(--radius);font-size:.875rem}
+.who-h{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--terra);margin:0 0 7px}
+.pstats + .pstats{margin-top:16px}
+.plog{margin-top:12px;padding-top:9px;border-top:1px dashed var(--line)}
 .status{font-size:.8rem;margin:8px 0 0;color:var(--muted)}
 .status.bad{color:var(--beet)}
 
@@ -381,14 +387,16 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     <a class="home" href="https://calvinproulx-ai.github.io/family-hq/"><span aria-hidden="true">‹</span>Family HQ</a>
     <p class="kicker" id="kicker">The family table</p>
     <h1>Family meals</h1>
-    <div class="who" role="group" aria-label="Who is tracking">
-      <button data-person="Mom" aria-pressed="false">Mom</button>
-      <button data-person="Dad" aria-pressed="false">Dad</button>
+    <div class="weekpick">
+      <button type="button" id="week-prev" aria-label="Earlier week">&#8249;</button>
+      <select id="week-pick" aria-label="Which week to show"></select>
+      <button type="button" id="week-next" aria-label="Later week">&#8250;</button>
     </div>
     <p class="muted" id="week-title">Loading the week…</p>
-    <p class="muted small" id="planner-version">Version 2026.12.14.1</p>
+    <p class="muted small" id="planner-version">Version 2026.12.14.2</p>
   </header>
   <p class="status" id="sync-status"></p>
+  <p class="backnote" id="back-note" hidden><span>You are looking at an earlier week. Nothing on it can be changed.</span><button type="button" class="ghost" id="back-live">Back to this week</button></p>
   <div class="orn" aria-hidden="true"><svg viewBox="0 0 72 30"><use id="orn-use" href="#s-autumn"/></svg></div>
 
   <nav class="tabs" role="tablist" aria-label="Sections">
@@ -542,7 +550,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="week-data" type="application/json">{
- "version": "2026.12.14.1",
+ "version": "2026.12.14.2",
  "week_start": "2026-12-14",
  "title": "Week of December 14 – 16, 2026",
  "iron_target": 18,
@@ -795,7 +803,11 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   let W = null;                                   // the week's data
   let S = store.get('state', {log: [], ticks: []}); // log + ticks (server copy or local-only)
-  let person = store.get('person', '');
+  const PEOPLE = ['Mom', 'Dad'];                  // both are always shown; there is no "who am I" switch
+  let LIVE = null;                                // the week the family is actually in
+  let viewing = '';                               // the week_start on screen, LIVE's unless an earlier one was picked
+  let weekCache = new Map();                      // week_start -> week data already fetched
+  const readOnly = () => !!LIVE && viewing !== LIVE.week_start;
   let day = null;
   let swapOpen = null;
 
@@ -875,7 +887,13 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     return Math.round(W.plan.filter((r) => r.date === date && r.who !== 'Kids' && r.iron_mg != null).reduce((s, r) => s + Number(r.iron_mg), 0) * 10) / 10;
   }
   const planRow = (date, slot, who) => W.plan.find((r) => r.date === date && r.slot === slot && r.who === who);
-  const logRow = (date, slot) => S.log.find((r) => r.person === person && r.date === date && r.slot === slot);
+  const logRow = (p, date, slot) => S.log.find((r) => r.person === p && r.date === date && r.slot === slot);
+  // how much of a day has been filled in, counting both people over the day's adult meals
+  function dayFilled(date) {
+    const slots = adultSlots(W);
+    const done = slots.reduce((n, slot) => n + PEOPLE.filter((p) => logRow(p, date, slot)).length, 0);
+    return {done, total: slots.length * PEOPLE.length};
+  }
 
   function bar(value, target, mode) {
     const b = el('div', 'bar'), i = el('i');
@@ -891,14 +909,14 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     const box = $('#plates'); box.replaceChildren();
     W.days.forEach(([date, short]) => {
       const b = el('button', 'plate'); b.setAttribute('aria-pressed', date === day ? 'true' : 'false');
-      b.setAttribute('aria-label', short + (person ? ', ' + fmt(dayTotals(person, date).tot.kcal) + ' calories logged' : ''));
+      const fl = dayFilled(date);
+      b.setAttribute('aria-label', short + ', ' + fl.done + ' of ' + fl.total + ' meals marked');
       const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('aria-hidden', 'true');
       const rim = document.createElementNS(NS, 'circle'); rim.setAttribute('cx', 32); rim.setAttribute('cy', 32); rim.setAttribute('r', 27); rim.setAttribute('class', 'rim');
       const well = document.createElementNS(NS, 'circle'); well.setAttribute('cx', 32); well.setAttribute('cy', 32); well.setAttribute('r', 20); well.setAttribute('class', 'well');
       const fill = document.createElementNS(NS, 'circle'); fill.setAttribute('cx', 32); fill.setAttribute('cy', 32); fill.setAttribute('r', 27); fill.setAttribute('class', 'fill');
       const C = 2 * Math.PI * 27;
-      let pct = 0;
-      if (person) { const d = dayTotals(person, date); pct = d.tgt.kcal ? Math.min(1, d.tot.kcal / d.tgt.kcal) : 0; }
+      const pct = fl.total ? fl.done / fl.total : 0;
       fill.setAttribute('stroke-dasharray', (C * pct) + ' ' + C);
       if (pct <= 0) fill.setAttribute('stroke-opacity', '0');
       const lbl = document.createElementNS(NS, 'text'); lbl.setAttribute('x', 32); lbl.setAttribute('y', 38); lbl.setAttribute('text-anchor', 'middle'); lbl.setAttribute('class', 'lbl');
@@ -912,15 +930,19 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function renderStats() {
     $('#day-title').textContent = (W.days.find((d) => d[0] === day) || [])[2] || '';
-    const box = $('#day-stats'); box.replaceChildren();
-    if (!person) { box.append(el('p', 'muted', 'Choose Mom or Dad at the top to see your targets and start logging.')); return; }
-    const {tot, tgt} = dayTotals(person, day);
-    [['kcal', 'Calories', ''], ['protein', 'Protein', ' g'], ['fat', 'Fat', ' g'], ['carbs', 'Carbs', ' g']].forEach(([k, label, unit]) => {
-      const s = el('div', 'stat');
-      const v = el('div', 'v num', fmt(tot[k])); v.append(el('small', null, ' / ' + fmt(tgt[k]) + unit));
-      const left = tgt[k] - tot[k];
-      s.append(el('div', 'k', label), v, bar(tot[k], tgt[k]), el('div', 'muted small', left >= 0 ? fmt(left) + unit + ' left' : fmt(-left) + unit + ' over'));
-      box.append(s);
+    const box = $('#day-stats'); box.className = ''; box.replaceChildren();
+    PEOPLE.forEach((p) => {
+      const {tot, tgt} = dayTotals(p, day);
+      const wrap = el('div', 'pstats'); wrap.append(el('div', 'who-h', p));
+      const grid = el('div', 'stats');
+      [['kcal', 'Calories', ''], ['protein', 'Protein', ' g'], ['fat', 'Fat', ' g'], ['carbs', 'Carbs', ' g']].forEach(([k, label, unit]) => {
+        const s = el('div', 'stat');
+        const v = el('div', 'v num', fmt(tot[k])); v.append(el('small', null, ' / ' + fmt(tgt[k]) + unit));
+        const left = tgt[k] - tot[k];
+        s.append(el('div', 'k', label), v, bar(tot[k], tgt[k]), el('div', 'muted small', left >= 0 ? fmt(left) + unit + ' left' : fmt(-left) + unit + ' over'));
+        grid.append(s);
+      });
+      wrap.append(grid); box.append(wrap);
     });
   }
 
@@ -951,12 +973,13 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function renderAdultMeals() {
     const ul = $('#adult-meals'); ul.replaceChildren();
-    const t = person ? targetsFor(person) : {};
+    const T = {}; PEOPLE.forEach((p) => { T[p] = targetsFor(p); });
     adultSlots(W).forEach((slot) => {
       const who = (slot === 'Breakfast' || slot === 'Dinner') ? 'Family' : 'Adults';
       const row = planRow(day, slot, who);
       const li = el('li', 'meal');
-      const top = mealHead(slot, TIMES[slot] + (who === 'Family' ? ' · family' : ''), t[slot] ? fmt(t[slot].kcal) + ' kcal · ' + t[slot].protein + ' g protein' : '');
+      const top = mealHead(slot, TIMES[slot] + (who === 'Family' ? ' · family' : ''),
+        PEOPLE.map((p) => (T[p][slot] ? p + ' ' + fmt(T[p][slot].kcal) + ' kcal' : '')).filter(Boolean).join(' · '));
       // the dish, then any note after the first middle dot as an italic line under it
       const parts = row ? row.meal.split(' · ') : ['—'];
       li.append(top, el('div', 'name', parts[0]));
@@ -973,37 +996,41 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
         if (portions) section.append(portions);
         li.append(section);
       }
-      if (person) {
-        const cur = logRow(day, slot);
+      PEOPLE.forEach((p) => {
+        const key = p + '|' + slot;
+        const cur = logRow(p, day, slot);
+        const box = el('div', 'plog');
+        box.append(el('div', 'who-h', p));
         const acts = el('div', 'acts');
         [['ate', 'As planned', ''], ['swap', 'Different', 'diff'], ['skip', 'Skipped', 'skip']].forEach(([st, label, cls]) => {
           const b = el('button', 'act ' + cls, label);
           b.setAttribute('aria-pressed', cur && cur.status === st ? 'true' : 'false');
+          b.setAttribute('aria-label', p + ': ' + label + ' for ' + slot.toLowerCase());
           b.addEventListener('click', () => {
-            if (st === 'swap') { swapOpen = swapOpen === slot ? null : slot; render(); return; }
-            saveLog({date: day, person, slot, status: cur && cur.status === st ? '' : st});
+            if (st === 'swap') { swapOpen = swapOpen === key ? null : key; render(); return; }
+            saveLog({date: day, person: p, slot, status: cur && cur.status === st ? '' : st});
           });
           acts.append(b);
         });
-        li.append(acts);
+        box.append(acts);
         const wasSwap = !!cur && cur.status === 'swap';
-        if (wasSwap && swapOpen !== slot) li.append(el('div', 'logline', hadText(cur)));
+        if (wasSwap && swapOpen !== key) box.append(el('div', 'logline', hadText(cur)));
         if (cur && cur.status === 'skip') {
           const why = el('input', 'why'); why.type = 'text'; why.maxLength = 200; why.placeholder = 'Why? (optional)'; why.value = cur.note || '';
-          why.setAttribute('aria-label', 'Why was ' + slot + ' skipped?');
-          const p0 = person, d0 = day;
+          why.setAttribute('aria-label', 'Why did ' + p + ' skip ' + slot.toLowerCase() + '?');
+          const d0 = day;
           why.addEventListener('change', () => {
             const note = why.value.trim();
             // wait a moment so a tap on another button still lands before the list redraws
             setTimeout(() => {
-              const now = S.log.find((r) => r.person === p0 && r.date === d0 && r.slot === slot);
-              if (now && now.status === 'skip' && (now.note || '') !== note) saveLog({date: d0, person: p0, slot, status: 'skip', note});
+              const now = S.log.find((r) => r.person === p && r.date === d0 && r.slot === slot);
+              if (now && now.status === 'skip' && (now.note || '') !== note) saveLog({date: d0, person: p, slot, status: 'skip', note});
             }, 250);
           });
-          li.append(why);
+          box.append(why);
         }
-        const form = el('div', 'swap' + (swapOpen === slot ? ' open' : ''));
-        const noteLabel = el('label', 'wide', 'What did you have instead?');
+        const form = el('div', 'swap' + (swapOpen === key ? ' open' : ''));
+        const noteLabel = el('label', 'wide', 'What did ' + p + ' have instead?');
         const note = el('input'); note.type = 'text'; note.maxLength = 200; note.value = wasSwap ? (cur.note || '') : '';
         noteLabel.append(note); form.append(noteLabel);
         const inputs = {};
@@ -1015,14 +1042,15 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
         form.append(el('p', 'muted small hint', 'Calories and macros are optional. Leave them blank if you don’t know them.'));
         const save = el('button', 'primary', 'Save');
         save.addEventListener('click', () => {
-          const b = {date: day, person, slot, status: 'swap', note: note.value.trim()};
+          const b = {date: day, person: p, slot, status: 'swap', note: note.value.trim()};
           for (const k in inputs) b[k] = inputs[k].value === '' ? '' : Number(inputs[k].value);
           swapOpen = null; saveLog(b);
         });
         const cancel = el('button', 'ghost', 'Cancel'); cancel.addEventListener('click', () => { swapOpen = null; render(); });
         form.append(save, cancel);
-        li.append(form);
-      }
+        box.append(form);
+        li.append(box);
+      });
       ul.append(li);
     });
   }
@@ -1045,16 +1073,16 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function renderWeek() {
     const box = $('#week-progress'); box.replaceChildren();
-    if (!person) box.append(el('p', 'muted', 'Choose Mom or Dad at the top to see the week.'));
-    else {
+    PEOPLE.forEach((p) => {
+      box.append(el('div', 'who-h', p));
       const h = el('div', 'weekrow'); h.append(el('span'), el('span', 'muted small', 'Calories'), el('span', 'muted small', 'Protein')); box.append(h);
       W.days.forEach(([date, short]) => {
-        const {tot, tgt} = dayTotals(person, date);
+        const {tot, tgt} = dayTotals(p, date);
         const r = el('div', 'weekrow'); r.append(el('span', 'slot', short));
         [['kcal', ''], ['protein', ' g']].forEach(([k, u]) => { const c = el('div'); c.append(el('span', 'num small', fmt(tot[k]) + ' / ' + fmt(tgt[k]) + u), bar(tot[k], tgt[k])); r.append(c); });
         box.append(r);
       });
-    }
+    });
     $('#iron-target').textContent = W.iron_target;
     const iw = $('#iron-week'); iw.replaceChildren();
     W.days.forEach(([date, short]) => { const r = el('div', 'weekrow two'); r.append(el('span', 'slot', short), ironLine(date)); iw.append(r); });
@@ -1376,7 +1404,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   function renderPast() {
     const box = $('#past-list'); box.replaceChildren();
     const today = todayIso();
-    [W].concat(olderWeeks).forEach((w) => {
+    [LIVE || W].concat(olderWeeks).forEach((w) => {
       w.days.filter((d) => d[0] <= today).reverse().forEach((d) => {
         const b = el('div', 'block');
         const head = el('div', 'pday-head'); head.append(el('h2', null, d[2]));
@@ -1446,7 +1474,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function renderReview() {
     const picker = $('#review-week');
-    const dates = [...new Set([W.week_start, ...reviewDates])].filter((date) => date <= todayIso()).sort().reverse();
+    const dates = [...new Set([(LIVE || W).week_start, ...reviewDates])].filter((date) => date <= todayIso()).sort().reverse();
     if (!dates.length) dates.push(W.week_start);
     const selected = picker.value || reviewWeek?.week_start || dates[0];
     picker.replaceChildren(...dates.map((date) => {
@@ -1572,18 +1600,33 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function render() {
     if (!W) return;
-    document.querySelectorAll('.who button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.person === person ? 'true' : 'false'));
     renderPlates(); renderStats();
     $('#iron-today').replaceChildren(ironLine(day));
     renderAdultMeals(); renderKidMeals(); renderWeek(); renderPast(); renderReview(); renderPrep(); renderGroceries(); trimTree();
+    lockEarlierWeek();
+  }
+
+  // An earlier week is there to be read, not changed: everything that would write is switched off.
+  // Picking a day, copying the grocery list and the Past and Week Review tabs still work.
+  function lockEarlierWeek() {
+    const ro = readOnly();
+    const keep = new Set(['copy-list', 'download-list', 'copy-surplus', 'surplus-items', 'past-more', 'back-live']);
+    ['today', 'week', 'prep', 'groceries'].forEach((name) => {
+      const sec = document.querySelector('[data-panel="' + name + '"]');
+      if (!sec) return;
+      sec.querySelectorAll('button, input, textarea, select').forEach((e) => {
+        if (keep.has(e.id) || e.classList.contains('plate') || e.dataset.tab || e.dataset.openTab) return;
+        e.disabled = ro;
+      });
+    });
+    $('#back-note').hidden = !ro;
   }
 
   // ---------- wiring ----------
   function showTab(t) {
     document.querySelectorAll('nav.tabs button').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === t ? 'true' : 'false'));
     document.querySelectorAll('[data-panel]').forEach((s) => { s.hidden = s.dataset.panel !== t; });
-    if (t === 'review' && !reviewWeek && $('#review-week').value && $('#review-week').value !== W?.week_start) chooseReviewWeek();
-    if (t === 'preview') $('#preview-title').focus({preventScroll: true});
+    if (t === 'review' && !reviewWeek && $('#review-week').value && $('#review-week').value !== LIVE?.week_start) chooseReviewWeek();
     if (location.hash.slice(1) !== t) history.replaceState(null, '', '#' + t);
   }
   document.querySelectorAll('nav.tabs button').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
@@ -1591,7 +1634,47 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   $('#review-week').addEventListener('change', chooseReviewWeek);
   $('#copy-review').addEventListener('click', copyReview);
   window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (document.querySelector('[data-panel="' + h + '"]')) showTab(h); });
-  document.querySelectorAll('.who button').forEach((b) => b.addEventListener('click', () => { person = b.dataset.person; store.set('person', person); swapOpen = null; render(); }));
+  // ---------- which week is on screen ----------
+  const weekLabel = (ws) => 'Week of ' + new Date(ws + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  function renderWeekPick() {
+    const sel = $('#week-pick'); sel.replaceChildren();
+    const all = [...new Set([LIVE.week_start, ...reviewDates])].sort().reverse();
+    all.forEach((ws) => { const o = el('option', null, weekLabel(ws) + (ws === LIVE.week_start ? ' · this week' : '')); o.value = ws; sel.append(o); });
+    sel.value = viewing;
+    const at = all.indexOf(viewing);
+    $('#week-prev').disabled = at < 0 || at >= all.length - 1;   // the list runs newest first
+    $('#week-next').disabled = at <= 0;
+  }
+  async function showWeek(ws) {
+    if (!ws || ws === viewing) return;
+    let w = weekCache.get(ws);
+    if (!w) {
+      setStatus('Opening the week of ' + ws + '…');
+      try {
+        const r = await fetch('data/archive/week-' + ws + '.json', {cache: 'no-cache'});
+        if (!r.ok) throw new Error();
+        w = await r.json(); weekCache.set(ws, w);
+      } catch (e) { toast('Couldn’t open the week of ' + ws + '.'); renderWeekPick(); return; }
+    }
+    W = w; viewing = ws; swapOpen = null;
+    localStock = store.get(wk('stock'), {}) || {};
+    stockEdits = new Map(readOnly() ? [] : store.get(wk('stockpending'), []));
+    $('#week-title').textContent = W.title;
+    const today = todayIso();
+    day = W.days.some((d) => d[0] === today) ? today : W.days[0][0];
+    renderWeekPick(); render();
+    setStatus(readOnly() ? 'Showing an earlier week.' : '');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+  function stepWeek(by) {
+    const all = [...new Set([LIVE.week_start, ...reviewDates])].sort().reverse();
+    const at = all.indexOf(viewing);
+    if (at >= 0 && all[at + by]) showWeek(all[at + by]);
+  }
+  $('#week-pick').addEventListener('change', (e) => showWeek(e.target.value));
+  $('#week-prev').addEventListener('click', () => stepWeek(1));
+  $('#week-next').addEventListener('click', () => stepWeek(-1));
+  $('#back-live').addEventListener('click', () => showWeek(LIVE.week_start));
 
   try { localStorage.removeItem('fm:cfg'); } catch {} // link and key saved by the old Settings box, no longer used
   document.querySelectorAll('[data-save-stock]').forEach((button) => button.addEventListener('click', saveStock));
@@ -1628,7 +1711,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   const embedded = () => JSON.parse(document.getElementById('week-data').textContent);
   fetch('data/week.json', {cache: 'no-cache'}).then((r) => { if (!r.ok) throw new Error(); return r.json(); }).catch(() => embedded()).then((w) => {
-    W = w;
+    W = w; LIVE = w; viewing = w.week_start; weekCache.set(w.week_start, w);
     localStock = store.get(wk('stock'), {}) || {};
     stockEdits = new Map(store.get(wk('stockpending'), []));
     if (stockEdits.size) setStockStatus('Amounts on this device still need to be shared.');
@@ -1639,10 +1722,11 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     const iso = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
     day = W.days.some((d) => d[0] === iso) ? iso : W.days[0][0];
     const h = location.hash.slice(1); if (document.querySelector('[data-panel="' + h + '"]')) showTab(h);
-    render(); refreshShared();
+    renderWeekPick(); render(); refreshShared();
     // earlier weeks for the Past tab; the newest one loads straight away
     fetch('data/archive/index.json', {cache: 'no-cache'}).then((r) => (r.ok ? r.json() : {weeks: []})).then((j) => {
       reviewDates = (j.weeks || []).filter((date) => /^\d{4}-\d\d-\d\d$/.test(date));
+      renderWeekPick();
       renderReview();
       olderQueue = (j.weeks || []).filter((s) => s < W.week_start).sort().reverse();
       if (olderQueue.length) loadOlderWeek(); else renderPast();
