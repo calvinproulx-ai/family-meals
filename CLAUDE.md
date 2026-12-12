@@ -44,12 +44,20 @@ Check-offs and on-hand amounts are stored per week (their keys include `week_sta
 
 ## Plan v actual
 
-- On Today, Mom and Dad each mark their own meals: **As planned**, **Different** or **Skipped**. The kids' meals aren't tracked.
+- On Today, every adult meal shows **a Mom row and a Dad row**, each with **As planned**, **Different** and **Skipped**, and the day shows both sets of targets. The kids' meals aren't tracked.
+- **There is no "who am I" switch.** Until version 2026.12.14.2 the header had a Mom/Dad toggle and the page only showed the chosen one. Calvin had it removed on Dec 12, 2026; both are shown at once instead. Don't bring the toggle back, and don't make either person's row conditional.
 - The Sheet's `Log` tab stores these as `ate`, `swap` and `skip`. Keep those values; old rows depend on them.
 - Different asks what was eaten instead (`note`), with calories and macros optional. Blank means not entered, and counts as zero in the totals.
 - Skipped can carry a short reason in `note`.
 - The Past tab lists every day up to today, newest first. It takes the plan from `week.json` and from `data/archive/` for earlier weeks, and the marks from the Sheet. Never delete archive files, or those weeks lose their plan.
 - Which meals Mom and Dad track comes from `adult_slots` in each week's file, so an older week with snacks still shows its snacks.
+
+## Which week is on screen
+
+- A **week picker** sits under the title: `‹`, a list of weeks, `›`. It reads `data/archive/index.json` for the earlier weeks and moves the whole page — Today, Week, Prep and Groceries all follow it. Added on Dec 12, 2026 because there was no way to look back at a week.
+- `LIVE` is the week from `data/week.json`; `viewing` is the week_start on screen; `readOnly()` is true when they differ.
+- **An earlier week is read-only.** After every draw, `lockEarlierWeek()` disables every button and input inside the Today, Week, Prep and Groceries panels, except picking a day and the copy/download buttons, and shows the "You are looking at an earlier week" notice with a Back to this week button. This is what stops an old grocery list being ticked by mistake. If you add a control to one of those panels that must keep working on an earlier week, add its id to the `keep` set.
+- The Past tab and Week Review always work from `LIVE`, whichever week is on screen.
 
 ## Week Review
 
