@@ -1,5 +1,5 @@
 {
- "version": "2026.12.14.4",
+ "version": "2026.12.14.5",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -87,7 +87,7 @@
   {"id": "i037", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Applesauce pouch", "amount": "1 each"},
   {"id": "i038", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Mini marshmallows", "amount": "2 each"},
   {"id": "i039", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "100% juice box (4–6 oz)", "amount": "1 each"},
-  {"id": "i040", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Cranberries", "amount": "12 oz"},
+  {"id": "i130", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Dried cranberries", "amount": "1 cup"},
   {"id": "i041", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Oranges", "amount": "2 each"},
   {"id": "i042", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "All-purpose flour", "amount": "2.5 cups"},
   {"id": "i043", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Sugar", "amount": "1 cup"},
@@ -195,7 +195,7 @@
   {"id": "g13", "section": "Dairy", "item": "Shredded cheddar", "qty": "9 oz", "note": "", "change": "Raised to cover Sunday as well"},
   {"id": "g14", "section": "Dairy", "item": "Swiss cheese slices", "qty": "4 oz", "note": "Monday toasties", "change": ""},
   {"id": "g15", "section": "Dairy", "item": "Grated Parmesan", "qty": "2 oz", "note": "Wednesday toast", "change": ""},
-  {"id": "g16", "section": "Dairy", "item": "Unsalted butter", "qty": "5 tbsp", "note": "The muffins and the mac sauce", "change": "Raised: the muffins and the mac sauce were not counted"},
+  {"id": "g16", "section": "Dairy", "item": "Unsalted butter", "qty": "1 lb box (5 tbsp needed)", "note": "The muffins and the mac sauce; Gabbi asked for sticks", "change": "Raised to a full box: Gabbi asked for sticks"},
   {"id": "g17", "section": "Bread and tortillas", "item": "Sourdough sliced bread", "qty": "29 slices", "note": "The Farm Bag loaves do not arrive until Thursday", "change": "Raised to cover Sunday as well"},
   {"id": "g18", "section": "Bread and tortillas", "item": "Tortillas", "qty": "4 each", "note": "Lily’s Tuesday wrap", "change": ""},
   {"id": "g19", "section": "Produce", "item": "Baby potatoes", "qty": "4 lb", "note": "Sunday hash, Monday dinner and Tuesday lunch", "change": "Raised to cover Sunday as well"},
@@ -217,7 +217,6 @@
   {"id": "g35", "section": "Frozen", "item": "Frozen berries", "qty": "3 cups", "note": "Breakfast, smoothie and desserts", "change": ""},
   {"id": "g36", "section": "Frozen", "item": "Frozen peaches", "qty": "3 cups", "note": "Tuesday breakfast parfait", "change": ""},
   {"id": "g37", "section": "Frozen", "item": "Chicken nuggets", "qty": "1 bag", "note": "Gabbi’s Wednesday lunch for Teddy", "change": ""},
-  {"id": "g38", "section": "Frozen", "item": "Cranberries", "qty": "12 oz", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g39", "section": "Lily’s lunchbox", "item": "100% juice box (4–6 oz)", "qty": "3 each", "note": "", "change": ""},
   {"id": "g40", "section": "Lily’s lunchbox", "item": "Applesauce pouch", "qty": "1 each", "note": "", "change": ""},
   {"id": "g41", "section": "Lily’s lunchbox", "item": "Mini marshmallows", "qty": "4 each", "note": "", "change": ""},
@@ -236,10 +235,13 @@
   {"id": "g54", "section": "Pantry — buy only if needed", "item": "Olive oil", "qty": "8 tbsp", "note": "", "change": "Raised to cover Sunday as well"},
   {"id": "g55", "section": "Pantry — buy only if needed", "item": "Unsweetened cocoa", "qty": "3 tbsp", "note": "Sunday and Tuesday desserts", "change": "Raised to cover Sunday as well"},
   {"id": "g56", "section": "Pantry — buy only if needed", "item": "Honey", "qty": "3 tbsp", "note": "", "change": ""},
+  {"id": "g62", "section": "Pantry — buy only if needed", "item": "Dried cranberries", "qty": "1 bag (about 6 oz)", "note": "Gabbi’s muffins", "change": "Changed: Gabbi asked for dried, not frozen"},
   {"id": "g57", "section": "Pantry — buy only if needed", "item": "All-purpose flour", "qty": "2.5 cups", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g58", "section": "Pantry — buy only if needed", "item": "Sugar", "qty": "1 cup", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g59", "section": "Pantry — buy only if needed", "item": "Baking powder", "qty": "1 tbsp", "note": "Gabbi’s muffins", "change": ""},
-  {"id": "g60", "section": "Pantry — buy only if needed", "item": "Whole-grain crispbread", "qty": "3 each", "note": "Sunday afternoon snack", "change": "Added for Sunday"}
+  {"id": "g60", "section": "Pantry — buy only if needed", "item": "Whole-grain crispbread", "qty": "3 each", "note": "Sunday afternoon snack", "change": "Added for Sunday"},
+  {"id": "g63", "section": "Pantry — buy only if needed", "item": "Salt", "qty": "1 container", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"},
+  {"id": "g64", "section": "Pantry — buy only if needed", "item": "Raspberry jelly", "qty": "1 jar", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"}
  ],
  "prep": [
   {"id": "p0", "session": "Tonight (Saturday)", "date": "2026-12-12", "task": "Keep back Sunday’s share of the pork, then count what is in the house", "covers": "Sunday, and the grocery order", "steps": ["Put aside the pork, sweet potatoes and green beans for Sunday lunch and dinner before the rest is put away.", "Then do the inventory count and fill in the On hand boxes on the Groceries tab; the order now covers Sunday through Wednesday."]},
