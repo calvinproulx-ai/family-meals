@@ -258,6 +258,16 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 [data-season=holiday] h1{color:var(--terra)}
 [data-season=holiday] h3{color:var(--green)}
 [data-season=holiday] h3::before{content:"\2726";margin-right:6px;color:var(--gold)}
+.gsec{margin:12px 0 0}
+.gsec-head{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 2px;cursor:pointer;text-align:left;min-height:46px}
+.gsec-head:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.gsec-head h3{flex:1 1 auto;min-width:0;margin:0;padding:0;border:0}
+.gsec-chev{flex:0 0 auto;width:.5em;height:.5em;border-right:2px solid var(--terra);border-bottom:2px solid var(--terra);transform:rotate(-45deg);transition:transform .15s ease;margin:0 2px 2px 0}
+.gsec[data-open="1"] .gsec-chev{transform:rotate(45deg)}
+.gsec-tally{flex:0 0 auto;font:500 .72rem/1 var(--sans);color:var(--muted);white-space:nowrap}
+.gsec.allset .gsec-tally{color:var(--green);font-weight:600}
+.gsec[data-open="0"] .gsec-body{display:none}
+.gsec-body{padding-top:2px}
 /* a striped ribbon on every panel */
 [data-season=holiday] .block{position:relative;padding-top:24px}
 [data-season=holiday] .block::before{content:"";position:absolute;left:16px;right:16px;top:0;height:6px;border-radius:0 0 5px 5px;background:repeating-linear-gradient(135deg,#B3202F 0 9px,#FFF6E6 9px 18px,#1F6B3F 18px 27px,#FFF6E6 27px 36px)}
@@ -393,7 +403,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       <button type="button" id="week-next" aria-label="Later week">&#8250;</button>
     </div>
     <p class="muted" id="week-title">Loading the week…</p>
-    <p class="muted small" id="planner-version">Version 2026.12.14.4</p>
+    <p class="muted small" id="planner-version">Version 2026.12.14.5</p>
   </header>
   <p class="status" id="sync-status"></p>
   <p class="backnote" id="back-note" hidden><span>You are looking at an earlier week. Nothing on it can be changed.</span><button type="button" class="ghost" id="back-live">Back to this week</button></p>
@@ -510,6 +520,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       <p class="muted small" id="grocery-count"></p>
       <div class="row-actions">
         <button class="ghost" type="button" data-save-stock>Save on-hand amounts</button>
+        <button class="ghost" id="toggle-sections" type="button">Open all sections</button>
         <button class="ghost" id="copy-list">Copy what’s left</button>
         <button class="ghost" id="download-list">Download what’s left</button>
       </div>
@@ -550,7 +561,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="week-data" type="application/json">{
- "version": "2026.12.14.4",
+ "version": "2026.12.14.5",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -638,7 +649,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"id": "i037", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Applesauce pouch", "amount": "1 each"},
   {"id": "i038", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Mini marshmallows", "amount": "2 each"},
   {"id": "i039", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "100% juice box (4–6 oz)", "amount": "1 each"},
-  {"id": "i040", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Cranberries", "amount": "12 oz"},
+  {"id": "i130", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Dried cranberries", "amount": "1 cup"},
   {"id": "i041", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Oranges", "amount": "2 each"},
   {"id": "i042", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "All-purpose flour", "amount": "2.5 cups"},
   {"id": "i043", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Sugar", "amount": "1 cup"},
@@ -746,7 +757,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"id": "g13", "section": "Dairy", "item": "Shredded cheddar", "qty": "9 oz", "note": "", "change": "Raised to cover Sunday as well"},
   {"id": "g14", "section": "Dairy", "item": "Swiss cheese slices", "qty": "4 oz", "note": "Monday toasties", "change": ""},
   {"id": "g15", "section": "Dairy", "item": "Grated Parmesan", "qty": "2 oz", "note": "Wednesday toast", "change": ""},
-  {"id": "g16", "section": "Dairy", "item": "Unsalted butter", "qty": "5 tbsp", "note": "The muffins and the mac sauce", "change": "Raised: the muffins and the mac sauce were not counted"},
+  {"id": "g16", "section": "Dairy", "item": "Unsalted butter", "qty": "1 lb box (5 tbsp needed)", "note": "The muffins and the mac sauce; Gabbi asked for sticks", "change": "Raised to a full box: Gabbi asked for sticks"},
   {"id": "g17", "section": "Bread and tortillas", "item": "Sourdough sliced bread", "qty": "29 slices", "note": "The Farm Bag loaves do not arrive until Thursday", "change": "Raised to cover Sunday as well"},
   {"id": "g18", "section": "Bread and tortillas", "item": "Tortillas", "qty": "4 each", "note": "Lily’s Tuesday wrap", "change": ""},
   {"id": "g19", "section": "Produce", "item": "Baby potatoes", "qty": "4 lb", "note": "Sunday hash, Monday dinner and Tuesday lunch", "change": "Raised to cover Sunday as well"},
@@ -768,7 +779,6 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"id": "g35", "section": "Frozen", "item": "Frozen berries", "qty": "3 cups", "note": "Breakfast, smoothie and desserts", "change": ""},
   {"id": "g36", "section": "Frozen", "item": "Frozen peaches", "qty": "3 cups", "note": "Tuesday breakfast parfait", "change": ""},
   {"id": "g37", "section": "Frozen", "item": "Chicken nuggets", "qty": "1 bag", "note": "Gabbi’s Wednesday lunch for Teddy", "change": ""},
-  {"id": "g38", "section": "Frozen", "item": "Cranberries", "qty": "12 oz", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g39", "section": "Lily’s lunchbox", "item": "100% juice box (4–6 oz)", "qty": "3 each", "note": "", "change": ""},
   {"id": "g40", "section": "Lily’s lunchbox", "item": "Applesauce pouch", "qty": "1 each", "note": "", "change": ""},
   {"id": "g41", "section": "Lily’s lunchbox", "item": "Mini marshmallows", "qty": "4 each", "note": "", "change": ""},
@@ -787,10 +797,13 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"id": "g54", "section": "Pantry — buy only if needed", "item": "Olive oil", "qty": "8 tbsp", "note": "", "change": "Raised to cover Sunday as well"},
   {"id": "g55", "section": "Pantry — buy only if needed", "item": "Unsweetened cocoa", "qty": "3 tbsp", "note": "Sunday and Tuesday desserts", "change": "Raised to cover Sunday as well"},
   {"id": "g56", "section": "Pantry — buy only if needed", "item": "Honey", "qty": "3 tbsp", "note": "", "change": ""},
+  {"id": "g62", "section": "Pantry — buy only if needed", "item": "Dried cranberries", "qty": "1 bag (about 6 oz)", "note": "Gabbi’s muffins", "change": "Changed: Gabbi asked for dried, not frozen"},
   {"id": "g57", "section": "Pantry — buy only if needed", "item": "All-purpose flour", "qty": "2.5 cups", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g58", "section": "Pantry — buy only if needed", "item": "Sugar", "qty": "1 cup", "note": "Gabbi’s muffins", "change": ""},
   {"id": "g59", "section": "Pantry — buy only if needed", "item": "Baking powder", "qty": "1 tbsp", "note": "Gabbi’s muffins", "change": ""},
-  {"id": "g60", "section": "Pantry — buy only if needed", "item": "Whole-grain crispbread", "qty": "3 each", "note": "Sunday afternoon snack", "change": "Added for Sunday"}
+  {"id": "g60", "section": "Pantry — buy only if needed", "item": "Whole-grain crispbread", "qty": "3 each", "note": "Sunday afternoon snack", "change": "Added for Sunday"},
+  {"id": "g63", "section": "Pantry — buy only if needed", "item": "Salt", "qty": "1 container", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"},
+  {"id": "g64", "section": "Pantry — buy only if needed", "item": "Raspberry jelly", "qty": "1 jar", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"}
  ],
  "prep": [
   {"id": "p0", "session": "Tonight (Saturday)", "date": "2026-12-12", "task": "Keep back Sunday’s share of the pork, then count what is in the house", "covers": "Sunday, and the grocery order", "steps": ["Put aside the pork, sweet potatoes and green beans for Sunday lunch and dinner before the rest is put away.", "Then do the inventory count and fill in the On hand boxes on the Groceries tab; the order now covers Sunday through Wednesday."]},
@@ -867,6 +880,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   let LIVE = null;                                // the week the family is actually in
   let viewing = '';                               // the week_start on screen, LIVE's unless an earlier one was picked
   let weekCache = new Map();                      // week_start -> week data already fetched
+  const gsecState = new Map();                    // '<week>|<grocery section>' -> {open, wasDone}, kept across re-renders
   const readOnly = () => !!LIVE && viewing !== LIVE.week_start;
   let day = null;
   let swapOpen = null;
@@ -1335,16 +1349,71 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     renderFarmBag();
     const context = groceryContext();
     const box = $('#grocery-list'); box.replaceChildren();
+    let refreshSections = () => {};
     const count = () => {
       const handled = W.grocery.filter((row) => {
         const balance = groceryBalance(row, context);
         return balance.covered || balance.checked;
       }).length;
       $('#grocery-count').textContent = handled + ' of ' + W.grocery.length + ' items covered or checked off';
+      refreshSections();
     };
-    let group = '';
+    const sections = [];
+    const setOpen = (sec, open) => {
+      sec.wrap.dataset.open = open ? '1' : '0';
+      sec.head.setAttribute('aria-expanded', open ? 'true' : 'false');
+      sec.st.open = open;
+    };
+    window.__gsecSetAll = (open) => { sections.forEach((sec) => { setOpen(sec, open); if (open) sec.st.wasDone = true; }); };
+    window.__gsecRefresh = () => refreshSections();
+    refreshSections = () => {
+      sections.forEach((sec) => {
+        const total = sec.rows.length;
+        const done = sec.rows.filter((r) => { const b = groceryBalance(r, context); return b.covered || b.checked; }).length;
+        sec.tally.textContent = total + (done ? ' \u00b7 ' + done + ' done' : ' items');
+        const allDone = total > 0 && done === total;
+        sec.wrap.classList.toggle('allset', allDone);
+        if (allDone && !sec.st.wasDone) setOpen(sec, false);
+        sec.st.wasDone = allDone;
+      });
+      const anyOpen = sections.some((sec) => sec.wrap.dataset.open === '1');
+      const t = $('#toggle-sections');
+      if (t) t.textContent = anyOpen ? 'Close all sections' : 'Open all sections';
+    };
+    const tog = $('#toggle-sections');
+    if (tog && !tog.dataset.wired) {
+      tog.dataset.wired = '1';
+      tog.addEventListener('click', () => {
+        const anyOpen = !!document.querySelector('.gsec[data-open="1"]');
+        if (window.__gsecSetAll) window.__gsecSetAll(!anyOpen);
+        if (window.__gsecRefresh) window.__gsecRefresh();
+      });
+    }
+    let cur = null;
     W.grocery.forEach((row) => {
-      if (row.section !== group) { group = row.section; box.append(el('h3', null, group)); }
+      if (!cur || cur.name !== row.section) {
+        const wrap = el('div', 'gsec');
+        const head = el('button', 'gsec-head');
+        head.type = 'button';
+        const chev = el('span', 'gsec-chev');
+        chev.setAttribute('aria-hidden', 'true');
+        const tally = el('span', 'gsec-tally');
+        head.append(chev, el('h3', null, row.section), tally);
+        const body = el('div', 'gsec-body');
+        body.id = 'gsec-body-' + sections.length;
+        head.setAttribute('aria-controls', body.id);
+        const key = viewing + '|' + row.section;
+        if (!gsecState.has(key)) gsecState.set(key, {open: false, wasDone: false});
+        const st = gsecState.get(key);
+        const sec = {name: row.section, wrap: wrap, head: head, tally: tally, body: body, rows: [], st: st};
+        setOpen(sec, st.open);
+        head.addEventListener('click', () => { setOpen(sec, wrap.dataset.open !== '1'); refreshSections(); });
+        wrap.append(head, body);
+        box.append(wrap);
+        sections.push(sec);
+        cur = sec;
+      }
+      cur.rows.push(row);
       const lab = el('div', 'check');
       const cb = el('input');
       cb.type = 'checkbox';
@@ -1397,9 +1466,10 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       }
       update();
       lab.append(cb, body);
-      box.append(lab);
+      cur.body.append(lab);
     });
     count();
+    refreshSections();
   }
   function leftText() {
     const context = groceryContext();
@@ -1672,12 +1742,12 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   // Picking a day, copying the grocery list and the Past and Week Review tabs still work.
   function lockEarlierWeek() {
     const ro = readOnly();
-    const keep = new Set(['copy-list', 'download-list', 'copy-surplus', 'surplus-items', 'past-more', 'back-live']);
+    const keep = new Set(['copy-list', 'download-list', 'copy-surplus', 'surplus-items', 'past-more', 'back-live', 'toggle-sections']);
     ['today', 'week', 'prep', 'groceries'].forEach((name) => {
       const sec = document.querySelector('[data-panel="' + name + '"]');
       if (!sec) return;
       sec.querySelectorAll('button, input, textarea, select').forEach((e) => {
-        if (keep.has(e.id) || e.classList.contains('plate') || e.dataset.tab || e.dataset.openTab) return;
+        if (keep.has(e.id) || e.classList.contains('plate') || e.classList.contains('gsec-head') || e.dataset.tab || e.dataset.openTab) return;
         e.disabled = ro;
       });
     });
