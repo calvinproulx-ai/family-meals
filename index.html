@@ -186,6 +186,8 @@ thead th{color:var(--terra);font-weight:600;font-size:.72rem;letter-spacing:.08e
 tbody th{font-family:var(--serif);font-weight:500;font-size:1rem}
 .weekrow{display:grid;grid-template-columns:42px 1fr 1fr;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
 .weekrow.two{grid-template-columns:42px 1fr}
+.fibre-line{margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
+.fibre-line .k{font:600 .7rem/1.3 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
 .num{font-variant-numeric:tabular-nums}
 
 .check{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
@@ -403,7 +405,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       <button type="button" id="week-next" aria-label="Later week">&#8250;</button>
     </div>
     <p class="muted" id="week-title">Loading the week…</p>
-    <p class="muted small" id="planner-version">Version 2026.12.14.5</p>
+    <p class="muted small" id="planner-version">Version 2026.12.14.6</p>
   </header>
   <p class="status" id="sync-status"></p>
   <p class="backnote" id="back-note" hidden><span>You are looking at an earlier week. Nothing on it can be changed.</span><button type="button" class="ghost" id="back-live">Back to this week</button></p>
@@ -453,6 +455,11 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       <h2>Mom’s planned iron by day</h2>
       <p class="muted small">Target <span id="iron-target"></span> mg a day. Estimates, not lab-verified.</p>
       <div id="iron-week"></div>
+    </div>
+    <div class="block">
+      <h2>Planned fibre by day</h2>
+      <p class="muted small">Target <span id="fiber-targets"></span> a day. Estimated from the portions in the plan, not label data.</p>
+      <div id="fiber-week"></div>
     </div>
     <div class="block">
       <h2>Mom &amp; Dad menu</h2>
@@ -561,7 +568,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="week-data" type="application/json">{
- "version": "2026.12.14.5",
+ "version": "2026.12.14.6",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -815,6 +822,20 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"id": "p6", "session": "Tuesday evening", "date": "2026-12-15", "task": "Start Wednesday’s soup base", "covers": "Wednesday dinner", "steps": ["Dice 1 onion and 1 lb of carrots and keep them in a tub.", "Strip and chop 6 oz of kale."]}
  ],
  "adult_slots": ["Breakfast", "Lunch", "Dinner"],
+ "fiber_target": [
+  {"person": "Mom", "grams": 25},
+  {"person": "Dad", "grams": 38}
+ ],
+ "fiber": [
+  {"date": "2026-12-13", "person": "Mom", "grams": 27},
+  {"date": "2026-12-13", "person": "Dad", "grams": 34},
+  {"date": "2026-12-14", "person": "Mom", "grams": 20},
+  {"date": "2026-12-14", "person": "Dad", "grams": 25},
+  {"date": "2026-12-15", "person": "Mom", "grams": 21},
+  {"date": "2026-12-15", "person": "Dad", "grams": 25},
+  {"date": "2026-12-16", "person": "Mom", "grams": 31},
+  {"date": "2026-12-16", "person": "Dad", "grams": 38}
+ ],
  "farm_bag": {
   "vendor": "Farm Bag · Local Fare South",
   "invoice": "60074",
@@ -1016,8 +1037,26 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
         s.append(el('div', 'k', label), v, bar(tot[k], tgt[k]), el('div', 'muted small', left >= 0 ? fmt(left) + unit + ' left' : fmt(-left) + unit + ' over'));
         grid.append(s);
       });
-      wrap.append(grid); box.append(wrap);
+      wrap.append(grid);
+      const fib = el('div', 'fibre-line');
+      fib.append(el('div', 'k', 'Fibre planned'), fiberLine(day, p));
+      wrap.append(fib);
+      box.append(wrap);
     });
+  }
+
+  function fiberTarget(p) { const r = (W.fiber_target || []).find((x) => x.person === p); return r ? Number(r.grams) : 0; }
+  function fiberFor(date, p) { const r = (W.fiber || []).find((x) => x.date === date && x.person === p); return r ? Number(r.grams) : null; }
+  function fiberLine(date, p) {
+    const t = fiberTarget(p), v = fiberFor(date, p);
+    const w = el('div');
+    if (v === null || !t) { w.append(el('span', 'muted small', 'not estimated')); return w; }
+    const top = el('div', 'small');
+    top.append(el('b', 'num', String(v)), document.createTextNode(' g of ' + t));
+    const gap = t - v;
+    top.append(el('span', 'muted small', gap > 0 ? ' \u00b7 ' + gap + ' g short' : ' \u00b7 on target'));
+    w.append(top, bar(v, t));
+    return w;
   }
 
   function ironLine(date) {
@@ -1157,6 +1196,13 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
         box.append(r);
       });
     });
+    const ft = $('#fiber-targets');
+    if (ft) ft.textContent = PEOPLE.map((p) => p + ' ' + fiberTarget(p) + ' g').join(', ');
+    const fw = $('#fiber-week');
+    if (fw) { fw.replaceChildren();
+      PEOPLE.forEach((p) => { fw.append(el('div', 'who-h', p));
+        W.days.forEach(([date, short]) => { const r = el('div', 'weekrow two'); r.append(el('span', 'slot', short), fiberLine(date, p)); fw.append(r); }); });
+    }
     $('#iron-target').textContent = W.iron_target;
     const iw = $('#iron-week'); iw.replaceChildren();
     W.days.forEach(([date, short]) => { const r = el('div', 'weekrow two'); r.append(el('span', 'slot', short), ironLine(date)); iw.append(r); });
