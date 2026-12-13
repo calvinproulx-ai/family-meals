@@ -1,5 +1,5 @@
 {
- "version": "2026.12.14.5",
+ "version": "2026.12.14.6",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -253,6 +253,20 @@
   {"id": "p6", "session": "Tuesday evening", "date": "2026-12-15", "task": "Start Wednesday’s soup base", "covers": "Wednesday dinner", "steps": ["Dice 1 onion and 1 lb of carrots and keep them in a tub.", "Strip and chop 6 oz of kale."]}
  ],
  "adult_slots": ["Breakfast", "Lunch", "Dinner"],
+ "fiber_target": [
+  {"person": "Mom", "grams": 25},
+  {"person": "Dad", "grams": 38}
+ ],
+ "fiber": [
+  {"date": "2026-12-13", "person": "Mom", "grams": 27},
+  {"date": "2026-12-13", "person": "Dad", "grams": 34},
+  {"date": "2026-12-14", "person": "Mom", "grams": 20},
+  {"date": "2026-12-14", "person": "Dad", "grams": 25},
+  {"date": "2026-12-15", "person": "Mom", "grams": 21},
+  {"date": "2026-12-15", "person": "Dad", "grams": 25},
+  {"date": "2026-12-16", "person": "Mom", "grams": 31},
+  {"date": "2026-12-16", "person": "Dad", "grams": 38}
+ ],
  "farm_bag": {
   "vendor": "Farm Bag · Local Fare South",
   "invoice": "60074",
