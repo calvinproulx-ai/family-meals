@@ -38,6 +38,11 @@ const PEOPLE = ['Mom', 'Dad'];
 const PLAN_H = ['id', 'json', 'updated'];
 const PLAN_TABS = { thermo: 'Thermo', family: 'Family', elves: 'Elves' };   // the name a page asks for -> the tab that holds its list
 const PLAN_MAX_ROWS = 2000;
+// Goals. The wording in the Goals tab NEVER leaves this script: goalsState_ answers counts only.
+// The tab is deliberately absent from PLAN_TABS, because that service returns whole lists including their text.
+const GOALS_TAB = 'Goals';
+const GOALS_DONE = 'Done';
+const GOALS_MAX_ROWS = 2000;
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
 
@@ -50,12 +55,41 @@ function doGet(e) {
     try { return out_(stockState_(week)); } finally { lock.releaseLock(); }
   }
   if (e && e.parameter && e.parameter.hq) return out_(hqState_());
+  if (e && e.parameter && e.parameter.goals) return out_(goalsState_());
   if (e && e.parameter && e.parameter.plan) {
     const lock = LockService.getScriptLock();
     lock.waitLock(20000);
     try { return out_(planState_(String(e.parameter.plan))); } finally { lock.releaseLock(); }
   }
   return out_(state_());
+}
+
+// How many goals each board has in each area, and how many are done. No goal wording is read into the reply:
+// the only text that leaves is the area label, and a row may carry its own label in "Shown as" to keep even that
+// off the page. A row with an empty Goal is a placeholder for an area and is not counted.
+function goalsState_() {
+  const sh = SpreadsheetApp.getActive().getSheetByName(GOALS_TAB);
+  if (!sh) return { ok: true, goals: [] };
+  const last = Math.min(sh.getLastRow(), GOALS_MAX_ROWS + 1);
+  if (last < 2) return { ok: true, goals: [] };
+  const rows = sh.getRange(2, 1, last - 1, 9).getValues();
+  const seen = {}, out = [];
+  for (let i = 0; i < rows.length; i++) {
+    const board = String(rows[i][0] == null ? '' : rows[i][0]).trim();
+    const year = String(rows[i][1] == null ? '' : rows[i][1]).trim().slice(0, 4);
+    const area = String(rows[i][2] == null ? '' : rows[i][2]).trim();
+    const hasGoal = String(rows[i][3] == null ? '' : rows[i][3]).trim() !== '';
+    const status = String(rows[i][4] == null ? '' : rows[i][4]).trim();
+    const shown = String(rows[i][8] == null ? '' : rows[i][8]).trim();
+    if (!board || !/^\d{4}$/.test(year) || !area || !hasGoal) continue;
+    const label = (shown || area).slice(0, 40);
+    const key = board + '|' + year + '|' + label;
+    let row = seen[key];
+    if (!row) { row = seen[key] = { board: board.slice(0, 20), year: Number(year), area: label, done: 0, total: 0 }; out.push(row); }
+    row.total++;
+    if (status === GOALS_DONE) row.done++;
+  }
+  return { ok: true, goals: out };
 }
 
 function doPost(e) {
