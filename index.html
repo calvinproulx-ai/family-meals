@@ -188,6 +188,9 @@ tbody th{font-family:var(--serif);font-weight:500;font-size:1rem}
 .weekrow.two{grid-template-columns:42px 1fr}
 .fibre-line{margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
 .fibre-line .k{font:600 .7rem/1.3 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.fibsrc{margin-top:7px}
+.fibsrc ul{margin:5px 0 0;padding-left:18px}
+.fibsrc li{font-size:.84rem;color:var(--muted);padding:1px 0}
 .num{font-variant-numeric:tabular-nums}
 
 .check{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
@@ -405,7 +408,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       <button type="button" id="week-next" aria-label="Later week">&#8250;</button>
     </div>
     <p class="muted" id="week-title">Loading the week…</p>
-    <p class="muted small" id="planner-version">Version 2026.12.14.7</p>
+    <p class="muted small" id="planner-version">Version 2026.12.14.8</p>
   </header>
   <p class="status" id="sync-status"></p>
   <p class="backnote" id="back-note" hidden><span>You are looking at an earlier week. Nothing on it can be changed.</span><button type="button" class="ghost" id="back-live">Back to this week</button></p>
@@ -568,7 +571,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="week-data" type="application/json">{
- "version": "2026.12.14.7",
+ "version": "2026.12.14.8",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -832,14 +835,14 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
   {"person": "Dad", "grams": 38}
  ],
  "fiber": [
-  {"date": "2026-12-13", "person": "Mom", "grams": 29},
-  {"date": "2026-12-13", "person": "Dad", "grams": 36},
-  {"date": "2026-12-14", "person": "Mom", "grams": 31},
-  {"date": "2026-12-14", "person": "Dad", "grams": 33},
-  {"date": "2026-12-15", "person": "Mom", "grams": 29},
-  {"date": "2026-12-15", "person": "Dad", "grams": 33},
-  {"date": "2026-12-16", "person": "Mom", "grams": 31},
-  {"date": "2026-12-16", "person": "Dad", "grams": 38}
+  {"date": "2026-12-13", "person": "Mom", "grams": 29, "sources": [{"item": "sweet potato", "grams": 6}, {"item": "fortified cereal", "grams": 5}, {"item": "green beans", "grams": 4.5}, {"item": "banana", "grams": 2.5}, {"item": "baby potatoes", "grams": 2}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
+  {"date": "2026-12-13", "person": "Dad", "grams": 36, "sources": [{"item": "sweet potato", "grams": 10}, {"item": "sourdough", "grams": 6}, {"item": "green beans", "grams": 6}, {"item": "baby potatoes", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 1.5}]},
+  {"date": "2026-12-14", "person": "Mom", "grams": 31, "sources": [{"item": "pear", "grams": 9.5}, {"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "salad veg", "grams": 4}, {"item": "sourdough", "grams": 3.5}, {"item": "baby potatoes", "grams": 2.5}, {"item": "smaller bits", "grams": 1}]},
+  {"date": "2026-12-14", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "pear", "grams": 5.5}, {"item": "sourdough", "grams": 5}, {"item": "apple", "grams": 4.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 4}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]},
+  {"date": "2026-12-15", "person": "Mom", "grams": 29, "sources": [{"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "whole-wheat pasta", "grams": 4}, {"item": "salad veg", "grams": 3}, {"item": "baby potatoes", "grams": 2.5}, {"item": "banana", "grams": 2.5}, {"item": "berries", "grams": 2}, {"item": "peaches", "grams": 1}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
+  {"date": "2026-12-15", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "whole-wheat pasta", "grams": 7.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "sourdough", "grams": 2.5}, {"item": "peaches", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 2}]},
+  {"date": "2026-12-16", "person": "Mom", "grams": 31, "sources": [{"item": "white beans", "grams": 11}, {"item": "fortified cereal", "grams": 5}, {"item": "blueberries", "grams": 3.5}, {"item": "soup veg", "grams": 3.5}, {"item": "sourdough", "grams": 2.5}, {"item": "quinoa", "grams": 2.5}, {"item": "salad veg", "grams": 1.5}, {"item": "smaller bits", "grams": 1.5}]},
+  {"date": "2026-12-16", "person": "Dad", "grams": 38, "sources": [{"item": "white beans", "grams": 16.5}, {"item": "sourdough", "grams": 5}, {"item": "blueberries", "grams": 5}, {"item": "quinoa", "grams": 5}, {"item": "soup veg", "grams": 3.5}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]}
  ],
  "farm_bag": {
   "vendor": "Farm Bag · Local Fare South",
@@ -1044,7 +1047,7 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
       });
       wrap.append(grid);
       const fib = el('div', 'fibre-line');
-      fib.append(el('div', 'k', 'Fibre planned'), fiberLine(day, p));
+      fib.append(el('div', 'k', 'Fibre planned'), fiberLine(day, p, true));
       wrap.append(fib);
       box.append(wrap);
     });
@@ -1052,7 +1055,8 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
 
   function fiberTarget(p) { const r = (W.fiber_target || []).find((x) => x.person === p); return r ? Number(r.grams) : 0; }
   function fiberFor(date, p) { const r = (W.fiber || []).find((x) => x.date === date && x.person === p); return r ? Number(r.grams) : null; }
-  function fiberLine(date, p) {
+  function fiberRow(date, p) { return (W.fiber || []).find((x) => x.date === date && x.person === p) || null; }
+  function fiberLine(date, p, withSources) {
     const t = fiberTarget(p), v = fiberFor(date, p);
     const w = el('div');
     if (v === null || !t) { w.append(el('span', 'muted small', 'not estimated')); return w; }
@@ -1061,6 +1065,19 @@ ul.notes li::marker,ul.changes li::marker,details.ing li::marker{color:var(--ter
     const gap = t - v;
     top.append(el('span', 'muted small', gap > 0 ? ' \u00b7 ' + gap + ' g short' : ' \u00b7 on target'));
     w.append(top, bar(v, t));
+    const row = fiberRow(date, p);
+    const src = row && Array.isArray(row.sources) ? row.sources.filter((x) => x && x.item && Number(x.grams) > 0) : [];
+    if (withSources && src.length) {
+      const id = 'fib:' + date + ':' + p;
+      const d = el('details', 'ing fibsrc'); d.open = openUses.has(id);
+      d.addEventListener('toggle', () => { if (d.open) openUses.add(id); else openUses.delete(id); });
+      const lead = src.slice(0, 2).map((x) => x.item).join(', ');
+      d.append(el('summary', null, 'Where it comes from: ' + lead + (src.length > 2 ? ' + ' + (src.length - 2) + ' more' : '')));
+      const ul = el('ul');
+      src.forEach((x) => ul.append(el('li', null, x.item + ' \u2014 ' + x.grams + ' g')));
+      d.append(ul);
+      w.append(d);
+    }
     return w;
   }
 
