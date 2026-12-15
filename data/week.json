@@ -1,5 +1,5 @@
 {
- "version": "2026.12.14.7",
+ "version": "2026.12.14.8",
  "week_start": "2026-12-14",
  "title": "Week of December 13 – 16, 2026",
  "iron_target": 18,
@@ -263,14 +263,14 @@
   {"person": "Dad", "grams": 38}
  ],
  "fiber": [
-  {"date": "2026-12-13", "person": "Mom", "grams": 29},
-  {"date": "2026-12-13", "person": "Dad", "grams": 36},
-  {"date": "2026-12-14", "person": "Mom", "grams": 31},
-  {"date": "2026-12-14", "person": "Dad", "grams": 33},
-  {"date": "2026-12-15", "person": "Mom", "grams": 29},
-  {"date": "2026-12-15", "person": "Dad", "grams": 33},
-  {"date": "2026-12-16", "person": "Mom", "grams": 31},
-  {"date": "2026-12-16", "person": "Dad", "grams": 38}
+  {"date": "2026-12-13", "person": "Mom", "grams": 29, "sources": [{"item": "sweet potato", "grams": 6}, {"item": "fortified cereal", "grams": 5}, {"item": "green beans", "grams": 4.5}, {"item": "banana", "grams": 2.5}, {"item": "baby potatoes", "grams": 2}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
+  {"date": "2026-12-13", "person": "Dad", "grams": 36, "sources": [{"item": "sweet potato", "grams": 10}, {"item": "sourdough", "grams": 6}, {"item": "green beans", "grams": 6}, {"item": "baby potatoes", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 1.5}]},
+  {"date": "2026-12-14", "person": "Mom", "grams": 31, "sources": [{"item": "pear", "grams": 9.5}, {"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "salad veg", "grams": 4}, {"item": "sourdough", "grams": 3.5}, {"item": "baby potatoes", "grams": 2.5}, {"item": "smaller bits", "grams": 1}]},
+  {"date": "2026-12-14", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "pear", "grams": 5.5}, {"item": "sourdough", "grams": 5}, {"item": "apple", "grams": 4.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 4}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]},
+  {"date": "2026-12-15", "person": "Mom", "grams": 29, "sources": [{"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "whole-wheat pasta", "grams": 4}, {"item": "salad veg", "grams": 3}, {"item": "baby potatoes", "grams": 2.5}, {"item": "banana", "grams": 2.5}, {"item": "berries", "grams": 2}, {"item": "peaches", "grams": 1}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
+  {"date": "2026-12-15", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "whole-wheat pasta", "grams": 7.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "sourdough", "grams": 2.5}, {"item": "peaches", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 2}]},
+  {"date": "2026-12-16", "person": "Mom", "grams": 31, "sources": [{"item": "white beans", "grams": 11}, {"item": "fortified cereal", "grams": 5}, {"item": "blueberries", "grams": 3.5}, {"item": "soup veg", "grams": 3.5}, {"item": "sourdough", "grams": 2.5}, {"item": "quinoa", "grams": 2.5}, {"item": "salad veg", "grams": 1.5}, {"item": "smaller bits", "grams": 1.5}]},
+  {"date": "2026-12-16", "person": "Dad", "grams": 38, "sources": [{"item": "white beans", "grams": 16.5}, {"item": "sourdough", "grams": 5}, {"item": "blueberries", "grams": 5}, {"item": "quinoa", "grams": 5}, {"item": "soup veg", "grams": 3.5}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]}
  ],
  "farm_bag": {
   "vendor": "Farm Bag · Local Fare South",
