@@ -127,6 +127,13 @@ These describe the plan as published for the week of December 7, 2026. Where a r
 | Mom kcal / protein g | 544 / 40 | 629 / 45 | 629 / 50 | 1,802 / 135 |
 | Dad kcal / protein g | 733 / 53 | 811 / 58 | 956 / 74 | 2,500 / 185 |
 
+**Leftovers and lunches**
+- An adult lunch is normally the night before's dinner. Those meals' text **starts with** `Leftovers`, which is how the page and any checker tell them apart — keep that convention.
+- A dinner that feeds the next day says so after the ` · `, naming who for: `reserve Tuesday lunch portions and Lily's wrap`.
+- When an adult lunch is deliberately cooked instead, the dinner before it must **not** promise lunch portions, no prep step may set adult portions aside, and that dinner's ingredient `serves` must not count them. Otherwise the kitchen keeps back food nothing in the week eats.
+- This went wrong in the week of December 14, 2026: Tuesday's pasta said "reserve Wednesday lunch portions" and its prep set aside two adult portions, but Wednesday's adult lunch was a salmon bowl. Two portions were cooked and shopped for a meal that did not exist. Calvin spotted it, not the tooling.
+- **Check every adult lunch against the dinner before it before publishing.**
+
 **Dessert**
 - Each dinner has a small family dessert: a `Family` / `Dessert` plan row, shown under the dinner card. Fruit or yogurt based, about 4 small servings, with a step the kids can do themselves. The method goes after the first ` · `.
 
