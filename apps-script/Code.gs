@@ -43,6 +43,9 @@ const PLAN_MAX_ROWS = 2000;
 const GOALS_TAB = 'Goals';
 const GOALS_DONE = 'Done';
 const GOALS_MAX_ROWS = 2000;
+// The ONLY boards whose goal wording may leave this script. Everything else answers counts alone, however it is asked.
+// Add a board name here, and redeploy, only once the person whose board it is has said their goals may go on a public page.
+const GOALS_WORDS = ['Proulx'];
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
 
@@ -55,7 +58,7 @@ function doGet(e) {
     try { return out_(stockState_(week)); } finally { lock.releaseLock(); }
   }
   if (e && e.parameter && e.parameter.hq) return out_(hqState_());
-  if (e && e.parameter && e.parameter.goals) return out_(goalsState_());
+  if (e && e.parameter && e.parameter.goals) return out_(goalsState_(e.parameter.words === '1'));
   if (e && e.parameter && e.parameter.plan) {
     const lock = LockService.getScriptLock();
     lock.waitLock(20000);
@@ -67,7 +70,7 @@ function doGet(e) {
 // How many goals each board has in each area, and how many are done. No goal wording is read into the reply:
 // the only text that leaves is the area label, and a row may carry its own label in "Shown as" to keep even that
 // off the page. A row with an empty Goal is a placeholder for an area and is not counted.
-function goalsState_() {
+function goalsState_(wantWords) {
   const sh = SpreadsheetApp.getActive().getSheetByName(GOALS_TAB);
   if (!sh) return { ok: true, goals: [] };
   const last = Math.min(sh.getLastRow(), GOALS_MAX_ROWS + 1);
@@ -88,8 +91,13 @@ function goalsState_() {
     if (!row) { row = seen[key] = { board: board.slice(0, 20), year: Number(year), area: label, done: 0, total: 0 }; out.push(row); }
     row.total++;
     if (status === GOALS_DONE) row.done++;
+    // Wording travels only when asked for AND only for a board on the list above.
+    if (wantWords && GOALS_WORDS.indexOf(board) >= 0) {
+      if (!row.items) row.items = [];
+      if (row.items.length < 200) row.items.push({ goal: String(rows[i][3]).trim().slice(0, 160), done: status === GOALS_DONE });
+    }
   }
-  return { ok: true, goals: out };
+  return { ok: true, goals: out, worded: GOALS_WORDS.slice(0) };
 }
 
 function doPost(e) {
