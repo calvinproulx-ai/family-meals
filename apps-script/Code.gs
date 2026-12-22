@@ -148,6 +148,65 @@ function saveGoal_(b) {
   }
 }
 
+/* ---------- adding, rewording and removing a goal, from the goals page ----------
+ * { action: 'goalEdit', op: 'add',    board, year, area, text }
+ * { action: 'goalEdit', op: 'edit',   board, year, area, i, goal, text }
+ * { action: 'goalEdit', op: 'delete', board, year, area, i, goal }
+ * Same gate as a tick: only a board on GOALS_WORDS, because those are the only boards the page shows.
+ * edit and delete name the goal's place in its area AND its wording, and both must still match the row,
+ * so a list that has moved since the page loaded is left alone rather than written over.
+ * A goal added to an area that exists copies that area's own Area and "Shown as" cells from a row already
+ * there -- never the label the page sent -- so a renamed area cannot be split in two, and an area whose real
+ * name is kept off the page stays off it.
+ */
+function editGoal_(b) {
+  const board = String(b.board == null ? '' : b.board).trim();
+  const year = String(b.year == null ? '' : b.year).trim().slice(0, 4);
+  const area = String(b.area == null ? '' : b.area).trim().slice(0, 40);
+  const op = String(b.op == null ? '' : b.op);
+  const text = String(b.text == null ? '' : b.text).replace(/\s+/g, ' ').trim().slice(0, 160);
+  if (!board || !/^\d{4}$/.test(year) || !area) return { ok: false, error: 'bad_request' };
+  if (op !== 'add' && op !== 'edit' && op !== 'delete') return { ok: false, error: 'bad_request' };
+  if ((op === 'add' || op === 'edit') && !text) return { ok: false, error: 'bad_request' };
+  if (GOALS_WORDS.indexOf(board) < 0) return { ok: false, error: 'not_allowed' };
+  let i = -1, goal = '';
+  if (op !== 'add') {
+    i = b.i; goal = String(b.goal == null ? '' : b.goal).trim();
+    if (typeof i !== 'number' || i < 0 || i > 1000 || i !== Math.floor(i) || !goal) return { ok: false, error: 'bad_request' };
+  }
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sh = SpreadsheetApp.getActive().getSheetByName(GOALS_TAB);
+    if (!sh) return { ok: false, error: 'not_found' };
+    const last = Math.min(sh.getLastRow(), GOALS_MAX_ROWS + 1);
+    const rows = last < 2 ? [] : sh.getRange(2, 1, last - 1, 9).getValues();
+    let n = -1, sib = null;
+    for (let r = 0; r < rows.length; r++) {
+      const rb = String(rows[r][0] == null ? '' : rows[r][0]).trim();
+      const ry = String(rows[r][1] == null ? '' : rows[r][1]).trim().slice(0, 4);
+      const ra = String(rows[r][2] == null ? '' : rows[r][2]).trim();
+      const rg = String(rows[r][3] == null ? '' : rows[r][3]).trim();
+      const shown = String(rows[r][8] == null ? '' : rows[r][8]).trim();
+      if (!rb || !/^\d{4}$/.test(ry) || !ra || !rg) continue;   // the same rows goalsState_ skips
+      if (rb !== board || ry !== year || (shown || ra).slice(0, 40) !== area) continue;
+      if (!sib) sib = { area: ra, shown: shown, owner: rows[r][6] };
+      n++;
+      if (op === 'add' || n !== i) continue;
+      if (rg.slice(0, 160) !== goal) return { ok: false, error: 'moved' };
+      if (op === 'edit') sh.getRange(r + 2, 4).setValue(text);
+      else sh.deleteRow(r + 2);
+      return goalsState_(true);
+    }
+    if (op !== 'add') return { ok: false, error: 'not_found' };
+    if (sh.getLastRow() > GOALS_MAX_ROWS) return { ok: false, error: 'full' };
+    sh.appendRow([board, year, sib ? sib.area : area, text, GOALS_UNDONE, '', sib ? sib.owner : '', '', sib ? sib.shown : '']);
+    return goalsState_(true);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
 function doPost(e) {
   let b;
   try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
@@ -156,6 +215,7 @@ function doPost(e) {
   if (b.action === 'task' || b.action === 'link') return out_(saveHq_(b));
   if (b.action === 'plan') return out_(savePlan_(b));
   if (b.action === 'goal') return out_(saveGoal_(b));
+  if (b.action === 'goalEdit') return out_(editGoal_(b));
   // Only accept writes shaped like the ones the site sends
   if (b.action === 'log') {
     if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
