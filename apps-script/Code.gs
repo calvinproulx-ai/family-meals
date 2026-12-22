@@ -42,6 +42,7 @@ const PLAN_MAX_ROWS = 2000;
 // The tab is deliberately absent from PLAN_TABS, because that service returns whole lists including their text.
 const GOALS_TAB = 'Goals';
 const GOALS_DONE = 'Done';
+const GOALS_UNDONE = 'Not started';   // what unticking writes back, and already the status the 2027 rows carry
 const GOALS_MAX_ROWS = 2000;
 // The ONLY boards whose goal wording may leave this script. Everything else answers counts alone, however it is asked.
 // Add a board name here, and redeploy, only once the person whose board it is has said their goals may go on a public page.
@@ -100,6 +101,53 @@ function goalsState_(wantWords) {
   return { ok: true, goals: out, worded: GOALS_WORDS.slice(0) };
 }
 
+/* ---------- ticking one goal off, from the goals page ----------
+ * { action: 'goal', board, year, area, i, goal: '<its wording>', done: true | false }
+ * Only a board on GOALS_WORDS can be ticked here: those are the only boards whose goals the page shows, so a
+ * request naming any other board is refused rather than written blind. "i" is the goal's place within its area,
+ * counted exactly as goalsState_ counts it, and the wording must still match that row before anything is written
+ * -- so a goal reordered or reworded in the sheet since the page loaded is left alone and the page is told.
+ * The reply is the whole goals state, so the page redraws from the sheet rather than from its own guess.
+ */
+function saveGoal_(b) {
+  const board = String(b.board == null ? '' : b.board).trim();
+  const year = String(b.year == null ? '' : b.year).trim().slice(0, 4);
+  const area = String(b.area == null ? '' : b.area).trim();
+  const goal = String(b.goal == null ? '' : b.goal).trim();
+  const i = b.i;
+  if (!board || !/^\d{4}$/.test(year) || !area || !goal) return { ok: false, error: 'bad_request' };
+  if (typeof i !== 'number' || i < 0 || i > 1000 || i !== Math.floor(i)) return { ok: false, error: 'bad_request' };
+  if (typeof b.done !== 'boolean') return { ok: false, error: 'bad_request' };
+  if (GOALS_WORDS.indexOf(board) < 0) return { ok: false, error: 'not_allowed' };
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sh = SpreadsheetApp.getActive().getSheetByName(GOALS_TAB);
+    if (!sh) return { ok: false, error: 'not_found' };
+    const last = Math.min(sh.getLastRow(), GOALS_MAX_ROWS + 1);
+    if (last < 2) return { ok: false, error: 'not_found' };
+    const rows = sh.getRange(2, 1, last - 1, 9).getValues();
+    let n = -1;
+    for (let r = 0; r < rows.length; r++) {
+      const rb = String(rows[r][0] == null ? '' : rows[r][0]).trim();
+      const ry = String(rows[r][1] == null ? '' : rows[r][1]).trim().slice(0, 4);
+      const ra = String(rows[r][2] == null ? '' : rows[r][2]).trim();
+      const rg = String(rows[r][3] == null ? '' : rows[r][3]).trim();
+      const shown = String(rows[r][8] == null ? '' : rows[r][8]).trim();
+      if (!rb || !/^\d{4}$/.test(ry) || !ra || !rg) continue;   // the same rows goalsState_ skips
+      if (rb !== board || ry !== year || (shown || ra).slice(0, 40) !== area) continue;
+      n++;
+      if (n !== i) continue;
+      if (rg.slice(0, 160) !== goal) return { ok: false, error: 'moved' };
+      sh.getRange(r + 2, 5).setValue(b.done ? GOALS_DONE : GOALS_UNDONE);
+      return goalsState_(true);
+    }
+    return { ok: false, error: 'not_found' };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
 function doPost(e) {
   let b;
   try { b = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_json' }); }
@@ -107,6 +155,7 @@ function doPost(e) {
   if (b.action === 'stock') return out_(saveStock_(b));
   if (b.action === 'task' || b.action === 'link') return out_(saveHq_(b));
   if (b.action === 'plan') return out_(savePlan_(b));
+  if (b.action === 'goal') return out_(saveGoal_(b));
   // Only accept writes shaped like the ones the site sends
   if (b.action === 'log') {
     if (PEOPLE.indexOf(b.person) < 0 || SLOTS.indexOf(b.slot) < 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(b.date)) ||
