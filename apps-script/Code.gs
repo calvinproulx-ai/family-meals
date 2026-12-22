@@ -46,7 +46,7 @@ const GOALS_UNDONE = 'Not started';   // what unticking writes back, and already
 const GOALS_MAX_ROWS = 2000;
 // The ONLY boards whose goal wording may leave this script. Everything else answers counts alone, however it is asked.
 // Add a board name here, and redeploy, only once the person whose board it is has said their goals may go on a public page.
-const GOALS_WORDS = ['Proulx'];
+const GOALS_WORDS = ['Proulx', 'Tay'];
 const SLOTS = ['Breakfast', 'AM snack', 'Lunch', 'PM snack', 'Dinner'];
 const STATUSES = ['ate', 'swap', 'skip'];
 
