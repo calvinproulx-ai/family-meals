@@ -65,6 +65,10 @@ Open Week → Week Review. Each scheduled breakfast, lunch and dinner is rated s
 
 Before writing a future menu, read the shared review ticks or use **Copy meal preferences**, which joins ratings to their current and archived menus. Exclude meals with an effective No for the relevant group, including leftovers and the same dish under a slightly different name. Yes meals are eligible to repeat. Keep unreviewed meals eligible and let No win when separate occurrences disagree.
 
+## Planned meal nutrition
+
+Adult meal rows may have `nutrition` and `portions` keyed by Mom and Dad. Nutrition estimates use the measured portions and include dessert in the corresponding dinner estimate. As planned uses those estimates when present. Older weeks still use their original meal budgets. Optional `meal_notes` provides dated announcements and morning routine details on Today.
+
 ## Groceries tab
 
 - **What each item is for.** Under every item, a "For" line lists the meals that use it; tapping it shows each meal with its day and amount. The site builds this from `ingredients`: an ingredient belongs to a grocery item when the two names are the same, or when the ingredient carries that item's `grocery_id`. So name each grocery item exactly like its ingredient. If they must differ (the list says "Boneless chicken breasts", the recipe says "Cooked chicken breast"), put `grocery_id` on the ingredient rows.

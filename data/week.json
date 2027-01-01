@@ -1,300 +1,5029 @@
 {
- "version": "2026.12.14.9",
- "week_start": "2026-12-14",
- "title": "Week of December 13 – 16, 2026",
+ "version": "2027.01.02.1",
+ "week_start": "2027-01-02",
+ "title": "January 2–8, 2027 · Family meal plan",
  "iron_target": 18,
  "days": [
-  ["2026-12-13", "Sun", "Sunday, December 13"],
-  ["2026-12-14", "Mon", "Monday, December 14"],
-  ["2026-12-15", "Tue", "Tuesday, December 15"],
-  ["2026-12-16", "Wed", "Wednesday, December 16"]
+  [
+   "2027-01-02",
+   "Sat",
+   "Saturday, January 2"
+  ],
+  [
+   "2027-01-03",
+   "Sun",
+   "Sunday, January 3"
+  ],
+  [
+   "2027-01-04",
+   "Mon",
+   "Monday, January 4"
+  ],
+  [
+   "2027-01-05",
+   "Tue",
+   "Tuesday, January 5"
+  ],
+  [
+   "2027-01-06",
+   "Wed",
+   "Wednesday, January 6"
+  ],
+  [
+   "2027-01-07",
+   "Thu",
+   "Thursday, January 7"
+  ],
+  [
+   "2027-01-08",
+   "Fri",
+   "Friday, January 8"
+  ]
  ],
  "plan": [
-  {"date": "2026-12-13", "day": "Sun", "who": "Family", "slot": "Breakfast", "meal": "Spinach and potato breakfast hash · Mom adds one labeled serving of fortified cereal, 1/2 cup 1% milk and 6 fl oz of 100% orange juice", "iron_mg": 18},
-  {"date": "2026-12-13", "day": "Sun", "who": "Adults", "slot": "Lunch", "meal": "Leftovers: Pork tenderloin with apples, sweet potatoes and canned green beans"},
-  {"date": "2026-12-13", "day": "Sun", "who": "Family", "slot": "Dinner", "meal": "Leftovers dinner · use Saturday’s pork with vegetables and sourdough toast"},
-  {"date": "2026-12-13", "day": "Sun", "who": "Family", "slot": "Dessert", "meal": "Cinnamon cocoa-dusted bananas with warm berries · Slice ripe bananas, then let the kids dust them lightly with cocoa and cinnamon. Warm the berries and spoon them over the grown-ups’ portions."},
-  {"date": "2026-12-13", "day": "Sun", "who": "Kids", "slot": "AM snack", "meal": "Banana and sourdough toast"},
-  {"date": "2026-12-13", "day": "Sun", "who": "Kids", "slot": "Lunch", "meal": "Lily: pork, sweet potatoes and canned green beans · Teddy: egg and avocado sourdough toast"},
-  {"date": "2026-12-13", "day": "Sun", "who": "Kids", "slot": "PM snack", "meal": "Crispbread with mashed avocado"},
-  {"date": "2026-12-14", "day": "Mon", "who": "Family", "slot": "Breakfast", "meal": "Spinach, tomato and cheddar omelet with sourdough toast · Mom adds one labeled serving of fortified cereal, 1/2 cup 1% milk and 6 fl oz of 100% orange juice", "iron_mg": 18},
-  {"date": "2026-12-14", "day": "Mon", "who": "Adults", "slot": "Lunch", "meal": "Hot chicken and Swiss toasties on sourdough with tomato and cucumber salad · a pear for Mom, an apple for Dad", "iron_mg": 2.2},
-  {"date": "2026-12-14", "day": "Mon", "who": "Family", "slot": "Dinner", "meal": "Greek chicken kebabs, baby potatoes and cucumber-tomato salad with white beans · reserve Tuesday lunch portions and Lily’s wrap", "iron_mg": 2.0},
-  {"date": "2026-12-14", "day": "Mon", "who": "Family", "slot": "Dessert", "meal": "Cinnamon-roasted pears with plain yogurt · Kids sprinkle the cinnamon."},
-  {"date": "2026-12-14", "day": "Mon", "who": "Kids", "slot": "AM snack", "meal": "Cereal with milk · Gabbi"},
-  {"date": "2026-12-14", "day": "Mon", "who": "Kids", "slot": "Lunch", "meal": "Lily: chicken and cheddar on sourdough with pear slices · Teddy at home: ground beef taco bowl, avocado and rice (Gabbi) · School snack: Applesauce pouch · Lunchbox treat: 2 mini marshmallows · 100% juice box"},
-  {"date": "2026-12-14", "day": "Mon", "who": "Kids", "slot": "PM snack", "meal": "Cranberry orange muffins · Gabbi bakes one batch, offered all week"},
-  {"date": "2026-12-15", "day": "Tue", "who": "Family", "slot": "Breakfast", "meal": "Peach and berry Greek yogurt parfait with scrambled eggs and sourdough toast · Mom adds one labeled serving of fortified cereal, 1/2 cup 1% milk and 6 fl oz of 100% orange juice", "iron_mg": 18},
-  {"date": "2026-12-15", "day": "Tue", "who": "Adults", "slot": "Lunch", "meal": "Leftovers: Greek chicken, baby potatoes and tomato salad with tzatziki"},
-  {"date": "2026-12-15", "day": "Tue", "who": "Family", "slot": "Dinner", "meal": "Tomato, spinach and ricotta pasta with lean beef and white beans · reserve Lily’s Wednesday thermos portion", "iron_mg": 4.8},
-  {"date": "2026-12-15", "day": "Tue", "who": "Family", "slot": "Dessert", "meal": "Cocoa-banana yogurt cups · Kids mash the banana and stir."},
-  {"date": "2026-12-15", "day": "Tue", "who": "Kids", "slot": "AM snack", "meal": "Banana and berry smoothie · Gabbi"},
-  {"date": "2026-12-15", "day": "Tue", "who": "Kids", "slot": "Lunch", "meal": "Lily: Greek chicken wrap with tzatziki and grapes · Teddy at home: sweet potato mac and sausage (Gabbi) · School snack: Shelf-stable meat stick · Lunchbox treat: 2 mini chocolate candies · 100% juice box"},
-  {"date": "2026-12-15", "day": "Tue", "who": "Kids", "slot": "PM snack", "meal": "Cranberry orange muffins · Gabbi"},
-  {"date": "2026-12-16", "day": "Wed", "who": "Family", "slot": "Breakfast", "meal": "Blueberry cottage cheese sourdough toast with eggs · Mom adds one labeled serving of fortified cereal, 1/2 cup 1% milk and 6 fl oz of 100% orange juice", "iron_mg": 18},
-  {"date": "2026-12-16", "day": "Wed", "who": "Adults", "slot": "Lunch", "meal": "Lemon salmon bowls with white beans, quinoa and spinach · the one adult lunch that is not the night before’s leftovers; salmon cooked Tuesday evening", "iron_mg": 3.4},
-  {"date": "2026-12-16", "day": "Wed", "who": "Family", "slot": "Dinner", "meal": "Tuscan chicken and white bean soup with carrots and kale, with Parmesan sourdough toast", "iron_mg": 4.4},
-  {"date": "2026-12-16", "day": "Wed", "who": "Family", "slot": "Dessert", "meal": "Warm blueberry-lemon yogurt cups · Kids spoon the cooled berries over the yogurt."},
-  {"date": "2026-12-16", "day": "Wed", "who": "Kids", "slot": "AM snack", "meal": "Yogurt popsicle · Gabbi"},
-  {"date": "2026-12-16", "day": "Wed", "who": "Kids", "slot": "Lunch", "meal": "Lily: tomato and beef pasta in a thermos with orange slices · Teddy at home: chicken nuggets and fruit (Gabbi) · School snack: Shelf-stable yogurt melts · Lunchbox treat: 2 mini marshmallows · 100% juice box"},
-  {"date": "2026-12-16", "day": "Wed", "who": "Kids", "slot": "PM snack", "meal": "Cranberry orange muffins · Gabbi"}
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Blueberry-chia yogurt oats · Stir the oats, yogurt, chia and berries. Serve the cooked egg whites alongside.",
+   "portions": {
+    "Mom": "Plain Greek yogurt 180 g · Rolled oats 20 g · Blueberries 70 g · Chia seeds 7 g · Liquid egg whites 140 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 270 g · Rolled oats 55 g · Blueberries 100 g · Chia seeds 12 g · Liquid egg whites 140 g · Pumpkin seeds 12 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 558,
+     "protein": 44,
+     "carbs": 77,
+     "fat": 9,
+     "fiber": 10
+    },
+    "Dad": {
+     "kcal": 661,
+     "protein": 56,
+     "carbs": 70,
+     "fat": 19,
+     "fiber": 13
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Lemon chicken and chickpea chopped salad · Toss with lemon and olive oil and serve with sourdough. Lily and Teddy have chicken, chickpeas and toast at home.",
+   "portions": {
+    "Mom": "Boneless skinless chicken breast 95 g cooked · Chickpeas, drained 70 g · Cucumbers 85 g · Tomatoes 90 g · Arugula 35 g · Feta 25 g · Extra-virgin olive oil 14 g · Sliced sourdough 35 g (about 0.9 slices) · Lemons 15 g",
+    "Dad": "Boneless skinless chicken breast 130 g cooked · Chickpeas, drained 110 g · Cucumbers 110 g · Tomatoes 120 g · Arugula 50 g · Feta 35 g · Extra-virgin olive oil 14 g · Sliced sourdough 75 g (about 1.9 slices) · Lemons 20 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 576,
+     "protein": 43,
+     "carbs": 43,
+     "fat": 26,
+     "fiber": 8
+    },
+    "Dad": {
+     "kcal": 833,
+     "protein": 63,
+     "carbs": 75,
+     "fat": 32,
+     "fiber": 13
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Lemon salmon, quinoa and roasted broccoli · Dinner for five. Roast the broccoli and serve the salmon with lemon quinoa.",
+   "portions": {
+    "Mom": "Salmon fillets 150 g cooked · Quinoa, cooked 100 g cooked · Broccoli 125 g · Extra-virgin olive oil 11 g · Lemons 15 g",
+    "Dad": "Salmon fillets 190 g cooked · Quinoa, cooked 200 g cooked · Broccoli 180 g · Extra-virgin olive oil 11 g · Lemons 20 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 659,
+     "protein": 48,
+     "carbs": 42,
+     "fat": 34,
+     "fiber": 12
+    },
+    "Dad": {
+     "kcal": 922,
+     "protein": 67,
+     "carbs": 72,
+     "fat": 42,
+     "fiber": 18
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Warm raspberries with Greek yogurt · Warm the raspberries and let the kids spoon them over yogurt.",
+   "portions": {
+    "Mom": "Raspberries 65 g · Plain Greek yogurt 70 g",
+    "Dad": "Raspberries 85 g · Plain Greek yogurt 110 g"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Blueberry-chia yogurt oats · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Pear and plain yogurt"
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Chicken, chickpeas and soft vegetables with sourdough"
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Soft banana and oat bites"
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Spinach and mushroom eggs on sourdough · Cook the mushrooms and spinach, then fold them into the eggs.",
+   "portions": {
+    "Mom": "Free-range eggs 1 each · Liquid egg whites 255 g · Baby spinach 45 g · Mushrooms 70 g · Sliced sourdough 35 g (about 0.9 slices) · Extra-virgin olive oil 5 g · Pears 50 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Free-range eggs 2 each · Liquid egg whites 270 g · Baby spinach 65 g · Mushrooms 90 g · Sliced sourdough 85 g (about 2.1 slices) · Extra-virgin olive oil 12 g · Pears 115 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 597,
+     "protein": 48,
+     "carbs": 73,
+     "fat": 13,
+     "fiber": 8
+    },
+    "Dad": {
+     "kcal": 708,
+     "protein": 55,
+     "carbs": 67,
+     "fat": 25,
+     "fiber": 8
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Tuna, beet and cannellini bowls · Toss cooked beets, farro and beans with lemon and olive oil. Flake in the drained tuna.",
+   "portions": {
+    "Mom": "Canned light tuna, drained 90 g drained · Cannellini beans, drained 85 g · Cooked beets 85 g · Arugula 35 g · Pumpkin seeds 12 g · Farro, cooked 60 g cooked · Extra-virgin olive oil 14 g · Lemons 12 g",
+    "Dad": "Canned light tuna, drained 130 g drained · Cannellini beans, drained 130 g · Cooked beets 115 g · Arugula 60 g · Pumpkin seeds 20 g · Farro, cooked 155 g cooked · Extra-virgin olive oil 13 g · Lemons 15 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 518,
+     "protein": 38,
+     "carbs": 45,
+     "fat": 21,
+     "fiber": 11
+    },
+    "Dad": {
+     "kcal": 792,
+     "protein": 60,
+     "carbs": 84,
+     "fat": 26,
+     "fiber": 19
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Turkey and lentil tomato skillet with kale · Simmer the lentils and turkey with tomato, red onion and kale. Serve with sourdough. Cook the extra turkey for Monday lunch and set it aside. Pack three adult and two kids’ lunch portions for Monday.",
+   "portions": {
+    "Mom": "Lean ground turkey 100 g cooked · Lentils, cooked 90 g cooked · Tomatoes 120 g · Kale 75 g · Red onion 35 g · Extra-virgin olive oil 17 g · Sliced sourdough 25 g (about 0.6 slices)",
+    "Dad": "Lean ground turkey 135 g cooked · Lentils, cooked 130 g cooked · Tomatoes 150 g · Kale 100 g · Red onion 50 g · Extra-virgin olive oil 17 g · Sliced sourdough 70 g (about 1.8 slices)"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 671,
+     "protein": 49,
+     "carbs": 58,
+     "fat": 29,
+     "fiber": 16
+    },
+    "Dad": {
+     "kcal": 952,
+     "protein": 70,
+     "carbs": 96,
+     "fat": 34,
+     "fiber": 22
+    }
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Cinnamon apples and yogurt · Soften apple slices with a splash of water and let the kids sprinkle cinnamon.",
+   "portions": {
+    "Mom": "Apples 100 g · Plain Greek yogurt 65 g · Ground cinnamon 1 g",
+    "Dad": "Apples 120 g · Plain Greek yogurt 95 g · Ground cinnamon 1 g"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Spinach and mushroom eggs on sourdough · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Kiwi and yogurt"
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Chicken, farro and beet bowls, with cooked carrots"
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Hummus and soft carrot sticks"
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Apple-flax oats with yogurt · Cook the oats and apples. Serve with yogurt, flax and cooked egg whites.",
+   "portions": {
+    "Mom": "Plain Greek yogurt 180 g · Rolled oats 16 g · Apples 75 g · Ground flaxseed 6 g · Liquid egg whites 155 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 260 g · Rolled oats 55 g · Apples 130 g · Ground flaxseed 12 g · Liquid egg whites 145 g · Pumpkin seeds 12 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 548,
+     "protein": 45,
+     "carbs": 73,
+     "fat": 10,
+     "fiber": 9
+    },
+    "Dad": {
+     "kcal": 672,
+     "protein": 55,
+     "carbs": 71,
+     "fat": 20,
+     "fiber": 13
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Turkey and black bean lunch bowls · Divide into bowls for the adults, Lily and Teddy at home.",
+   "portions": {
+    "Mom": "Lean ground turkey 90 g cooked · Black beans, drained 85 g · Red bell peppers 85 g · Cucumbers 75 g · Avocados 55 g · Quinoa, cooked 60 g cooked · Lemons 12 g · Extra-virgin olive oil 10 g",
+    "Dad": "Lean ground turkey 125 g cooked · Black beans, drained 110 g · Red bell peppers 120 g · Cucumbers 100 g · Avocados 80 g · Quinoa, cooked 125 g cooked · Lemons 15 g · Extra-virgin olive oil 10 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 558,
+     "protein": 37,
+     "carbs": 44,
+     "fat": 27,
+     "fiber": 14
+    },
+    "Dad": {
+     "kcal": 786,
+     "protein": 52,
+     "carbs": 69,
+     "fat": 36,
+     "fiber": 21
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Lemon-oregano chicken with farro and roasted zucchini · Roast the chicken, zucchini and cauliflower. Serve with lemon farro.",
+   "portions": {
+    "Mom": "Boneless skinless chicken breast 115 g cooked · Farro, cooked 105 g cooked · Zucchini 140 g · Cauliflower 110 g · Extra-virgin olive oil 22 g · Lemons 14 g · Garlic 4 g",
+    "Dad": "Boneless skinless chicken breast 175 g cooked · Farro, cooked 210 g cooked · Zucchini 200 g · Cauliflower 155 g · Extra-virgin olive oil 23 g · Lemons 20 g · Garlic 6 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 700,
+     "protein": 53,
+     "carbs": 60,
+     "fat": 30,
+     "fiber": 12
+    },
+    "Dad": {
+     "kcal": 1027,
+     "protein": 84,
+     "carbs": 101,
+     "fat": 35,
+     "fiber": 19
+    }
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Kiwi and strawberry yogurt cups · Let the kids spoon the fruit onto plain yogurt.",
+   "portions": {
+    "Mom": "Kiwi 70 g · Strawberries 85 g · Plain Greek yogurt 65 g",
+    "Dad": "Kiwi 95 g · Strawberries 115 g · Plain Greek yogurt 110 g"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Apple-flax oats with yogurt · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Soft apple slices with yogurt"
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Turkey, quinoa and black bean bowls with avocado"
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Banana and sourdough toast"
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Pear, oat and kefir bowl with eggs · Stir together the kefir, yogurt, oats and pear. Serve the cooked eggs alongside.",
+   "portions": {
+    "Mom": "Plain kefir 90 g · Plain Greek yogurt 140 g · Rolled oats 12 g · Pears 55 g · Chia seeds 5 g · Free-range eggs 1 each · Liquid egg whites 50 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain kefir 170 g · Plain Greek yogurt 205 g · Rolled oats 35 g · Pears 105 g · Chia seeds 10 g · Free-range eggs 2 each · Liquid egg whites 90 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 555,
+     "protein": 39,
+     "carbs": 72,
+     "fat": 14,
+     "fiber": 9
+    },
+    "Dad": {
+     "kcal": 674,
+     "protein": 56,
+     "carbs": 62,
+     "fat": 23,
+     "fiber": 10
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Chicken-hummus and crunchy veggie wraps · Spread hummus on the wraps and fill with chicken and thin-cut vegetables.",
+   "portions": {
+    "Mom": "Boneless skinless chicken breast 105 g cooked · Hummus 45 g · Whole-wheat tortillas 45 g · Red cabbage 60 g · Carrots 85 g · Cucumbers 70 g · Extra-virgin olive oil 10 g · Pears 55 g",
+    "Dad": "Boneless skinless chicken breast 145 g cooked · Hummus 70 g · Whole-wheat tortillas 85 g · Red cabbage 80 g · Carrots 100 g · Cucumbers 95 g · Extra-virgin olive oil 11 g · Pears 95 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 567,
+     "protein": 42,
+     "carbs": 52,
+     "fat": 22,
+     "fiber": 11
+    },
+    "Dad": {
+     "kcal": 842,
+     "protein": 60,
+     "carbs": 85,
+     "fat": 30,
+     "fiber": 17
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Birthday sirloin with whipped sweet potatoes, asparagus and warm sourdough · Sear the sirloin. Whip the cooked sweet potatoes with a little butter and milk. Roast asparagus with olive oil and warm the sourdough boule.",
+   "portions": {
+    "Mom": "Top sirloin steak 130 g cooked · Sweet potatoes 110 g · Asparagus 125 g · Crusty sourdough boule 35 g · Unsalted butter 5 g · Extra-virgin olive oil 8 g · Garlic 4 g · 1% milk 0.8 fl oz",
+    "Dad": "Top sirloin steak 185 g cooked · Sweet potatoes 180 g · Asparagus 180 g · Crusty sourdough boule 65 g · Unsalted butter 9 g · Extra-virgin olive oil 11 g · Garlic 6 g · 1% milk 1.5 fl oz"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 723,
+     "protein": 56,
+     "carbs": 63,
+     "fat": 29,
+     "fiber": 13
+    },
+    "Dad": {
+     "kcal": 1111,
+     "protein": 82,
+     "carbs": 103,
+     "fat": 44,
+     "fiber": 19
+    }
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Birthday chocolate-berry yogurt cups · Whisk cocoa into yogurt, top with raspberries and dark chocolate, and add a candle to the guest of honor’s cup.",
+   "portions": {
+    "Mom": "Plain Greek yogurt 65 g · Raspberries 55 g · Dark chocolate 9 g · Unsweetened cocoa 3 g",
+    "Dad": "Plain Greek yogurt 95 g · Raspberries 70 g · Dark chocolate 14 g · Unsweetened cocoa 5 g"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Pear, oat and kefir bowl with eggs · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Yogurt and blueberries at home"
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily packs a chicken and hummus wrap, pear, applesauce pouch and two mini marshmallows. Teddy has chicken hummus pinwheels and tender carrots at home. Pack a 100% juice box for Lily."
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Banana and pumpkin-seed oatmeal at home"
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Tomato and arugula eggs with sourdough · Scramble the eggs and serve over toast with tomato, arugula and avocado.",
+   "portions": {
+    "Mom": "Free-range eggs 1 each · Liquid egg whites 200 g · Sliced sourdough 40 g (about 1 slices) · Tomatoes 85 g · Arugula 30 g · Avocados 30 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Free-range eggs 2 each · Liquid egg whites 230 g · Sliced sourdough 95 g (about 2.4 slices) · Tomatoes 110 g · Arugula 45 g · Avocados 65 g · Extra-virgin olive oil 5 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 553,
+     "protein": 41,
+     "carbs": 71,
+     "fat": 13,
+     "fiber": 9
+    },
+    "Dad": {
+     "kcal": 686,
+     "protein": 50,
+     "carbs": 60,
+     "fat": 27,
+     "fiber": 9
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Lemon salmon, quinoa and beet salad · Add the cooked salmon to quinoa, beets, cannellini beans and spinach.",
+   "portions": {
+    "Mom": "Salmon fillets 120 g cooked · Quinoa, cooked 70 g cooked · Cannellini beans, drained 70 g · Cooked beets 95 g · Baby spinach 45 g · Lemons 15 g · Extra-virgin olive oil 8 g",
+    "Dad": "Salmon fillets 160 g cooked · Quinoa, cooked 140 g cooked · Cannellini beans, drained 100 g · Cooked beets 135 g · Baby spinach 70 g · Lemons 20 g · Extra-virgin olive oil 10 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 538,
+     "protein": 38,
+     "carbs": 41,
+     "fat": 25,
+     "fiber": 10
+    },
+    "Dad": {
+     "kcal": 781,
+     "protein": 53,
+     "carbs": 68,
+     "fat": 34,
+     "fiber": 15
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Teriyaki chicken with soba, edamame and snap peas · Toss cooked soba with sliced chicken, vegetables and teriyaki sauce. Set aside the kids’ portions before adding extra sauce.",
+   "portions": {
+    "Mom": "Boneless skinless chicken breast 100 g cooked · Buckwheat soba, cooked 100 g cooked · Shelled edamame 50 g · Sugar snap peas 100 g · Broccoli 90 g · Carrots 70 g · Extra-virgin olive oil 17 g · Teriyaki sauce 23 g",
+    "Dad": "Boneless skinless chicken breast 150 g cooked · Buckwheat soba, cooked 180 g cooked · Shelled edamame 80 g · Sugar snap peas 145 g · Broccoli 120 g · Carrots 100 g · Extra-virgin olive oil 14 g · Teriyaki sauce 34 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 706,
+     "protein": 56,
+     "carbs": 67,
+     "fat": 26,
+     "fiber": 15
+    },
+    "Dad": {
+     "kcal": 983,
+     "protein": 86,
+     "carbs": 104,
+     "fat": 27,
+     "fiber": 23
+    }
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Warm cinnamon pears · Bake pear wedges until tender. Kids can sprinkle cinnamon and add yogurt.",
+   "portions": {
+    "Mom": "Pears 95 g · Plain Greek yogurt 65 g · Ground cinnamon 1 g",
+    "Dad": "Pears 130 g · Plain Greek yogurt 105 g · Ground cinnamon 1 g"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Tomato and arugula eggs with sourdough · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Pear and yogurt at home"
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily packs a chicken and cheddar sourdough sandwich, cucumber, a shelf-stable meat stick and two mini chocolate chips. Teddy has salmon, quinoa and soft carrots at home. Pack a 100% juice box for Lily."
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Hummus and soft carrot sticks at home"
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Raspberry-kefir oats with flax · Stir the kefir and yogurt into the oats. Add raspberries, flax and cooked egg whites on the side.",
+   "portions": {
+    "Mom": "Plain kefir 90 g · Plain Greek yogurt 155 g · Rolled oats 15 g · Raspberries 60 g · Ground flaxseed 6 g · Liquid egg whites 130 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain kefir 180 g · Plain Greek yogurt 240 g · Rolled oats 45 g · Raspberries 85 g · Ground flaxseed 11 g · Liquid egg whites 115 g · Pumpkin seeds 11 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 554,
+     "protein": 44,
+     "carbs": 73,
+     "fat": 11,
+     "fiber": 11
+    },
+    "Dad": {
+     "kcal": 669,
+     "protein": 55,
+     "carbs": 64,
+     "fat": 22,
+     "fiber": 14
+    }
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Shrimp, lentil, feta and roasted pepper bowls · Toss lentils, cooked shrimp, farro and spinach with roasted peppers, lemon and feta.",
+   "portions": {
+    "Mom": "peeled shrimp 85 g cooked · Lentils, cooked 85 g cooked · Farro, cooked 52 g cooked · Red bell peppers 95 g · Baby spinach 60 g · Feta 25 g · Lemons 12 g · Extra-virgin olive oil 15 g",
+    "Dad": "peeled shrimp 125 g cooked · Lentils, cooked 110 g cooked · Farro, cooked 115 g cooked · Red bell peppers 125 g · Baby spinach 85 g · Feta 35 g · Lemons 15 g · Extra-virgin olive oil 16 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 494,
+     "protein": 37,
+     "carbs": 40,
+     "fat": 22,
+     "fiber": 12
+    },
+    "Dad": {
+     "kcal": 695,
+     "protein": 54,
+     "carbs": 65,
+     "fat": 26,
+     "fiber": 18
+    }
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Mediterranean cod with white beans and roasted peppers · Roast the cod and vegetables. Serve on couscous with warm white beans and olives.",
+   "portions": {
+    "Mom": "Cod fillets 150 g cooked · Cannellini beans, drained 75 g · Whole-wheat couscous, cooked 90 g cooked · Zucchini 120 g · Red bell peppers 90 g · Extra-virgin olive oil 21 g · Olives 15 g · Parsley 6 g",
+    "Dad": "Cod fillets 190 g cooked · Cannellini beans, drained 110 g · Whole-wheat couscous, cooked 185 g cooked · Zucchini 170 g · Red bell peppers 125 g · Extra-virgin olive oil 24 g · Olives 25 g · Parsley 9 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 705,
+     "protein": 55,
+     "carbs": 60,
+     "fat": 28,
+     "fiber": 14
+    },
+    "Dad": {
+     "kcal": 992,
+     "protein": 76,
+     "carbs": 97,
+     "fat": 34,
+     "fiber": 21
+    }
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Roasted strawberries with yogurt · Warm strawberries until soft, then help the kids spoon them over plain yogurt.",
+   "portions": {
+    "Mom": "Strawberries 130 g · Plain Greek yogurt 80 g",
+    "Dad": "Strawberries 160 g · Plain Greek yogurt 115 g"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Raspberry-kefir oats with flax · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Banana and yogurt at home"
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily packs a white bean and feta wrap, strawberries, shelf-stable yogurt melts and two mini marshmallows. Teddy has a chicken, farro and lentil bowl at home. Pack a 100% juice box for Lily."
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Cooked pepper strips with hummus at home"
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Family",
+   "slot": "Breakfast",
+   "meal": "Blueberry-banana yogurt oats with chia · Stir warm oats with banana and chia, then serve with yogurt, berries and cooked egg whites.",
+   "portions": {
+    "Mom": "Plain Greek yogurt 180 g · Rolled oats 15 g · Blueberries 65 g · Bananas 30 g · Chia seeds 7 g · Liquid egg whites 115 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 265 g · Rolled oats 45 g · Blueberries 95 g · Bananas 75 g · Chia seeds 10 g · Liquid egg whites 120 g · Pumpkin seeds 12 g"
+   },
+   "iron_mg": 18,
+   "nutrition": {
+    "Mom": {
+     "kcal": 550,
+     "protein": 41,
+     "carbs": 80,
+     "fat": 9,
+     "fiber": 10
+    },
+    "Dad": {
+     "kcal": 663,
+     "protein": 52,
+     "carbs": 78,
+     "fat": 18,
+     "fiber": 13
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Adults",
+   "slot": "Lunch",
+   "meal": "Chicken, chickpea and avocado salad on sourdough · Toss lemon chicken, chickpeas and crunchy greens. Serve with sourdough.",
+   "portions": {
+    "Mom": "Boneless skinless chicken breast 95 g cooked · Chickpeas, drained 65 g · Avocados 45 g · Red cabbage 70 g · Arugula 30 g · Sliced sourdough 30 g (about 0.8 slices) · Extra-virgin olive oil 12 g · Lemons 15 g",
+    "Dad": "Boneless skinless chicken breast 135 g cooked · Chickpeas, drained 95 g · Avocados 75 g · Red cabbage 95 g · Arugula 45 g · Sliced sourdough 70 g (about 1.8 slices) · Extra-virgin olive oil 13 g · Lemons 20 g"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 536,
+     "protein": 40,
+     "carbs": 41,
+     "fat": 25,
+     "fiber": 10
+    },
+    "Dad": {
+     "kcal": 816,
+     "protein": 59,
+     "carbs": 72,
+     "fat": 34,
+     "fiber": 16
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Family",
+   "slot": "Dinner",
+   "meal": "Homemade mini-pepperoni pizza with a chickpea and arugula salad · Use the bread flour, pizza sauce, cheeses and mini pepperoni already on hand. Put the extra chicken on the adult salads.",
+   "portions": {
+    "Mom": "Pizza dough (bread flour; on hand) 67 g · Pizza sauce 50 g · Mozzarella 48 g · Mini pepperoni 14 g · Chickpeas, drained 65 g · Arugula 40 g · Tomatoes 80 g · Extra-virgin olive oil 5 g · Boneless skinless chicken breast 65 g cooked",
+    "Dad": "Pizza dough (bread flour; on hand) 125 g · Pizza sauce 70 g · Mozzarella 70 g · Mini pepperoni 24 g · Chickpeas, drained 90 g · Arugula 60 g · Tomatoes 110 g · Extra-virgin olive oil 8 g · Boneless skinless chicken breast 85 g cooked"
+   },
+   "nutrition": {
+    "Mom": {
+     "kcal": 744,
+     "protein": 54,
+     "carbs": 69,
+     "fat": 29,
+     "fiber": 13
+    },
+    "Dad": {
+     "kcal": 1149,
+     "protein": 79,
+     "carbs": 112,
+     "fat": 45,
+     "fiber": 18
+    }
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Family",
+   "slot": "Dessert",
+   "meal": "Cocoa-raspberry yogurt cups · Stir a little cocoa into Greek yogurt and let the kids top the cups with berries.",
+   "portions": {
+    "Mom": "Plain Greek yogurt 60 g · Raspberries 60 g · Unsweetened cocoa 3 g",
+    "Dad": "Plain Greek yogurt 90 g · Raspberries 80 g · Unsweetened cocoa 4 g"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "Breakfast",
+   "meal": "Blueberry-banana yogurt oats with chia · Serve child-size portions from the family batch."
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "AM snack",
+   "meal": "Soft pear and yogurt at home"
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "Lunch",
+   "meal": "Lily packs a chicken and avocado sourdough sandwich, kiwi, an applesauce pouch and two mini chocolate chips. Teddy has chicken, chickpeas and sourdough fingers at home. Pack a 100% juice box for Lily."
+  },
+  {
+   "date": "2027-01-08",
+   "day": "Fri",
+   "who": "Kids",
+   "slot": "PM snack",
+   "meal": "Banana oat bites at home"
+  }
  ],
  "targets": [
-  {"person": "Mom", "slot": "Breakfast", "kcal": 544, "protein": 40, "fat": 22, "carbs": 48},
-  {"person": "Mom", "slot": "Lunch", "kcal": 629, "protein": 45, "fat": 27, "carbs": 53},
-  {"person": "Mom", "slot": "Dinner", "kcal": 629, "protein": 50, "fat": 21, "carbs": 57},
-  {"person": "Dad", "slot": "Breakfast", "kcal": 733, "protein": 53, "fat": 25, "carbs": 75},
-  {"person": "Dad", "slot": "Lunch", "kcal": 811, "protein": 58, "fat": 27, "carbs": 85},
-  {"person": "Dad", "slot": "Dinner", "kcal": 956, "protein": 74, "fat": 28, "carbs": 100}
+  {
+   "person": "Mom",
+   "slot": "Breakfast",
+   "kcal": 544,
+   "protein": 40,
+   "fat": 22,
+   "carbs": 48
+  },
+  {
+   "person": "Mom",
+   "slot": "Lunch",
+   "kcal": 629,
+   "protein": 45,
+   "fat": 27,
+   "carbs": 53
+  },
+  {
+   "person": "Mom",
+   "slot": "Dinner",
+   "kcal": 629,
+   "protein": 50,
+   "fat": 21,
+   "carbs": 57
+  },
+  {
+   "person": "Dad",
+   "slot": "Breakfast",
+   "kcal": 733,
+   "protein": 53,
+   "fat": 25,
+   "carbs": 75
+  },
+  {
+   "person": "Dad",
+   "slot": "Lunch",
+   "kcal": 811,
+   "protein": 58,
+   "fat": 27,
+   "carbs": 85
+  },
+  {
+   "person": "Dad",
+   "slot": "Dinner",
+   "kcal": 956,
+   "protein": 74,
+   "fat": 28,
+   "carbs": 100
+  }
  ],
  "ingredients": [
-  {"id": "i001", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Eggs", "amount": "6 each"},
-  {"id": "i002", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Liquid egg whites", "amount": "350 g"},
-  {"id": "i003", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Baby spinach", "amount": "3 oz"},
-  {"id": "i004", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Tomatoes", "amount": "2 each"},
-  {"id": "i005", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Shredded cheddar", "amount": "2 oz"},
-  {"id": "i006", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Sourdough sliced bread", "amount": "5 slices"},
-  {"id": "i007", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Iron-fortified cereal (18 mg iron per serving)", "amount": "1 serving"},
-  {"id": "i008", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "1% milk", "amount": "0.5 cups"},
-  {"id": "i009", "date": "2026-12-14", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "100% orange juice", "amount": "6 fl oz"},
-  {"id": "i010", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Chicken breast", "amount": "1 lb"},
-  {"id": "i011", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Swiss cheese slices", "amount": "2 oz"},
-  {"id": "i012", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Sourdough sliced bread", "amount": "4 slices"},
-  {"id": "i013", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Tomatoes", "amount": "2 each"},
-  {"id": "i014", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Cucumbers", "amount": "1 each"},
-  {"id": "i015", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Apples", "amount": "1 each"},
-  {"id": "i016", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Olive oil", "amount": "1 tbsp"},
-  {"id": "i040", "date": "2026-12-14", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Pears", "amount": "1 each"},
-  {"id": "i017", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Chicken breast", "amount": "2.25 lb"},
-  {"id": "i018", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Baby potatoes", "amount": "3 lb"},
-  {"id": "i019", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Cucumbers", "amount": "1.5 each"},
-  {"id": "i020", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Tomatoes", "amount": "3 each"},
-  {"id": "i021", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Plain Greek yogurt", "amount": "1 cup"},
-  {"id": "i022", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Fresh dill", "amount": "1 bunch"},
-  {"id": "i023", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Lemons", "amount": "2 each"},
-  {"id": "i024", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "Olive oil", "amount": "3 tbsp"},
-  {"id": "i131", "date": "2026-12-14", "slot": "Dinner", "who": "Family", "serves": "Family of 4 plus 2 adult lunches and Lily’s wrap", "ingredient": "White beans", "amount": "1 can"},
-  {"id": "i025", "date": "2026-12-14", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Pears", "amount": "3 each"},
-  {"id": "i026", "date": "2026-12-14", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Plain Greek yogurt", "amount": "1 cup"},
-  {"id": "i027", "date": "2026-12-14", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Honey", "amount": "1 tbsp"},
-  {"id": "i028", "date": "2026-12-14", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Kids’ breakfast cereal", "amount": "2 servings"},
-  {"id": "i029", "date": "2026-12-14", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Regular milk", "amount": "1 cup"},
-  {"id": "i030", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Chicken breast", "amount": "4 oz"},
-  {"id": "i031", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Shredded cheddar", "amount": "1 oz"},
-  {"id": "i032", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Sourdough sliced bread", "amount": "2 slices"},
-  {"id": "i033", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Pears", "amount": "1 each"},
-  {"id": "i034", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Lean ground beef", "amount": "0.5 lb"},
-  {"id": "i035", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Brown rice", "amount": "1 cup"},
-  {"id": "i036", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Avocados", "amount": "2 each"},
-  {"id": "i037", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Applesauce pouch", "amount": "1 each"},
-  {"id": "i038", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Mini marshmallows", "amount": "2 each"},
-  {"id": "i039", "date": "2026-12-14", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "100% juice box (4–6 oz)", "amount": "1 each"},
-  {"id": "i130", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Dried cranberries", "amount": "1 cup"},
-  {"id": "i041", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Oranges", "amount": "2 each"},
-  {"id": "i042", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "All-purpose flour", "amount": "2.5 cups"},
-  {"id": "i043", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Sugar", "amount": "1 cup"},
-  {"id": "i044", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Baking powder", "amount": "1 tbsp"},
-  {"id": "i045", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Unsalted butter", "amount": "3 tbsp"},
-  {"id": "i124", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Eggs", "amount": "2 each"},
-  {"id": "i125", "date": "2026-12-14", "slot": "PM snack", "who": "Kids", "serves": "One batch for the week", "ingredient": "Regular milk", "amount": "1 cup"},
-  {"id": "i046", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Plain Greek yogurt", "amount": "2.5 cups"},
-  {"id": "i047", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Frozen peaches", "amount": "3 cups"},
-  {"id": "i132", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Frozen berries", "amount": "0.5 cups"},
-  {"id": "i048", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Eggs", "amount": "7 each"},
-  {"id": "i049", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Sourdough sliced bread", "amount": "4 slices"},
-  {"id": "i050", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Iron-fortified cereal (18 mg iron per serving)", "amount": "1 serving"},
-  {"id": "i051", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "1% milk", "amount": "0.5 cups"},
-  {"id": "i052", "date": "2026-12-15", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "100% orange juice", "amount": "6 fl oz"},
-  {"id": "i053", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Lean ground beef", "amount": "1.25 lb"},
-  {"id": "i054", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Whole-wheat pasta", "amount": "1 lb"},
-  {"id": "i055", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Crushed tomatoes", "amount": "1 can"},
-  {"id": "i056", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Baby spinach", "amount": "6 oz"},
-  {"id": "i057", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Ricotta", "amount": "1 cup"},
-  {"id": "i058", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Yellow onions", "amount": "1 each"},
-  {"id": "i059", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "Olive oil", "amount": "2 tbsp"},
-  {"id": "i133", "date": "2026-12-15", "slot": "Dinner", "who": "Family", "serves": "Family of 4 and Lily’s thermos · bought for 2 portions more than the week uses", "ingredient": "White beans", "amount": "1 can"},
-  {"id": "i060", "date": "2026-12-15", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Bananas", "amount": "3 each"},
-  {"id": "i061", "date": "2026-12-15", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Plain Greek yogurt", "amount": "1.5 cups"},
-  {"id": "i062", "date": "2026-12-15", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Unsweetened cocoa", "amount": "2 tbsp"},
-  {"id": "i063", "date": "2026-12-15", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Bananas", "amount": "1 each"},
-  {"id": "i064", "date": "2026-12-15", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Frozen berries", "amount": "1 cup"},
-  {"id": "i065", "date": "2026-12-15", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Regular milk", "amount": "1.5 cups"},
-  {"id": "i066", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Tortillas", "amount": "2 each"},
-  {"id": "i067", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Grapes", "amount": "1 cup"},
-  {"id": "i068", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Sweet potatoes", "amount": "1.5 lb"},
-  {"id": "i069", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Elbow macaroni", "amount": "8 oz"},
-  {"id": "i070", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Pork sausage", "amount": "1 lb"},
-  {"id": "i071", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Shredded cheddar", "amount": "3 oz"},
-  {"id": "i126", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Regular milk", "amount": "1 cup"},
-  {"id": "i127", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Unsalted butter", "amount": "2 tbsp"},
-  {"id": "i072", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Shelf-stable meat stick", "amount": "1 each"},
-  {"id": "i073", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Mini chocolate candies", "amount": "2 each"},
-  {"id": "i074", "date": "2026-12-15", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "100% juice box (4–6 oz)", "amount": "1 each"},
-  {"id": "i075", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Cottage cheese", "amount": "2 cups"},
-  {"id": "i076", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Eggs", "amount": "5 each"},
-  {"id": "i077", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Sourdough sliced bread", "amount": "5 slices"},
-  {"id": "i078", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Frozen berries", "amount": "1 cup"},
-  {"id": "i079", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Iron-fortified cereal (18 mg iron per serving)", "amount": "1 serving"},
-  {"id": "i080", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "1% milk", "amount": "0.5 cups"},
-  {"id": "i081", "date": "2026-12-16", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "100% orange juice", "amount": "6 fl oz"},
-  {"id": "i082", "date": "2026-12-16", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Salmon", "amount": "1 lb"},
-  {"id": "i083", "date": "2026-12-16", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "White beans", "amount": "1 can"},
-  {"id": "i084", "date": "2026-12-16", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Quinoa", "amount": "1.5 cups"},
-  {"id": "i085", "date": "2026-12-16", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Baby spinach", "amount": "4 oz"},
-  {"id": "i086", "date": "2026-12-16", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Lemons", "amount": "2 each"},
-  {"id": "i087", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Chicken breast", "amount": "1.25 lb"},
-  {"id": "i088", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "White beans", "amount": "2 cans"},
-  {"id": "i089", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Carrots", "amount": "1 lb"},
-  {"id": "i090", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Kale", "amount": "6 oz"},
-  {"id": "i091", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Chicken broth", "amount": "2 quarts"},
-  {"id": "i092", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Crushed tomatoes", "amount": "1 can"},
-  {"id": "i093", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Yellow onions", "amount": "1 each"},
-  {"id": "i094", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Grated Parmesan", "amount": "2 oz"},
-  {"id": "i095", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Sourdough sliced bread", "amount": "4 slices"},
-  {"id": "i096", "date": "2026-12-16", "slot": "Dinner", "who": "Family", "serves": "Family of 4", "ingredient": "Olive oil", "amount": "1 tbsp"},
-  {"id": "i097", "date": "2026-12-16", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Frozen berries", "amount": "1 cup"},
-  {"id": "i098", "date": "2026-12-16", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Plain Greek yogurt", "amount": "1.5 cups"},
-  {"id": "i099", "date": "2026-12-16", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Honey", "amount": "2 tbsp"},
-  {"id": "i100", "date": "2026-12-16", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Plain Greek yogurt", "amount": "1 cup"},
-  {"id": "i101", "date": "2026-12-16", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Frozen berries", "amount": "1 cup"},
-  {"id": "i102", "date": "2026-12-16", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Chicken nuggets", "amount": "1 bag"},
-  {"id": "i103", "date": "2026-12-16", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Oranges", "amount": "2 each"},
-  {"id": "i104", "date": "2026-12-16", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Shelf-stable yogurt melts (single-serve pack)", "amount": "1 each"},
-  {"id": "i105", "date": "2026-12-16", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "Mini marshmallows", "amount": "2 each"},
-  {"id": "i106", "date": "2026-12-16", "slot": "Lunch", "who": "Kids", "serves": "Lily’s lunchbox and Teddy at home", "ingredient": "100% juice box (4–6 oz)", "amount": "1 each"},
-  {"id": "i107", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Eggs", "amount": "10 each"},
-  {"id": "i128", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Shredded cheddar", "amount": "3 oz"},
-  {"id": "i108", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Baby spinach", "amount": "3 oz"},
-  {"id": "i109", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Baby potatoes", "amount": "1 lb"},
-  {"id": "i110", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Olive oil", "amount": "1 tbsp"},
-  {"id": "i111", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "Iron-fortified cereal (18 mg iron per serving)", "amount": "1 serving"},
-  {"id": "i112", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "1% milk", "amount": "0.5 cups"},
-  {"id": "i113", "date": "2026-12-13", "slot": "Breakfast", "who": "Family", "serves": "Family of 4, plus Mom’s cereal and orange juice", "ingredient": "100% orange juice", "amount": "6 fl oz"},
-  {"id": "i114", "date": "2026-12-13", "slot": "Dinner", "who": "Family", "serves": "Family of 4, from Saturday’s pork", "ingredient": "Sourdough sliced bread", "amount": "6 slices"},
-  {"id": "i129", "date": "2026-12-13", "slot": "Lunch", "who": "Adults", "serves": "Mom and Dad", "ingredient": "Pork tenderloin", "amount": "1.25 lb"},
-  {"id": "i115", "date": "2026-12-13", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Bananas", "amount": "2 each"},
-  {"id": "i116", "date": "2026-12-13", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Unsweetened cocoa", "amount": "1 tbsp"},
-  {"id": "i134", "date": "2026-12-13", "slot": "Dessert", "who": "Family", "serves": "Family of 4", "ingredient": "Frozen berries", "amount": "1 cup"},
-  {"id": "i117", "date": "2026-12-13", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Bananas", "amount": "1 each"},
-  {"id": "i118", "date": "2026-12-13", "slot": "AM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Sourdough sliced bread", "amount": "2 slices"},
-  {"id": "i119", "date": "2026-12-13", "slot": "Lunch", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Eggs", "amount": "1 each"},
-  {"id": "i120", "date": "2026-12-13", "slot": "Lunch", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Avocados", "amount": "0.5 each"},
-  {"id": "i121", "date": "2026-12-13", "slot": "Lunch", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Sourdough sliced bread", "amount": "1 slice"},
-  {"id": "i122", "date": "2026-12-13", "slot": "PM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Whole-grain crispbread", "amount": "3 each"},
-  {"id": "i123", "date": "2026-12-13", "slot": "PM snack", "who": "Kids", "serves": "Lily and Teddy", "ingredient": "Avocados", "amount": "0.5 each"}
+  {
+   "id": "i1",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "594 g"
+  },
+  {
+   "id": "i2",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Rolled oats",
+   "amount": "91 g"
+  },
+  {
+   "id": "i3",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Blueberries",
+   "amount": "226 g"
+  },
+  {
+   "id": "i4",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "25 g"
+  },
+  {
+   "id": "i5",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "360 g"
+  },
+  {
+   "id": "i6",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "12 g"
+  },
+  {
+   "id": "i7",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i8",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i9",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i10",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "225 g cooked"
+  },
+  {
+   "id": "i11",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Chickpeas, drained",
+   "amount": "180 g"
+  },
+  {
+   "id": "i12",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cucumbers",
+   "amount": "195 g"
+  },
+  {
+   "id": "i13",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Tomatoes",
+   "amount": "210 g"
+  },
+  {
+   "id": "i14",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Arugula",
+   "amount": "85 g"
+  },
+  {
+   "id": "i15",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Feta",
+   "amount": "60 g"
+  },
+  {
+   "id": "i16",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "28 g"
+  },
+  {
+   "id": "i17",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Sliced sourdough",
+   "amount": "110 g (about 2.8 slices)"
+  },
+  {
+   "id": "i18",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "35 g"
+  },
+  {
+   "id": "i19",
+   "date": "2027-01-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Salmon fillets",
+   "amount": "588 g cooked"
+  },
+  {
+   "id": "i20",
+   "date": "2027-01-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Quinoa, cooked",
+   "amount": "465 g cooked",
+   "grocery_id": "g20"
+  },
+  {
+   "id": "i21",
+   "date": "2027-01-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Broccoli",
+   "amount": "512 g"
+  },
+  {
+   "id": "i22",
+   "date": "2027-01-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "41 g"
+  },
+  {
+   "id": "i23",
+   "date": "2027-01-02",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Lemons",
+   "amount": "60 g"
+  },
+  {
+   "id": "i24",
+   "date": "2027-01-02",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "264 g"
+  },
+  {
+   "id": "i25",
+   "date": "2027-01-02",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "303 g"
+  },
+  {
+   "id": "i26",
+   "date": "2027-01-02",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Pears",
+   "amount": "90 g"
+  },
+  {
+   "id": "i27",
+   "date": "2027-01-02",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "100 g"
+  },
+  {
+   "id": "i28",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "95 g cooked"
+  },
+  {
+   "id": "i29",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Chickpeas, drained",
+   "amount": "70 g"
+  },
+  {
+   "id": "i30",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Carrots",
+   "amount": "70 g"
+  },
+  {
+   "id": "i31",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Sliced sourdough",
+   "amount": "50 g (about 1.3 slices)"
+  },
+  {
+   "id": "i32",
+   "date": "2027-01-02",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Bananas",
+   "amount": "90 g"
+  },
+  {
+   "id": "i33",
+   "date": "2027-01-02",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Rolled oats",
+   "amount": "30 g"
+  },
+  {
+   "id": "i34",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "5 each"
+  },
+  {
+   "id": "i35",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "839 g"
+  },
+  {
+   "id": "i36",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Baby spinach",
+   "amount": "185 g"
+  },
+  {
+   "id": "i37",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Mushrooms",
+   "amount": "276 g"
+  },
+  {
+   "id": "i38",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "178 g (about 4.5 slices)"
+  },
+  {
+   "id": "i39",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "26 g"
+  },
+  {
+   "id": "i40",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pears",
+   "amount": "248 g"
+  },
+  {
+   "id": "i41",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i42",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i43",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i44",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Canned light tuna, drained",
+   "amount": "297 g drained"
+  },
+  {
+   "id": "i45",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "288 g"
+  },
+  {
+   "id": "i46",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cooked beets",
+   "amount": "273 g"
+  },
+  {
+   "id": "i47",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Arugula",
+   "amount": "125 g"
+  },
+  {
+   "id": "i48",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Pumpkin seeds",
+   "amount": "43 g"
+  },
+  {
+   "id": "i49",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Farro, cooked",
+   "amount": "266 g cooked",
+   "grocery_id": "g31"
+  },
+  {
+   "id": "i50",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "39 g"
+  },
+  {
+   "id": "i51",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "38 g"
+  },
+  {
+   "id": "i52",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Lean ground turkey",
+   "amount": "400 g cooked"
+  },
+  {
+   "id": "i53",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Lentils, cooked",
+   "amount": "369 g cooked",
+   "grocery_id": "g33"
+  },
+  {
+   "id": "i54",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Tomatoes",
+   "amount": "468 g"
+  },
+  {
+   "id": "i55",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Kale",
+   "amount": "299 g"
+  },
+  {
+   "id": "i56",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Red onion",
+   "amount": "143 g"
+  },
+  {
+   "id": "i57",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "63 g"
+  },
+  {
+   "id": "i58",
+   "date": "2027-01-03",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "137 g (about 3.4 slices)"
+  },
+  {
+   "id": "i59",
+   "date": "2027-01-03",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Apples",
+   "amount": "395 g"
+  },
+  {
+   "id": "i60",
+   "date": "2027-01-03",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "274 g"
+  },
+  {
+   "id": "i61",
+   "date": "2027-01-03",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Ground cinnamon",
+   "amount": "2 g"
+  },
+  {
+   "id": "i62",
+   "date": "2027-01-03",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Kiwi",
+   "amount": "95 g"
+  },
+  {
+   "id": "i63",
+   "date": "2027-01-03",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "100 g"
+  },
+  {
+   "id": "i64",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "95 g cooked"
+  },
+  {
+   "id": "i65",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Farro, cooked",
+   "amount": "80 g cooked",
+   "grocery_id": "g31"
+  },
+  {
+   "id": "i66",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Cooked beets",
+   "amount": "60 g"
+  },
+  {
+   "id": "i67",
+   "date": "2027-01-03",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Carrots",
+   "amount": "80 g"
+  },
+  {
+   "id": "i68",
+   "date": "2027-01-03",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Hummus",
+   "amount": "50 g"
+  },
+  {
+   "id": "i69",
+   "date": "2027-01-03",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Carrots",
+   "amount": "90 g"
+  },
+  {
+   "id": "i70",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "737 g"
+  },
+  {
+   "id": "i71",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Rolled oats",
+   "amount": "98 g"
+  },
+  {
+   "id": "i72",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Apples",
+   "amount": "329 g"
+  },
+  {
+   "id": "i73",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Ground flaxseed",
+   "amount": "28 g"
+  },
+  {
+   "id": "i74",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "474 g"
+  },
+  {
+   "id": "i75",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "12 g"
+  },
+  {
+   "id": "i76",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i77",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i78",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i79",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lean ground turkey",
+   "amount": "292 g cooked"
+  },
+  {
+   "id": "i80",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Black beans, drained",
+   "amount": "268 g"
+  },
+  {
+   "id": "i81",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Red bell peppers",
+   "amount": "278 g"
+  },
+  {
+   "id": "i82",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cucumbers",
+   "amount": "239 g"
+  },
+  {
+   "id": "i83",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Avocados",
+   "amount": "182 g"
+  },
+  {
+   "id": "i84",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Quinoa, cooked",
+   "amount": "236 g cooked",
+   "grocery_id": "g20"
+  },
+  {
+   "id": "i85",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "38 g"
+  },
+  {
+   "id": "i86",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "29 g"
+  },
+  {
+   "id": "i87",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "480 g cooked"
+  },
+  {
+   "id": "i88",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Farro, cooked",
+   "amount": "489 g cooked",
+   "grocery_id": "g31"
+  },
+  {
+   "id": "i89",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Zucchini",
+   "amount": "571 g"
+  },
+  {
+   "id": "i90",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Cauliflower",
+   "amount": "447 g"
+  },
+  {
+   "id": "i91",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "82 g"
+  },
+  {
+   "id": "i92",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Lemons",
+   "amount": "58 g"
+  },
+  {
+   "id": "i93",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Garlic",
+   "amount": "17 g"
+  },
+  {
+   "id": "i94",
+   "date": "2027-01-04",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Kiwi",
+   "amount": "288 g"
+  },
+  {
+   "id": "i95",
+   "date": "2027-01-04",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Strawberries",
+   "amount": "349 g"
+  },
+  {
+   "id": "i96",
+   "date": "2027-01-04",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "289 g"
+  },
+  {
+   "id": "i97",
+   "date": "2027-01-04",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Apples",
+   "amount": "100 g"
+  },
+  {
+   "id": "i98",
+   "date": "2027-01-04",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "100 g"
+  },
+  {
+   "id": "i99",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Lean ground turkey",
+   "amount": "95 g cooked"
+  },
+  {
+   "id": "i100",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Quinoa, cooked",
+   "amount": "90 g cooked",
+   "grocery_id": "g20"
+  },
+  {
+   "id": "i101",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Black beans, drained",
+   "amount": "55 g"
+  },
+  {
+   "id": "i102",
+   "date": "2027-01-04",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Avocados",
+   "amount": "50 g"
+  },
+  {
+   "id": "i103",
+   "date": "2027-01-04",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Bananas",
+   "amount": "95 g"
+  },
+  {
+   "id": "i104",
+   "date": "2027-01-04",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Sliced sourdough",
+   "amount": "50 g (about 1.3 slices)"
+  },
+  {
+   "id": "i105",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain kefir",
+   "amount": "409 g"
+  },
+  {
+   "id": "i106",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "576 g"
+  },
+  {
+   "id": "i107",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Rolled oats",
+   "amount": "67 g"
+  },
+  {
+   "id": "i108",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pears",
+   "amount": "251 g"
+  },
+  {
+   "id": "i109",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "24 g"
+  },
+  {
+   "id": "i110",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "5 each"
+  },
+  {
+   "id": "i111",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "223 g"
+  },
+  {
+   "id": "i112",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i113",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i114",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i115",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "340 g cooked"
+  },
+  {
+   "id": "i116",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Hummus",
+   "amount": "154 g"
+  },
+  {
+   "id": "i117",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Whole-wheat tortillas",
+   "amount": "169 g"
+  },
+  {
+   "id": "i118",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Red cabbage",
+   "amount": "191 g"
+  },
+  {
+   "id": "i119",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Carrots",
+   "amount": "258 g"
+  },
+  {
+   "id": "i120",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cucumbers",
+   "amount": "225 g"
+  },
+  {
+   "id": "i121",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "30 g"
+  },
+  {
+   "id": "i122",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Pears",
+   "amount": "197 g"
+  },
+  {
+   "id": "i123",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Top sirloin steak",
+   "amount": "530 g cooked"
+  },
+  {
+   "id": "i124",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sweet potatoes",
+   "amount": "472 g"
+  },
+  {
+   "id": "i125",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Asparagus",
+   "amount": "512 g"
+  },
+  {
+   "id": "i126",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Crusty sourdough boule",
+   "amount": "158 g"
+  },
+  {
+   "id": "i127",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Unsalted butter",
+   "amount": "23 g"
+  },
+  {
+   "id": "i128",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "33 g"
+  },
+  {
+   "id": "i129",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Garlic",
+   "amount": "17 g"
+  },
+  {
+   "id": "i130",
+   "date": "2027-01-05",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "1% milk",
+   "amount": "3.7 fl oz"
+  },
+  {
+   "id": "i131",
+   "date": "2027-01-05",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "274 g"
+  },
+  {
+   "id": "i132",
+   "date": "2027-01-05",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "222 g"
+  },
+  {
+   "id": "i133",
+   "date": "2027-01-05",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Dark chocolate",
+   "amount": "39 g"
+  },
+  {
+   "id": "i134",
+   "date": "2027-01-05",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Unsweetened cocoa",
+   "amount": "14 g"
+  },
+  {
+   "id": "i135",
+   "date": "2027-01-05",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "80 g"
+  },
+  {
+   "id": "i136",
+   "date": "2027-01-05",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Blueberries",
+   "amount": "55 g"
+  },
+  {
+   "id": "i137",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "110 g cooked"
+  },
+  {
+   "id": "i138",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Hummus",
+   "amount": "50 g"
+  },
+  {
+   "id": "i139",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Whole-wheat tortillas",
+   "amount": "90 g"
+  },
+  {
+   "id": "i140",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Pears",
+   "amount": "80 g"
+  },
+  {
+   "id": "i141",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Applesauce pouches",
+   "amount": "1 each"
+  },
+  {
+   "id": "i142",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Mini marshmallows",
+   "amount": "2 g"
+  },
+  {
+   "id": "i143",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "100% juice boxes",
+   "amount": "1 each"
+  },
+  {
+   "id": "i144",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Carrots",
+   "amount": "60 g"
+  },
+  {
+   "id": "i145",
+   "date": "2027-01-05",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Bananas",
+   "amount": "65 g"
+  },
+  {
+   "id": "i146",
+   "date": "2027-01-05",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Rolled oats",
+   "amount": "25 g"
+  },
+  {
+   "id": "i147",
+   "date": "2027-01-05",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Pumpkin seeds",
+   "amount": "5 g"
+  },
+  {
+   "id": "i148",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "5 each"
+  },
+  {
+   "id": "i149",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "760 g"
+  },
+  {
+   "id": "i150",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "201 g (about 5 slices)"
+  },
+  {
+   "id": "i151",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Tomatoes",
+   "amount": "336 g"
+  },
+  {
+   "id": "i152",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Arugula",
+   "amount": "125 g"
+  },
+  {
+   "id": "i153",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Avocados",
+   "amount": "145 g"
+  },
+  {
+   "id": "i154",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "5 g"
+  },
+  {
+   "id": "i155",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i156",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i157",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i158",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Salmon fillets",
+   "amount": "382 g cooked"
+  },
+  {
+   "id": "i159",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Quinoa, cooked",
+   "amount": "270 g cooked",
+   "grocery_id": "g20"
+  },
+  {
+   "id": "i160",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "230 g"
+  },
+  {
+   "id": "i161",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Cooked beets",
+   "amount": "311 g"
+  },
+  {
+   "id": "i162",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Baby spinach",
+   "amount": "154 g"
+  },
+  {
+   "id": "i163",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "48 g"
+  },
+  {
+   "id": "i164",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "25 g"
+  },
+  {
+   "id": "i165",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "415 g cooked"
+  },
+  {
+   "id": "i166",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Buckwheat soba, cooked",
+   "amount": "445 g cooked",
+   "grocery_id": "g61"
+  },
+  {
+   "id": "i167",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Shelled edamame",
+   "amount": "213 g"
+  },
+  {
+   "id": "i168",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sugar snap peas",
+   "amount": "410 g"
+  },
+  {
+   "id": "i169",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Broccoli",
+   "amount": "359 g"
+  },
+  {
+   "id": "i170",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Carrots",
+   "amount": "286 g"
+  },
+  {
+   "id": "i171",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "60 g"
+  },
+  {
+   "id": "i172",
+   "date": "2027-01-06",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Teriyaki sauce",
+   "amount": "95 g"
+  },
+  {
+   "id": "i173",
+   "date": "2027-01-06",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pears",
+   "amount": "392 g"
+  },
+  {
+   "id": "i174",
+   "date": "2027-01-06",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "284 g"
+  },
+  {
+   "id": "i175",
+   "date": "2027-01-06",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Ground cinnamon",
+   "amount": "2 g"
+  },
+  {
+   "id": "i176",
+   "date": "2027-01-06",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Pears",
+   "amount": "60 g"
+  },
+  {
+   "id": "i177",
+   "date": "2027-01-06",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "75 g"
+  },
+  {
+   "id": "i178",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "60 g cooked"
+  },
+  {
+   "id": "i179",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Shredded cheddar",
+   "amount": "20 g"
+  },
+  {
+   "id": "i180",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Sliced sourdough",
+   "amount": "50 g (about 1.3 slices)"
+  },
+  {
+   "id": "i181",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Cucumbers",
+   "amount": "50 g"
+  },
+  {
+   "id": "i182",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Shelf-stable meat sticks",
+   "amount": "1 each"
+  },
+  {
+   "id": "i183",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Mini chocolate chips",
+   "amount": "2 g"
+  },
+  {
+   "id": "i184",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "100% juice boxes",
+   "amount": "1 each"
+  },
+  {
+   "id": "i185",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Salmon fillets",
+   "amount": "50 g cooked"
+  },
+  {
+   "id": "i186",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Quinoa, cooked",
+   "amount": "60 g cooked",
+   "grocery_id": "g20"
+  },
+  {
+   "id": "i187",
+   "date": "2027-01-06",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Carrots",
+   "amount": "65 g"
+  },
+  {
+   "id": "i188",
+   "date": "2027-01-06",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Hummus",
+   "amount": "35 g"
+  },
+  {
+   "id": "i189",
+   "date": "2027-01-06",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Carrots",
+   "amount": "75 g"
+  },
+  {
+   "id": "i190",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain kefir",
+   "amount": "419 g"
+  },
+  {
+   "id": "i191",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "651 g"
+  },
+  {
+   "id": "i192",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Rolled oats",
+   "amount": "85 g"
+  },
+  {
+   "id": "i193",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "244 g"
+  },
+  {
+   "id": "i194",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Ground flaxseed",
+   "amount": "27 g"
+  },
+  {
+   "id": "i195",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "361 g"
+  },
+  {
+   "id": "i196",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "11 g"
+  },
+  {
+   "id": "i197",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i198",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i199",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i200",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Peeled shrimp",
+   "amount": "283 g cooked",
+   "grocery_id": "g75"
+  },
+  {
+   "id": "i201",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lentils, cooked",
+   "amount": "268 g cooked",
+   "grocery_id": "g33"
+  },
+  {
+   "id": "i202",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Farro, cooked",
+   "amount": "212 g cooked",
+   "grocery_id": "g31"
+  },
+  {
+   "id": "i203",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Red bell peppers",
+   "amount": "301 g"
+  },
+  {
+   "id": "i204",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Baby spinach",
+   "amount": "196 g"
+  },
+  {
+   "id": "i205",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Feta",
+   "amount": "82 g"
+  },
+  {
+   "id": "i206",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "38 g"
+  },
+  {
+   "id": "i207",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "44 g"
+  },
+  {
+   "id": "i208",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Cod fillets",
+   "amount": "588 g cooked"
+  },
+  {
+   "id": "i209",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "309 g"
+  },
+  {
+   "id": "i210",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Whole-wheat couscous, cooked",
+   "amount": "424 g cooked",
+   "grocery_id": "g69"
+  },
+  {
+   "id": "i211",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Zucchini",
+   "amount": "488 g"
+  },
+  {
+   "id": "i212",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Red bell peppers",
+   "amount": "364 g"
+  },
+  {
+   "id": "i213",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "80 g"
+  },
+  {
+   "id": "i214",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Olives",
+   "amount": "65 g"
+  },
+  {
+   "id": "i215",
+   "date": "2027-01-07",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Parsley",
+   "amount": "25 g"
+  },
+  {
+   "id": "i216",
+   "date": "2027-01-07",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Strawberries",
+   "amount": "518 g"
+  },
+  {
+   "id": "i217",
+   "date": "2027-01-07",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "335 g"
+  },
+  {
+   "id": "i218",
+   "date": "2027-01-07",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Bananas",
+   "amount": "65 g"
+  },
+  {
+   "id": "i219",
+   "date": "2027-01-07",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "75 g"
+  },
+  {
+   "id": "i220",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "65 g"
+  },
+  {
+   "id": "i221",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Feta",
+   "amount": "20 g"
+  },
+  {
+   "id": "i222",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Whole-wheat tortillas",
+   "amount": "50 g"
+  },
+  {
+   "id": "i223",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Strawberries",
+   "amount": "85 g"
+  },
+  {
+   "id": "i224",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Yogurt melts",
+   "amount": "1 each"
+  },
+  {
+   "id": "i225",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Mini marshmallows",
+   "amount": "2 g"
+  },
+  {
+   "id": "i226",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "100% juice boxes",
+   "amount": "1 each"
+  },
+  {
+   "id": "i227",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "55 g cooked"
+  },
+  {
+   "id": "i228",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Farro, cooked",
+   "amount": "65 g cooked",
+   "grocery_id": "g31"
+  },
+  {
+   "id": "i229",
+   "date": "2027-01-07",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Lentils, cooked",
+   "amount": "35 g cooked",
+   "grocery_id": "g33"
+  },
+  {
+   "id": "i230",
+   "date": "2027-01-07",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Red bell peppers",
+   "amount": "70 g"
+  },
+  {
+   "id": "i231",
+   "date": "2027-01-07",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Hummus",
+   "amount": "35 g"
+  },
+  {
+   "id": "i232",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "742 g"
+  },
+  {
+   "id": "i233",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Rolled oats",
+   "amount": "85 g"
+  },
+  {
+   "id": "i234",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Blueberries",
+   "amount": "268 g"
+  },
+  {
+   "id": "i235",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Bananas",
+   "amount": "155 g"
+  },
+  {
+   "id": "i236",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "29 g"
+  },
+  {
+   "id": "i237",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "425 g"
+  },
+  {
+   "id": "i238",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "12 g"
+  },
+  {
+   "id": "i239",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i240",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i241",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i242",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "311 g cooked"
+  },
+  {
+   "id": "i243",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Chickpeas, drained",
+   "amount": "216 g"
+  },
+  {
+   "id": "i244",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Avocados",
+   "amount": "159 g"
+  },
+  {
+   "id": "i245",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Red cabbage",
+   "amount": "225 g"
+  },
+  {
+   "id": "i246",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Arugula",
+   "amount": "101 g"
+  },
+  {
+   "id": "i247",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Sliced sourdough",
+   "amount": "126 g (about 3.1 slices)"
+  },
+  {
+   "id": "i248",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "36 g"
+  },
+  {
+   "id": "i249",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "3 adults; kids’ lunch quantities are listed separately",
+   "ingredient": "Lemons",
+   "amount": "48 g"
+  },
+  {
+   "id": "i250",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pizza dough (bread flour; on hand)",
+   "amount": "303 g"
+  },
+  {
+   "id": "i251",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pizza sauce",
+   "amount": "203 g"
+  },
+  {
+   "id": "i252",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Mozzarella",
+   "amount": "198 g"
+  },
+  {
+   "id": "i253",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Mini pepperoni",
+   "amount": "62 g"
+  },
+  {
+   "id": "i254",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chickpeas, drained",
+   "amount": "263 g"
+  },
+  {
+   "id": "i255",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Arugula",
+   "amount": "166 g"
+  },
+  {
+   "id": "i256",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Tomatoes",
+   "amount": "322 g"
+  },
+  {
+   "id": "i257",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "22 g"
+  },
+  {
+   "id": "i258",
+   "date": "2027-01-08",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "258 g cooked"
+  },
+  {
+   "id": "i259",
+   "date": "2027-01-08",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "255 g"
+  },
+  {
+   "id": "i260",
+   "date": "2027-01-08",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "245 g"
+  },
+  {
+   "id": "i261",
+   "date": "2027-01-08",
+   "slot": "Dessert",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Unsweetened cocoa",
+   "amount": "13 g"
+  },
+  {
+   "id": "i262",
+   "date": "2027-01-08",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Pears",
+   "amount": "65 g"
+  },
+  {
+   "id": "i263",
+   "date": "2027-01-08",
+   "slot": "AM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "75 g"
+  },
+  {
+   "id": "i264",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Boneless skinless chicken breast",
+   "amount": "105 g cooked"
+  },
+  {
+   "id": "i265",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Avocados",
+   "amount": "40 g"
+  },
+  {
+   "id": "i266",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Sliced sourdough",
+   "amount": "85 g (about 2.1 slices)"
+  },
+  {
+   "id": "i267",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Kiwi",
+   "amount": "90 g"
+  },
+  {
+   "id": "i268",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Applesauce pouches",
+   "amount": "1 each"
+  },
+  {
+   "id": "i269",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Mini chocolate chips",
+   "amount": "2 g"
+  },
+  {
+   "id": "i270",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "100% juice boxes",
+   "amount": "1 each"
+  },
+  {
+   "id": "i271",
+   "date": "2027-01-08",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily’s school lunch and Teddy’s home lunch",
+   "ingredient": "Chickpeas, drained",
+   "amount": "45 g"
+  },
+  {
+   "id": "i272",
+   "date": "2027-01-08",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Bananas",
+   "amount": "65 g"
+  },
+  {
+   "id": "i273",
+   "date": "2027-01-08",
+   "slot": "PM snack",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Rolled oats",
+   "amount": "25 g"
+  }
  ],
  "grocery": [
-  {"id": "g01", "section": "Meat, fish and eggs", "item": "Chicken breast", "qty": "4.5 lb", "note": "Monday toasties, Monday kebabs with Tuesday lunches, Wednesday soup", "change": ""},
-  {"id": "g02", "section": "Meat, fish and eggs", "item": "Lean ground beef", "qty": "1.75 lb", "note": "Tuesday pasta, and Teddy’s Monday taco bowl", "change": ""},
-  {"id": "g03", "section": "Meat, fish and eggs", "item": "Salmon", "qty": "1 lb", "note": "Cook Tuesday evening for Wednesday lunch", "change": ""},
-  {"id": "g04", "section": "Meat, fish and eggs", "item": "Eggs", "qty": "31 each", "note": "11 for Sunday’s hash and Teddy’s egg toast, 2 for the muffins", "change": "Raised for Sunday and the muffins"},
-  {"id": "g05", "section": "Meat, fish and eggs", "item": "Liquid egg whites", "qty": "32 oz", "note": "Monday omelet", "change": ""},
-  {"id": "g06", "section": "Meat, fish and eggs", "item": "Pork sausage", "qty": "1 lb", "note": "Gabbi’s Tuesday lunch for Teddy", "change": ""},
-  {"id": "g61", "section": "Meat, fish and eggs", "item": "Pork tenderloin", "qty": "1.25 lb", "note": "Saturday’s roast only stretches to one Sunday meal; roast this for the other", "change": "Added: Sunday came up short"},
-  {"id": "g07", "section": "Dairy", "item": "Regular milk", "qty": "6 cups", "note": "Cereal, the smoothie, the muffins and the mac sauce", "change": "Raised: the muffins and the mac sauce were not counted"},
-  {"id": "g08", "section": "Dairy", "item": "1% milk", "qty": "2 cups", "note": "Mom’s cereal, Sunday to Wednesday", "change": "Raised to cover Sunday as well"},
-  {"id": "g09", "section": "Dairy", "item": "100% orange juice", "qty": "24 fl oz", "note": "Mom, 6 fl oz each morning, Sunday to Wednesday", "change": "Raised to cover Sunday as well"},
-  {"id": "g10", "section": "Dairy", "item": "Plain Greek yogurt", "qty": "8.5 cups", "note": "Parfait, tzatziki, desserts and Gabbi’s popsicles", "change": ""},
-  {"id": "g11", "section": "Dairy", "item": "Cottage cheese", "qty": "2 cups", "note": "Wednesday breakfast", "change": ""},
-  {"id": "g12", "section": "Dairy", "item": "Ricotta", "qty": "1 cup", "note": "Tuesday pasta", "change": ""},
-  {"id": "g13", "section": "Dairy", "item": "Shredded cheddar", "qty": "9 oz", "note": "", "change": "Raised to cover Sunday as well"},
-  {"id": "g14", "section": "Dairy", "item": "Swiss cheese slices", "qty": "4 oz", "note": "Monday toasties", "change": ""},
-  {"id": "g15", "section": "Dairy", "item": "Grated Parmesan", "qty": "2 oz", "note": "Wednesday toast", "change": ""},
-  {"id": "g16", "section": "Dairy", "item": "Unsalted butter", "qty": "1 lb box (5 tbsp needed)", "note": "The muffins and the mac sauce; Gabbi asked for sticks", "change": "Raised to a full box: Gabbi asked for sticks"},
-  {"id": "g17", "section": "Bread and tortillas", "item": "Sourdough sliced bread", "qty": "29 slices", "note": "The Farm Bag loaves do not arrive until Thursday", "change": "Raised to cover Sunday as well"},
-  {"id": "g18", "section": "Bread and tortillas", "item": "Tortillas", "qty": "4 each", "note": "Lily’s Tuesday wrap", "change": ""},
-  {"id": "g19", "section": "Produce", "item": "Baby potatoes", "qty": "4 lb", "note": "Sunday hash, Monday dinner and Tuesday lunch", "change": "Raised to cover Sunday as well"},
-  {"id": "g20", "section": "Produce", "item": "Cucumbers", "qty": "3 each", "note": "", "change": ""},
-  {"id": "g21", "section": "Produce", "item": "Tomatoes", "qty": "6 each", "note": "", "change": ""},
-  {"id": "g22", "section": "Produce", "item": "Baby spinach", "qty": "16 oz", "note": "", "change": "Raised to cover Sunday as well"},
-  {"id": "g23", "section": "Produce", "item": "Lemons", "qty": "4 each", "note": "", "change": ""},
-  {"id": "g24", "section": "Produce", "item": "Pears", "qty": "5 each", "note": "Monday dessert, Lily’s Monday lunch and Mom’s Monday lunch", "change": "Raised: fibre for Mom on Monday"},
-  {"id": "g25", "section": "Produce", "item": "Bananas", "qty": "9 each", "note": "", "change": "Raised to cover Sunday as well"},
-  {"id": "g26", "section": "Produce", "item": "Apples", "qty": "4 each", "note": "", "change": ""},
-  {"id": "g27", "section": "Produce", "item": "Oranges", "qty": "4 each", "note": "Zest for Gabbi’s muffins, slices for Lily", "change": ""},
-  {"id": "g28", "section": "Produce", "item": "Grapes", "qty": "1 cup", "note": "Lily’s Tuesday lunch", "change": ""},
-  {"id": "g29", "section": "Produce", "item": "Carrots", "qty": "1 lb", "note": "Wednesday soup", "change": ""},
-  {"id": "g30", "section": "Produce", "item": "Kale", "qty": "6 oz", "note": "Wednesday soup", "change": ""},
-  {"id": "g31", "section": "Produce", "item": "Sweet potatoes", "qty": "1.5 lb", "note": "Gabbi’s Tuesday lunch for Teddy", "change": ""},
-  {"id": "g32", "section": "Produce", "item": "Avocados", "qty": "3 each", "note": "Sunday egg toast and crispbread, Teddy’s Monday taco bowl", "change": "Raised to cover Sunday as well"},
-  {"id": "g33", "section": "Produce", "item": "Yellow onions", "qty": "2 each", "note": "", "change": ""},
-  {"id": "g34", "section": "Produce", "item": "Fresh dill", "qty": "1 bunch", "note": "Tzatziki", "change": ""},
-  {"id": "g35", "section": "Frozen", "item": "Frozen berries", "qty": "4.5 cups", "note": "Breakfasts, the smoothie and the Sunday and Wednesday desserts", "change": "Raised: fibre for Mom on Sunday and Tuesday"},
-  {"id": "g36", "section": "Frozen", "item": "Frozen peaches", "qty": "3 cups", "note": "Tuesday breakfast parfait", "change": ""},
-  {"id": "g37", "section": "Frozen", "item": "Chicken nuggets", "qty": "1 bag", "note": "Gabbi’s Wednesday lunch for Teddy", "change": ""},
-  {"id": "g39", "section": "Lily’s lunchbox", "item": "100% juice box (4–6 oz)", "qty": "3 each", "note": "", "change": ""},
-  {"id": "g40", "section": "Lily’s lunchbox", "item": "Applesauce pouch", "qty": "1 each", "note": "", "change": ""},
-  {"id": "g41", "section": "Lily’s lunchbox", "item": "Mini marshmallows", "qty": "4 each", "note": "", "change": ""},
-  {"id": "g42", "section": "Lily’s lunchbox", "item": "Shelf-stable meat stick", "qty": "1 each", "note": "", "change": ""},
-  {"id": "g43", "section": "Lily’s lunchbox", "item": "Mini chocolate candies", "qty": "2 each", "note": "", "change": ""},
-  {"id": "g44", "section": "Lily’s lunchbox", "item": "Shelf-stable yogurt melts (single-serve pack)", "qty": "1 each", "note": "", "change": ""},
-  {"id": "g45", "section": "Pantry — buy only if needed", "item": "Iron-fortified cereal (18 mg iron per serving)", "qty": "4 servings", "note": "Mom", "change": "Raised to cover Sunday as well"},
-  {"id": "g46", "section": "Pantry — buy only if needed", "item": "Kids’ breakfast cereal", "qty": "1 box", "note": "Gabbi’s Monday snack", "change": ""},
-  {"id": "g47", "section": "Pantry — buy only if needed", "item": "White beans", "qty": "5 cans", "note": "Monday and Tuesday dinners, Wednesday lunch and soup", "change": "Raised: fibre for Mom on Monday and Tuesday"},
-  {"id": "g48", "section": "Pantry — buy only if needed", "item": "Quinoa", "qty": "1.5 cups", "note": "Wednesday lunch", "change": ""},
-  {"id": "g49", "section": "Pantry — buy only if needed", "item": "Whole-wheat pasta", "qty": "1 lb", "note": "Tuesday dinner", "change": ""},
-  {"id": "g50", "section": "Pantry — buy only if needed", "item": "Elbow macaroni", "qty": "8 oz", "note": "Gabbi’s Tuesday lunch for Teddy", "change": ""},
-  {"id": "g51", "section": "Pantry — buy only if needed", "item": "Crushed tomatoes", "qty": "2 cans", "note": "Tuesday pasta and Wednesday soup", "change": ""},
-  {"id": "g52", "section": "Pantry — buy only if needed", "item": "Chicken broth", "qty": "2 quarts", "note": "Wednesday soup", "change": ""},
-  {"id": "g53", "section": "Pantry — buy only if needed", "item": "Brown rice", "qty": "1 cup", "note": "Teddy’s Monday taco bowl", "change": ""},
-  {"id": "g54", "section": "Pantry — buy only if needed", "item": "Olive oil", "qty": "8 tbsp", "note": "", "change": "Raised to cover Sunday as well"},
-  {"id": "g55", "section": "Pantry — buy only if needed", "item": "Unsweetened cocoa", "qty": "3 tbsp", "note": "Sunday and Tuesday desserts", "change": "Raised to cover Sunday as well"},
-  {"id": "g56", "section": "Pantry — buy only if needed", "item": "Honey", "qty": "3 tbsp", "note": "", "change": ""},
-  {"id": "g62", "section": "Pantry — buy only if needed", "item": "Dried cranberries", "qty": "1 bag (about 6 oz)", "note": "Gabbi’s muffins", "change": "Changed: Gabbi asked for dried, not frozen"},
-  {"id": "g57", "section": "Pantry — buy only if needed", "item": "All-purpose flour", "qty": "2.5 cups", "note": "Gabbi’s muffins", "change": ""},
-  {"id": "g58", "section": "Pantry — buy only if needed", "item": "Sugar", "qty": "1 cup", "note": "Gabbi’s muffins", "change": ""},
-  {"id": "g59", "section": "Pantry — buy only if needed", "item": "Baking powder", "qty": "1 tbsp", "note": "Gabbi’s muffins", "change": ""},
-  {"id": "g60", "section": "Pantry — buy only if needed", "item": "Whole-grain crispbread", "qty": "3 each", "note": "Sunday afternoon snack", "change": "Added for Sunday"},
-  {"id": "g63", "section": "Pantry — buy only if needed", "item": "Salt", "qty": "1 container", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"},
-  {"id": "g64", "section": "Pantry — buy only if needed", "item": "Raspberry jelly", "qty": "1 jar", "note": "On Gabbi’s list", "change": "Added from Gabbi’s list"}
+  {
+   "id": "g54",
+   "section": "Bakery",
+   "item": "Crusty sourdough boule",
+   "qty": "1 loaf",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g17",
+   "section": "Bakery",
+   "item": "Sliced sourdough",
+   "qty": "25 slices",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g49",
+   "section": "Bakery",
+   "item": "Whole-wheat tortillas",
+   "qty": "7 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g8",
+   "section": "Dairy",
+   "item": "1% milk",
+   "qty": "31.7 fl oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g9",
+   "section": "Dairy",
+   "item": "100% orange juice",
+   "qty": "28 fl oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g15",
+   "section": "Dairy",
+   "item": "Feta",
+   "qty": "6 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g39",
+   "section": "Dairy",
+   "item": "Hummus",
+   "qty": "324 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g1",
+   "section": "Dairy",
+   "item": "Plain Greek yogurt",
+   "qty": "209 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g48",
+   "section": "Dairy",
+   "item": "Plain kefir",
+   "qty": "828 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g65",
+   "section": "Dairy",
+   "item": "Shredded cheddar",
+   "qty": "1 oz",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g55",
+   "section": "Dairy",
+   "item": "Unsalted butter",
+   "qty": "23 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g62",
+   "section": "Frozen",
+   "item": "Shelled edamame",
+   "qty": "213 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g60",
+   "section": "Lunchbox",
+   "item": "100% juice boxes",
+   "qty": "4 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g58",
+   "section": "Lunchbox",
+   "item": "Applesauce pouches",
+   "qty": "2 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g67",
+   "section": "Lunchbox",
+   "item": "Mini chocolate chips",
+   "qty": "1 package",
+   "note": "For Lily’s small lunchbox treats. Use your usual school-approved package.",
+   "change": ""
+  },
+  {
+   "id": "g59",
+   "section": "Lunchbox",
+   "item": "Mini marshmallows",
+   "qty": "1 package",
+   "note": "For Lily’s small lunchbox treats. Use your usual school-approved package.",
+   "change": ""
+  },
+  {
+   "id": "g66",
+   "section": "Lunchbox",
+   "item": "Shelf-stable meat sticks",
+   "qty": "1 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g72",
+   "section": "Lunchbox",
+   "item": "Yogurt melts",
+   "qty": "1 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g10",
+   "section": "Meat, fish and eggs",
+   "item": "Boneless skinless chicken breast",
+   "qty": "7.5 lb",
+   "note": "Raw purchase weight, estimated from cooked portions.",
+   "change": ""
+  },
+  {
+   "id": "g68",
+   "section": "Meat, fish and eggs",
+   "item": "Cod fillets",
+   "qty": "1.8 lb",
+   "note": "Raw purchase weight, estimated from cooked portions.",
+   "change": ""
+  },
+  {
+   "id": "g26",
+   "section": "Meat, fish and eggs",
+   "item": "Free-range eggs",
+   "qty": "15 each",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g32",
+   "section": "Meat, fish and eggs",
+   "item": "Lean ground turkey",
+   "qty": "2.4 lb",
+   "note": "Cook Sunday’s dinner plus five Monday lunch portions, including two smaller kids’ portions. Refrigerate the lunch portions separately.",
+   "change": ""
+  },
+  {
+   "id": "g5",
+   "section": "Meat, fish and eggs",
+   "item": "Liquid egg whites",
+   "qty": "122 oz",
+   "note": "This covers all seven breakfasts. Subtract any carton you already have.",
+   "change": ""
+  },
+  {
+   "id": "g75",
+   "section": "Meat, fish and eggs",
+   "item": "Raw peeled shrimp",
+   "qty": "13 oz",
+   "note": "Raw purchase weight for the measured cooked portions.",
+   "change": ""
+  },
+  {
+   "id": "g19",
+   "section": "Meat, fish and eggs",
+   "item": "Salmon fillets",
+   "qty": "3 lb",
+   "note": "Raw purchase weight, estimated from cooked portions.",
+   "change": ""
+  },
+  {
+   "id": "g51",
+   "section": "Meat, fish and eggs",
+   "item": "Top sirloin steak",
+   "qty": "1.6 lb",
+   "note": "Raw purchase weight, estimated from cooked portions.",
+   "change": ""
+  },
+  {
+   "id": "g41",
+   "section": "Pantry",
+   "item": "Black beans, drained",
+   "qty": "2 cans",
+   "note": "Approx. 323 g drained needed. Choose no-salt-added when available.",
+   "change": ""
+  },
+  {
+   "id": "g61",
+   "section": "Pantry",
+   "item": "Buckwheat soba",
+   "qty": "7 oz",
+   "note": "Dry purchase quantity.",
+   "change": ""
+  },
+  {
+   "id": "g74",
+   "section": "Pantry",
+   "item": "Canned light tuna, drained",
+   "qty": "3 cans",
+   "note": "Select canned light tuna packed in water.",
+   "change": ""
+  },
+  {
+   "id": "g29",
+   "section": "Pantry",
+   "item": "Cannellini beans, drained",
+   "qty": "4 cans",
+   "note": "Approx. 892 g drained needed. Choose no-salt-added when available.",
+   "change": ""
+  },
+  {
+   "id": "g4",
+   "section": "Pantry",
+   "item": "Chia seeds",
+   "qty": "78 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g11",
+   "section": "Pantry",
+   "item": "Chickpeas, drained",
+   "qty": "4 cans",
+   "note": "Approx. 774 g drained needed. Choose no-salt-added when available.",
+   "change": ""
+  },
+  {
+   "id": "g56",
+   "section": "Pantry",
+   "item": "Dark chocolate",
+   "qty": "39 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g16",
+   "section": "Pantry",
+   "item": "Extra-virgin olive oil",
+   "qty": "643 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g31",
+   "section": "Pantry",
+   "item": "Farro",
+   "qty": "15 oz",
+   "note": "Dry purchase quantity.",
+   "change": ""
+  },
+  {
+   "id": "g37",
+   "section": "Pantry",
+   "item": "Ground cinnamon",
+   "qty": "4 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g40",
+   "section": "Pantry",
+   "item": "Ground flaxseed",
+   "qty": "55 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g7",
+   "section": "Pantry",
+   "item": "Iron-fortified cereal (18 mg iron per serving)",
+   "qty": "7 servings",
+   "note": "Use the product label for serving weight and iron.",
+   "change": ""
+  },
+  {
+   "id": "g33",
+   "section": "Pantry",
+   "item": "Lentils",
+   "qty": "9 oz",
+   "note": "Dry purchase quantity.",
+   "change": ""
+  },
+  {
+   "id": "g70",
+   "section": "Pantry",
+   "item": "Olives",
+   "qty": "65 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g6",
+   "section": "Pantry",
+   "item": "Pumpkin seeds",
+   "qty": "95 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g20",
+   "section": "Pantry",
+   "item": "Quinoa",
+   "qty": "15 oz",
+   "note": "Dry purchase quantity.",
+   "change": ""
+  },
+  {
+   "id": "g2",
+   "section": "Pantry",
+   "item": "Rolled oats",
+   "qty": "506 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g64",
+   "section": "Pantry",
+   "item": "Teriyaki sauce",
+   "qty": "95 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g57",
+   "section": "Pantry",
+   "item": "Unsweetened cocoa",
+   "qty": "27 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g69",
+   "section": "Pantry",
+   "item": "Whole-wheat couscous",
+   "qty": "6 oz",
+   "note": "Dry purchase quantity.",
+   "change": ""
+  },
+  {
+   "id": "g36",
+   "section": "Produce",
+   "item": "Apples",
+   "qty": "824 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g14",
+   "section": "Produce",
+   "item": "Arugula",
+   "qty": "602 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g53",
+   "section": "Produce",
+   "item": "Asparagus",
+   "qty": "512 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g43",
+   "section": "Produce",
+   "item": "Avocados",
+   "qty": "576 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g27",
+   "section": "Produce",
+   "item": "Baby spinach",
+   "qty": "535 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g25",
+   "section": "Produce",
+   "item": "Bananas",
+   "qty": "535 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g3",
+   "section": "Produce",
+   "item": "Blueberries",
+   "qty": "549 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g21",
+   "section": "Produce",
+   "item": "Broccoli",
+   "qty": "871 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g24",
+   "section": "Produce",
+   "item": "Carrots",
+   "qty": "984 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g45",
+   "section": "Produce",
+   "item": "Cauliflower",
+   "qty": "447 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g30",
+   "section": "Produce",
+   "item": "Cooked beets",
+   "qty": "644 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g12",
+   "section": "Produce",
+   "item": "Cucumbers",
+   "qty": "709 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g46",
+   "section": "Produce",
+   "item": "Garlic",
+   "qty": "34 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g34",
+   "section": "Produce",
+   "item": "Kale",
+   "qty": "299 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g38",
+   "section": "Produce",
+   "item": "Kiwi",
+   "qty": "473 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g18",
+   "section": "Produce",
+   "item": "Lemons",
+   "qty": "12 each",
+   "note": "Recipe lemons plus about half a lemon per morning for lemon water. Adjust for size and on-hand stock.",
+   "change": ""
+  },
+  {
+   "id": "g28",
+   "section": "Produce",
+   "item": "Mushrooms",
+   "qty": "276 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g71",
+   "section": "Produce",
+   "item": "Parsley",
+   "qty": "25 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g23",
+   "section": "Produce",
+   "item": "Pears",
+   "qty": "1383 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g22",
+   "section": "Produce",
+   "item": "Raspberries",
+   "qty": "975 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g42",
+   "section": "Produce",
+   "item": "Red bell peppers",
+   "qty": "1013 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g50",
+   "section": "Produce",
+   "item": "Red cabbage",
+   "qty": "416 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g35",
+   "section": "Produce",
+   "item": "Red onion",
+   "qty": "143 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g47",
+   "section": "Produce",
+   "item": "Strawberries",
+   "qty": "952 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g63",
+   "section": "Produce",
+   "item": "Sugar snap peas",
+   "qty": "410 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g52",
+   "section": "Produce",
+   "item": "Sweet potatoes",
+   "qty": "472 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g13",
+   "section": "Produce",
+   "item": "Tomatoes",
+   "qty": "1336 g",
+   "note": "",
+   "change": ""
+  },
+  {
+   "id": "g44",
+   "section": "Produce",
+   "item": "Zucchini",
+   "qty": "1059 g",
+   "note": "",
+   "change": ""
+  }
  ],
  "prep": [
-  {"id": "p0", "session": "Tonight (Saturday)", "date": "2026-12-12", "task": "Keep back Sunday’s share of the pork, then count what is in the house", "covers": "Sunday, and the grocery order", "steps": ["Put aside the pork, sweet potatoes and green beans for Sunday lunch and dinner before the rest is put away.", "Then do the inventory count and fill in the On hand boxes on the Groceries tab; the order now covers Sunday through Wednesday."]},
-  {"id": "p1", "session": "Sunday prep", "date": "2026-12-13", "task": "Cook the chicken for Monday lunch and marinate the kebabs", "covers": "Monday lunch and dinner", "steps": ["Poach or roast 1 lb of chicken breast, cool it and slice it for the toasties and for Lily’s Monday sandwich.", "Cut 2.25 lb of chicken breast into cubes, toss with 2 tbsp olive oil, the juice of 1 lemon and oregano, and refrigerate.", "Scrub 3 lb of baby potatoes so they are ready to roast."]},
-  {"id": "p2", "session": "Sunday prep", "date": "2026-12-13", "task": "Make the tzatziki and wash the salad produce", "covers": "Monday and Tuesday", "steps": ["Stir 1 cup Greek yogurt with grated cucumber, chopped dill, a little lemon and garlic; keep it in a jar.", "Wash and halve the tomatoes and cucumbers for the Monday salad."]},
-  {"id": "p3", "session": "Sunday prep", "date": "2026-12-13", "task": "Set out Lily’s lunchbox supplies for Monday to Wednesday", "covers": "School lunches", "steps": ["Put 3 juice boxes, 1 applesauce pouch, 1 meat stick, 1 pack of yogurt melts, 4 mini marshmallows and 2 mini chocolate candies in one bin.", "Monday’s sandwich can be made the night before; Tuesday’s wrap and Wednesday’s thermos are filled from the night before’s dinner."]},
-  {"id": "p4", "session": "Sunday prep", "date": "2026-12-13", "task": "Tell Gabbi what is in the house for the kids’ meals", "covers": "Monday to Wednesday with the nanny", "steps": ["Her list for the week: Monday cereal, ground beef taco bowl with avocado and rice, cranberry orange muffins; Tuesday smoothie, sweet potato mac and sausage; Wednesday yogurt popsicle, chicken nuggets and fruit.", "The muffin ingredients, the nugget bag, the sausage and the sweet potatoes are on this week’s grocery list."]},
-  {"id": "p5", "session": "Tuesday evening", "date": "2026-12-15", "task": "Cook the salmon while the pasta is on", "covers": "Wednesday lunch", "steps": ["Bake 1 lb of salmon with lemon until it is cooked right through, then cool and refrigerate it.", "Cook 1.5 cups of quinoa and drain a can of white beans so Wednesday lunch is assembly only.", "Fill Lily’s Wednesday thermos portion before anyone goes back for seconds. The grown-ups’ Wednesday lunch is the salmon bowl, not this pasta, so set aside no adult portions — what is left over is spare."]},
-  {"id": "p6", "session": "Tuesday evening", "date": "2026-12-15", "task": "Start Wednesday’s soup base", "covers": "Wednesday dinner", "steps": ["Dice 1 onion and 1 lb of carrots and keep them in a tub.", "Strip and chop 6 oz of kale."]}
+  {
+   "id": "p1",
+   "session": "Sunday prep",
+   "date": "2027-01-03",
+   "task": "Set up the first school lunches and check on-hand amounts",
+   "covers": "January 4–6",
+   "steps": [
+    "Wash the cucumber, pears, berries and peppers. Portion lunchbox snacks from the packages you use for school.",
+    "Check the pantry, fridge and freezer against the Groceries tab, including fortified cereal, canned beans, grains and the two pizza nights’ ingredients.",
+    "Cook the Monday turkey at the same time as Sunday’s turkey skillet. Set the lunch portions aside before serving dinner."
+   ]
+  },
+  {
+   "id": "p2",
+   "session": "Sunday prep",
+   "date": "2027-01-03",
+   "task": "Set aside the birthday dinner ingredients",
+   "covers": "Tuesday, January 5",
+   "steps": [
+    "Reserve enough steak for three adults and two children. Set aside asparagus, sweet potatoes and the crusty sourdough loaf.",
+    "On Tuesday, whip sweet potatoes with milk and butter, roast the asparagus and warm the bread while the steak rests. Chill the chocolate yogurt cups and add the berries before serving."
+   ]
+  },
+  {
+   "id": "p3",
+   "session": "Wednesday prep",
+   "date": "2027-01-06",
+   "task": "Portion beans and grains and pack the next school lunch",
+   "covers": "Thursday and Friday",
+   "steps": [
+    "Rinse the cannellini beans and chickpeas. Measure farro and couscous for the next day’s meals.",
+    "Pack Lily’s school snack and treat beside the wrap or sandwich."
+   ]
+  },
+  {
+   "id": "p4",
+   "session": "Friday prep",
+   "date": "2027-01-08",
+   "task": "Mix pizza dough and set up the salad",
+   "covers": "Friday pizza night",
+   "steps": [
+    "Use your on-hand bread flour and your usual dough method. Set out the on-hand pizza sauce, cheeses and mini pepperoni.",
+    "Toss the chickpea, arugula and tomato salad and add cooked chicken to the adult portions."
+   ]
+  }
  ],
- "adult_slots": ["Breakfast", "Lunch", "Dinner"],
+ "adult_slots": [
+  "Breakfast",
+  "Lunch",
+  "Dinner"
+ ],
  "fiber_target": [
-  {"person": "Mom", "grams": 28},
-  {"person": "Dad", "grams": 38}
+  {
+   "person": "Mom",
+   "grams": 28
+  },
+  {
+   "person": "Dad",
+   "grams": 38
+  }
  ],
  "fiber": [
-  {"date": "2026-12-13", "person": "Mom", "grams": 29, "sources": [{"item": "sweet potato", "grams": 6}, {"item": "fortified cereal", "grams": 5}, {"item": "green beans", "grams": 4.5}, {"item": "banana", "grams": 2.5}, {"item": "baby potatoes", "grams": 2}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
-  {"date": "2026-12-13", "person": "Dad", "grams": 36, "sources": [{"item": "sweet potato", "grams": 10}, {"item": "sourdough", "grams": 6}, {"item": "green beans", "grams": 6}, {"item": "baby potatoes", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "apple", "grams": 2}, {"item": "berries", "grams": 2}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 1.5}]},
-  {"date": "2026-12-14", "person": "Mom", "grams": 31, "sources": [{"item": "pear", "grams": 9.5}, {"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "salad veg", "grams": 4}, {"item": "sourdough", "grams": 3.5}, {"item": "baby potatoes", "grams": 2.5}, {"item": "smaller bits", "grams": 1}]},
-  {"date": "2026-12-14", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "pear", "grams": 5.5}, {"item": "sourdough", "grams": 5}, {"item": "apple", "grams": 4.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 4}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]},
-  {"date": "2026-12-15", "person": "Mom", "grams": 29, "sources": [{"item": "white beans", "grams": 5.5}, {"item": "fortified cereal", "grams": 5}, {"item": "whole-wheat pasta", "grams": 4}, {"item": "salad veg", "grams": 3}, {"item": "baby potatoes", "grams": 2.5}, {"item": "banana", "grams": 2.5}, {"item": "berries", "grams": 2}, {"item": "peaches", "grams": 1}, {"item": "sourdough", "grams": 1}, {"item": "smaller bits", "grams": 2.5}]},
-  {"date": "2026-12-15", "person": "Dad", "grams": 33, "sources": [{"item": "white beans", "grams": 8}, {"item": "whole-wheat pasta", "grams": 7.5}, {"item": "baby potatoes", "grams": 4.5}, {"item": "salad veg", "grams": 3}, {"item": "banana", "grams": 3}, {"item": "sourdough", "grams": 2.5}, {"item": "peaches", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 2}]},
-  {"date": "2026-12-16", "person": "Mom", "grams": 31, "sources": [{"item": "white beans", "grams": 11}, {"item": "fortified cereal", "grams": 5}, {"item": "blueberries", "grams": 3.5}, {"item": "soup veg", "grams": 3.5}, {"item": "sourdough", "grams": 2.5}, {"item": "quinoa", "grams": 2.5}, {"item": "salad veg", "grams": 1.5}, {"item": "smaller bits", "grams": 1.5}]},
-  {"date": "2026-12-16", "person": "Dad", "grams": 38, "sources": [{"item": "white beans", "grams": 16.5}, {"item": "sourdough", "grams": 5}, {"item": "blueberries", "grams": 5}, {"item": "quinoa", "grams": 5}, {"item": "soup veg", "grams": 3.5}, {"item": "salad veg", "grams": 1.5}, {"item": "spinach", "grams": 1}, {"item": "smaller bits", "grams": 0.5}]}
+  {
+   "date": "2027-01-02",
+   "person": "Mom",
+   "grams": 30,
+   "sources": [
+    {
+     "item": "Chickpeas, drained",
+     "grams": 4.5
+    },
+    {
+     "item": "Raspberries",
+     "grams": 4.2
+    },
+    {
+     "item": "Broccoli",
+     "grams": 4.1
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 2.8
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 2.4
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 2
+    },
+    {
+     "item": "Blueberries",
+     "grams": 1.7
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.1
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 1.1
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.8
+    },
+    {
+     "item": "Arugula",
+     "grams": 0.6
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "person": "Dad",
+   "grams": 43,
+   "sources": [
+    {
+     "item": "Chickpeas, drained",
+     "grams": 7
+    },
+    {
+     "item": "Broccoli",
+     "grams": 5.9
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 5.6
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 5.6
+    },
+    {
+     "item": "Raspberries",
+     "grams": 5.5
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 4.1
+    },
+    {
+     "item": "Blueberries",
+     "grams": 2.4
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 2.3
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.4
+    },
+    {
+     "item": "Lemons",
+     "grams": 1.1
+    },
+    {
+     "item": "Arugula",
+     "grams": 0.8
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.7
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.6
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "person": "Mom",
+   "grams": 35,
+   "sources": [
+    {
+     "item": "Lentils, cooked",
+     "grams": 7.1
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 5.4
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Kale",
+     "grams": 3.1
+    },
+    {
+     "item": "Apples",
+     "grams": 2.4
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 2.3
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 1.8
+    },
+    {
+     "item": "Cooked beets",
+     "grams": 1.7
+    },
+    {
+     "item": "Pears",
+     "grams": 1.6
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.4
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1
+    },
+    {
+     "item": "Mushrooms",
+     "grams": 0.7
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.7
+    },
+    {
+     "item": "Arugula",
+     "grams": 0.6
+    },
+    {
+     "item": "Red onion",
+     "grams": 0.6
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.3
+    },
+    {
+     "item": "Ground cinnamon",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "person": "Dad",
+   "grams": 50,
+   "sources": [
+    {
+     "item": "Lentils, cooked",
+     "grams": 10.3
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 8.2
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 5.9
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 4.7
+    },
+    {
+     "item": "Kale",
+     "grams": 4.1
+    },
+    {
+     "item": "Pears",
+     "grams": 3.6
+    },
+    {
+     "item": "Apples",
+     "grams": 2.9
+    },
+    {
+     "item": "Cooked beets",
+     "grams": 2.3
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.8
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1.4
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 1.2
+    },
+    {
+     "item": "Arugula",
+     "grams": 1
+    },
+    {
+     "item": "Mushrooms",
+     "grams": 0.9
+    },
+    {
+     "item": "Red onion",
+     "grams": 0.8
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.4
+    },
+    {
+     "item": "Ground cinnamon",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "person": "Mom",
+   "grams": 36,
+   "sources": [
+    {
+     "item": "Black beans, drained",
+     "grams": 6.4
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 4
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Avocados",
+     "grams": 3.7
+    },
+    {
+     "item": "Cauliflower",
+     "grams": 2.2
+    },
+    {
+     "item": "Kiwi",
+     "grams": 2.1
+    },
+    {
+     "item": "Apples",
+     "grams": 1.8
+    },
+    {
+     "item": "Red bell peppers",
+     "grams": 1.8
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 1.7
+    },
+    {
+     "item": "Zucchini",
+     "grams": 1.7
+    },
+    {
+     "item": "Strawberries",
+     "grams": 1.7
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 1.6
+    },
+    {
+     "item": "Ground flaxseed",
+     "grams": 1.6
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.7
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "person": "Dad",
+   "grams": 53,
+   "sources": [
+    {
+     "item": "Black beans, drained",
+     "grams": 8.3
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 8
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 5.6
+    },
+    {
+     "item": "Avocados",
+     "grams": 5.4
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 3.5
+    },
+    {
+     "item": "Ground flaxseed",
+     "grams": 3.3
+    },
+    {
+     "item": "Apples",
+     "grams": 3.1
+    },
+    {
+     "item": "Cauliflower",
+     "grams": 3.1
+    },
+    {
+     "item": "Kiwi",
+     "grams": 2.9
+    },
+    {
+     "item": "Red bell peppers",
+     "grams": 2.5
+    },
+    {
+     "item": "Zucchini",
+     "grams": 2.4
+    },
+    {
+     "item": "Strawberries",
+     "grams": 2.3
+    },
+    {
+     "item": "Lemons",
+     "grams": 1
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.7
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.5
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "person": "Mom",
+   "grams": 33,
+   "sources": [
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Sweet potatoes",
+     "grams": 3.6
+    },
+    {
+     "item": "Raspberries",
+     "grams": 3.6
+    },
+    {
+     "item": "Pears",
+     "grams": 3.4
+    },
+    {
+     "item": "Hummus",
+     "grams": 2.7
+    },
+    {
+     "item": "Whole-wheat tortillas",
+     "grams": 2.7
+    },
+    {
+     "item": "Asparagus",
+     "grams": 2.5
+    },
+    {
+     "item": "Carrots",
+     "grams": 2.4
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 1.7
+    },
+    {
+     "item": "Red cabbage",
+     "grams": 1.3
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 1.2
+    },
+    {
+     "item": "Crusty sourdough boule",
+     "grams": 1.1
+    },
+    {
+     "item": "Dark chocolate",
+     "grams": 1
+    },
+    {
+     "item": "Unsweetened cocoa",
+     "grams": 1
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "person": "Dad",
+   "grams": 47,
+   "sources": [
+    {
+     "item": "Pears",
+     "grams": 6.2
+    },
+    {
+     "item": "Sweet potatoes",
+     "grams": 5.9
+    },
+    {
+     "item": "Whole-wheat tortillas",
+     "grams": 5.1
+    },
+    {
+     "item": "Raspberries",
+     "grams": 4.5
+    },
+    {
+     "item": "Hummus",
+     "grams": 4.2
+    },
+    {
+     "item": "Asparagus",
+     "grams": 3.6
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 3.5
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 3.4
+    },
+    {
+     "item": "Carrots",
+     "grams": 2.8
+    },
+    {
+     "item": "Crusty sourdough boule",
+     "grams": 1.9
+    },
+    {
+     "item": "Red cabbage",
+     "grams": 1.7
+    },
+    {
+     "item": "Unsweetened cocoa",
+     "grams": 1.6
+    },
+    {
+     "item": "Dark chocolate",
+     "grams": 1.5
+    },
+    {
+     "item": "Cucumbers",
+     "grams": 0.5
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "person": "Mom",
+   "grams": 34,
+   "sources": [
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 4.4
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Broccoli",
+     "grams": 3
+    },
+    {
+     "item": "Pears",
+     "grams": 2.9
+    },
+    {
+     "item": "Shelled edamame",
+     "grams": 2.6
+    },
+    {
+     "item": "Sugar snap peas",
+     "grams": 2.6
+    },
+    {
+     "item": "Avocados",
+     "grams": 2
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 2
+    },
+    {
+     "item": "Buckwheat soba, cooked",
+     "grams": 2
+    },
+    {
+     "item": "Carrots",
+     "grams": 2
+    },
+    {
+     "item": "Cooked beets",
+     "grams": 1.9
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 1.2
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1
+    },
+    {
+     "item": "Arugula",
+     "grams": 0.5
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.4
+    },
+    {
+     "item": "Ground cinnamon",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "person": "Dad",
+   "grams": 47,
+   "sources": [
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 6.3
+    },
+    {
+     "item": "Avocados",
+     "grams": 4.4
+    },
+    {
+     "item": "Shelled edamame",
+     "grams": 4.2
+    },
+    {
+     "item": "Broccoli",
+     "grams": 4
+    },
+    {
+     "item": "Pears",
+     "grams": 4
+    },
+    {
+     "item": "Quinoa, cooked",
+     "grams": 3.9
+    },
+    {
+     "item": "Sugar snap peas",
+     "grams": 3.8
+    },
+    {
+     "item": "Buckwheat soba, cooked",
+     "grams": 3.6
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 2.9
+    },
+    {
+     "item": "Carrots",
+     "grams": 2.8
+    },
+    {
+     "item": "Cooked beets",
+     "grams": 2.7
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1.5
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.3
+    },
+    {
+     "item": "Arugula",
+     "grams": 0.7
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.6
+    },
+    {
+     "item": "Ground cinnamon",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "person": "Mom",
+   "grams": 37,
+   "sources": [
+    {
+     "item": "Lentils, cooked",
+     "grams": 6.7
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 4.7
+    },
+    {
+     "item": "Raspberries",
+     "grams": 3.9
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Red bell peppers",
+     "grams": 3.9
+    },
+    {
+     "item": "Strawberries",
+     "grams": 2.6
+    },
+    {
+     "item": "Whole-wheat couscous, cooked",
+     "grams": 2.3
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 2
+    },
+    {
+     "item": "Ground flaxseed",
+     "grams": 1.6
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 1.5
+    },
+    {
+     "item": "Zucchini",
+     "grams": 1.4
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1.3
+    },
+    {
+     "item": "Olives",
+     "grams": 0.5
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "person": "Dad",
+   "grams": 52,
+   "sources": [
+    {
+     "item": "Lentils, cooked",
+     "grams": 8.7
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 6.9
+    },
+    {
+     "item": "Raspberries",
+     "grams": 5.5
+    },
+    {
+     "item": "Red bell peppers",
+     "grams": 5.3
+    },
+    {
+     "item": "Whole-wheat couscous, cooked",
+     "grams": 4.6
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 4.5
+    },
+    {
+     "item": "Farro, cooked",
+     "grams": 4.4
+    },
+    {
+     "item": "Strawberries",
+     "grams": 3.2
+    },
+    {
+     "item": "Ground flaxseed",
+     "grams": 3
+    },
+    {
+     "item": "Zucchini",
+     "grams": 2
+    },
+    {
+     "item": "Baby spinach",
+     "grams": 1.9
+    },
+    {
+     "item": "Olives",
+     "grams": 0.8
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.7
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.4
+    },
+    {
+     "item": "Parsley",
+     "grams": 0.3
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "person": "Mom",
+   "grams": 34,
+   "sources": [
+    {
+     "item": "Chickpeas, drained",
+     "grams": 8.3
+    },
+    {
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
+     "grams": 3.9
+    },
+    {
+     "item": "Raspberries",
+     "grams": 3.9
+    },
+    {
+     "item": "Avocados",
+     "grams": 3
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 2.4
+    },
+    {
+     "item": "Blueberries",
+     "grams": 1.6
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 1.5
+    },
+    {
+     "item": "Red cabbage",
+     "grams": 1.5
+    },
+    {
+     "item": "Pizza dough (bread flour; on hand)",
+     "grams": 1.3
+    },
+    {
+     "item": "Arugula",
+     "grams": 1.1
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1
+    },
+    {
+     "item": "Unsweetened cocoa",
+     "grams": 1
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 0.9
+    },
+    {
+     "item": "Bananas",
+     "grams": 0.8
+    },
+    {
+     "item": "Pizza sauce",
+     "grams": 0.8
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "person": "Dad",
+   "grams": 48,
+   "sources": [
+    {
+     "item": "Chickpeas, drained",
+     "grams": 11.8
+    },
+    {
+     "item": "Raspberries",
+     "grams": 5.2
+    },
+    {
+     "item": "Avocados",
+     "grams": 5
+    },
+    {
+     "item": "Rolled oats",
+     "grams": 4.5
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 3.4
+    },
+    {
+     "item": "Pizza dough (bread flour; on hand)",
+     "grams": 2.5
+    },
+    {
+     "item": "Blueberries",
+     "grams": 2.3
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 2.1
+    },
+    {
+     "item": "Red cabbage",
+     "grams": 2
+    },
+    {
+     "item": "Bananas",
+     "grams": 1.9
+    },
+    {
+     "item": "Arugula",
+     "grams": 1.7
+    },
+    {
+     "item": "Tomatoes",
+     "grams": 1.3
+    },
+    {
+     "item": "Unsweetened cocoa",
+     "grams": 1.3
+    },
+    {
+     "item": "Pizza sauce",
+     "grams": 1.1
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.7
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.6
+    }
+   ]
+  }
  ],
- "farm_bag": {
-  "vendor": "Farm Bag · Local Fare South",
-  "invoice": "60074",
-  "order_date": "2026-12-12",
-  "total": 116.25,
-  "items": [
-   {"name": "Small Share", "producer": "Local Fare South", "unit": "Small Share", "qty": 1, "total": 33.0, "grocery_id": null, "cover": "box", "remaining": null, "note": ""},
-   {"name": "Broccoli", "producer": "Local Fare South", "unit": "1 portion", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday, after this plan"},
-   {"name": "Grapefruit, Pink", "producer": "Local Fare South", "unit": "1 portion", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Honeybells", "producer": "Local Fare South", "unit": "1 portion", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Onions, Baby Sweet with Tops", "producer": "Local Fare South", "unit": "1 bunch", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Potatoes, Sweet", "producer": "Local Fare South", "unit": "2.5 lbs", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday; Tuesday’s sweet potatoes still have to be bought"},
-   {"name": "Turnips, White", "producer": "Local Fare South", "unit": "1 bunch", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Zucchini", "producer": "Local Fare South", "unit": "1 portion", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "A French Batard", "producer": "The French Pantry", "unit": "1 loaf", "qty": 1, "total": 0.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Eggs, Large Brown", "producer": "Lake Meadow Naturals", "unit": "1 dozen", "qty": 3, "total": 24.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday; this week’s eggs still have to be bought"},
-   {"name": "Plum Jam", "producer": "Ginger’s Jams, Jellies and Such", "unit": "8 oz jar", "qty": 1, "total": 8.5, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Amish Butter, Salted", "producer": "Lake Meadow Naturals", "unit": "1 lb roll", "qty": 1, "total": 10.25, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Pork, Uncured Bacon", "producer": "Lake Meadow Naturals", "unit": "12 oz", "qty": 1, "total": 10.5, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Ciabatta", "producer": "The French Pantry", "unit": "1 loaf", "qty": 1, "total": 7.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Rolls, French Baguette", "producer": "The French Pantry", "unit": "1 dozen", "qty": 1, "total": 5.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Rolls, Mini Focaccia Kaiser", "producer": "The French Pantry", "unit": "1/2 dozen", "qty": 1, "total": 6.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday"},
-   {"name": "Sliced Deli Loaf, Sourdough", "producer": "The French Pantry", "unit": "1 loaf", "qty": 2, "total": 12.0, "grocery_id": null, "cover": "extra", "remaining": null, "note": "Arrives Thursday; the sourdough for Sunday to Wednesday still has to be bought"}
-  ]
+ "meal_notes": {
+  "dinner_before_week": "Friday, January 1 · Homemade pizza night. Use the bread flour, cheese, pizza sauce, mini pepperoni and mozzarella already on hand.",
+  "morning": "Taylor · Hot lemon water and marshmallow root tea, one scoop Coconut Cult, and a turmeric-ginger shot. Calvin · Turmeric-ginger shot. Use the label and the amount served when logging the shot and Coconut Cult.",
+  "nutrition": "Estimates use the listed portions and generic nutrition values. Dinner includes the planned dessert. Use your product labels to account for the morning shots and Coconut Cult separately.",
+  "dates": "Grandma joins at Saturday dinner and stays through January 12 afternoon. Lily’s lunches are at home January 2–4 and packed for school starting Tuesday, January 5.",
+  "plants": "37 distinct vegetables, fruits, legumes, whole grains and seeds appear in Taylor’s measured meals across the seven days, counting repeat ingredients once.",
+  "nutrition_source": "Generic values based on USDA FoodData Central averages."
  }
 }
