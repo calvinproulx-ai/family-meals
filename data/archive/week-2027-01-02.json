@@ -1,5 +1,5 @@
 {
- "version": "2027.01.02.4",
+ "version": "2027.01.02.5",
  "week_start": "2027-01-02",
  "title": "January 2–8, 2027 · Family meal plan",
  "iron_target": 18,
@@ -46,26 +46,26 @@
    "day": "Sat",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Blueberry-chia yogurt oats · Stir the oats, yogurt, chia and berries. Serve the cooked egg whites alongside. Add raspberries to Taylor’s bowl.",
+   "meal": "Sourdough French toast with berries · Dip sourdough in egg, egg whites, milk and cinnamon, then griddle. Serve with berries and a spoonful of Greek yogurt. Serve extra plain Greek yogurt with Taylor’s portion. Serve extra plain Greek yogurt with Calvin’s portion.",
    "portions": {
-    "Mom": "Plain Greek yogurt 180 g · Rolled oats 20 g · Blueberries 70 g · Chia seeds 7 g · Liquid egg whites 140 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz · Raspberries 30 g",
-    "Dad": "Plain Greek yogurt 270 g · Rolled oats 55 g · Blueberries 100 g · Chia seeds 12 g · Liquid egg whites 140 g · Pumpkin seeds 12 g"
+    "Mom": "Sliced sourdough 65 g (about 1.625 slices) · Free-range eggs 1 each · Liquid egg whites 130 g · 1% milk 1 fl oz · Ground cinnamon 1 g · Blueberries 65 g · Raspberries 55 g · Plain Greek yogurt 190 g · Extra-virgin olive oil 4 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Sliced sourdough 120 g (about 3 slices) · Free-range eggs 2 each · Liquid egg whites 180 g · 1% milk 1.5 fl oz · Ground cinnamon 1 g · Blueberries 95 g · Raspberries 80 g · Plain Greek yogurt 260 g · Extra-virgin olive oil 8 g"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 574,
-     "protein": 44,
-     "carbs": 81,
-     "fat": 9,
+     "kcal": 765,
+     "protein": 55,
+     "carbs": 101,
+     "fat": 18,
      "fiber": 12
     },
     "Dad": {
-     "kcal": 661,
-     "protein": 56,
-     "carbs": 70,
-     "fat": 19,
-     "fiber": 13
+     "kcal": 922,
+     "protein": 72,
+     "carbs": 97,
+     "fat": 27,
+     "fiber": 12
     }
    }
   },
@@ -74,25 +74,25 @@
    "day": "Sat",
    "who": "Adults",
    "slot": "Lunch",
-   "meal": "Lemon chicken and chickpea chopped salad · Toss with lemon and olive oil and serve with sourdough. Lily and Teddy have chicken, chickpeas and toast at home.",
+   "meal": "No-cook chickpea and white bean sourdough plates · Drain the canned beans and mash some with Greek yogurt and lemon. Serve on sourdough with cucumber, tomato and feta.",
    "portions": {
-    "Mom": "Boneless skinless chicken breast 95 g cooked · Chickpeas, drained 70 g · Cucumbers 85 g · Tomatoes 90 g · Arugula 35 g · Feta 25 g · Extra-virgin olive oil 14 g · Sliced sourdough 35 g (about 0.9 slices) · Lemons 15 g",
-    "Dad": "Boneless skinless chicken breast 130 g cooked · Chickpeas, drained 110 g · Cucumbers 110 g · Tomatoes 120 g · Arugula 50 g · Feta 35 g · Extra-virgin olive oil 14 g · Sliced sourdough 75 g (about 1.9 slices) · Lemons 20 g"
+    "Mom": "Chickpeas, drained 90 g · Cannellini beans, drained 85 g · Plain Greek yogurt 155 g · Sliced sourdough 45 g (about 1.125 slices) · Cucumbers 75 g · Tomatoes 85 g · Feta 25 g · Lemons 12 g · Extra-virgin olive oil 6 g",
+    "Dad": "Chickpeas, drained 130 g · Cannellini beans, drained 120 g · Plain Greek yogurt 210 g · Sliced sourdough 85 g (about 2.125 slices) · Cucumbers 105 g · Tomatoes 110 g · Feta 40 g · Lemons 15 g · Extra-virgin olive oil 15 g"
    },
    "nutrition": {
     "Mom": {
-     "kcal": 576,
-     "protein": 43,
-     "carbs": 43,
-     "fat": 26,
-     "fiber": 8
+     "kcal": 600,
+     "protein": 37,
+     "carbs": 73,
+     "fat": 19,
+     "fiber": 14
     },
     "Dad": {
-     "kcal": 833,
-     "protein": 63,
-     "carbs": 75,
-     "fat": 32,
-     "fiber": 13
+     "kcal": 968,
+     "protein": 54,
+     "carbs": 114,
+     "fat": 34,
+     "fiber": 21
     }
    }
   },
@@ -108,30 +108,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 619,
-     "protein": 51,
-     "carbs": 54,
-     "fat": 23,
-     "fiber": 10
+     "kcal": 534,
+     "protein": 43,
+     "carbs": 43,
+     "fat": 21,
+     "fiber": 6
     },
     "Dad": {
-     "kcal": 927,
-     "protein": 71,
-     "carbs": 91,
-     "fat": 31,
-     "fiber": 12
+     "kcal": 803,
+     "protein": 59,
+     "carbs": 76,
+     "fat": 28,
+     "fiber": 6
     }
-   }
-  },
-  {
-   "date": "2027-01-02",
-   "day": "Sat",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Warm raspberries with Greek yogurt · Warm the raspberries and let the kids spoon them over yogurt.",
-   "portions": {
-    "Mom": "Raspberries 65 g · Plain Greek yogurt 70 g",
-    "Dad": "Raspberries 85 g · Plain Greek yogurt 110 g"
    }
   },
   {
@@ -139,7 +128,7 @@
    "day": "Sat",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Blueberry-chia yogurt oats · Serve child-size portions from the family batch."
+   "meal": "Sourdough French toast with berries · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-02",
@@ -153,7 +142,7 @@
    "day": "Sat",
    "who": "Kids",
    "slot": "Lunch",
-   "meal": "Chicken, chickpeas and soft vegetables with sourdough"
+   "meal": "Mashed chickpea and white bean sourdough fingers with cucumber and plain yogurt."
   },
   {
    "date": "2027-01-02",
@@ -167,25 +156,25 @@
    "day": "Sun",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Spinach and mushroom eggs on sourdough · Cook the mushrooms and spinach, then fold them into the eggs.",
+   "meal": "Scrambled eggs and sourdough with pear · Scramble the eggs, toast the sourdough and serve with sliced pear and plain Greek yogurt.",
    "portions": {
-    "Mom": "Free-range eggs 1 each · Liquid egg whites 255 g · Baby spinach 45 g · Mushrooms 70 g · Sliced sourdough 35 g (about 0.9 slices) · Extra-virgin olive oil 5 g · Pears 50 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Free-range eggs 2 each · Liquid egg whites 270 g · Baby spinach 65 g · Mushrooms 90 g · Sliced sourdough 85 g (about 2.1 slices) · Extra-virgin olive oil 12 g · Pears 115 g"
+    "Mom": "Free-range eggs 2 each · Liquid egg whites 95 g · Sliced sourdough 45 g (about 1.125 slices) · Pears 120 g · Plain Greek yogurt 100 g · Extra-virgin olive oil 4 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Free-range eggs 3 each · Liquid egg whites 150 g · Sliced sourdough 95 g (about 2.375 slices) · Pears 150 g · Plain Greek yogurt 150 g · Extra-virgin olive oil 8 g"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 597,
-     "protein": 48,
-     "carbs": 73,
-     "fat": 13,
-     "fiber": 8
+     "kcal": 689,
+     "protein": 45,
+     "carbs": 88,
+     "fat": 19,
+     "fiber": 9
     },
     "Dad": {
-     "kcal": 708,
-     "protein": 55,
-     "carbs": 67,
-     "fat": 25,
+     "kcal": 802,
+     "protein": 59,
+     "carbs": 77,
+     "fat": 28,
      "fiber": 8
     }
    }
@@ -229,30 +218,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 803,
-     "protein": 60,
-     "carbs": 82,
-     "fat": 28,
-     "fiber": 11
+     "kcal": 701,
+     "protein": 53,
+     "carbs": 65,
+     "fat": 26,
+     "fiber": 8
     },
     "Dad": {
-     "kcal": 1157,
-     "protein": 83,
-     "carbs": 114,
-     "fat": 43,
-     "fiber": 14
+     "kcal": 1023,
+     "protein": 73,
+     "carbs": 93,
+     "fat": 41,
+     "fiber": 11
     }
-   }
-  },
-  {
-   "date": "2027-01-03",
-   "day": "Sun",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Cinnamon apples and yogurt · Soften apple slices with a splash of water and let the kids sprinkle cinnamon.",
-   "portions": {
-    "Mom": "Apples 100 g · Plain Greek yogurt 65 g · Ground cinnamon 1 g",
-    "Dad": "Apples 120 g · Plain Greek yogurt 95 g · Ground cinnamon 1 g"
    }
   },
   {
@@ -260,7 +238,7 @@
    "day": "Sun",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Spinach and mushroom eggs on sourdough · Serve child-size portions from the family batch."
+   "meal": "Scrambled eggs and sourdough with pear · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-03",
@@ -288,26 +266,26 @@
    "day": "Mon",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Apple-flax oats with yogurt · Cook the oats and apples. Serve with yogurt, flax and cooked egg whites.",
+   "meal": "Greek yogurt bowls with berries and chia · Spoon Greek yogurt into bowls and add berries and chia. Set out sourdough toast if wanted. Serve extra plain Greek yogurt with Taylor’s portion.",
    "portions": {
-    "Mom": "Plain Greek yogurt 180 g · Rolled oats 16 g · Apples 75 g · Ground flaxseed 6 g · Liquid egg whites 155 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Plain Greek yogurt 260 g · Rolled oats 55 g · Apples 130 g · Ground flaxseed 12 g · Liquid egg whites 145 g · Pumpkin seeds 12 g"
+    "Mom": "Plain Greek yogurt 320 g · Blueberries 85 g · Raspberries 85 g · Chia seeds 10 g · Pumpkin seeds 10 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 420 g · Blueberries 115 g · Raspberries 130 g · Chia seeds 14 g · Pumpkin seeds 20 g · Sliced sourdough 55 g (about 1.375 slices)"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 548,
+     "kcal": 635,
      "protein": 45,
-     "carbs": 73,
-     "fat": 10,
-     "fiber": 9
+     "carbs": 83,
+     "fat": 17,
+     "fiber": 16
     },
     "Dad": {
-     "kcal": 672,
-     "protein": 55,
-     "carbs": 71,
-     "fat": 20,
-     "fiber": 13
+     "kcal": 761,
+     "protein": 58,
+     "carbs": 84,
+     "fat": 25,
+     "fiber": 19
     }
    }
   },
@@ -350,30 +328,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 774,
-     "protein": 61,
-     "carbs": 76,
-     "fat": 26,
-     "fiber": 13
+     "kcal": 657,
+     "protein": 53,
+     "carbs": 57,
+     "fat": 24,
+     "fiber": 9
     },
     "Dad": {
-     "kcal": 1203,
-     "protein": 92,
-     "carbs": 117,
-     "fat": 42,
-     "fiber": 18
+     "kcal": 1028,
+     "protein": 79,
+     "carbs": 90,
+     "fat": 39,
+     "fiber": 13
     }
-   }
-  },
-  {
-   "date": "2027-01-04",
-   "day": "Mon",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Kiwi and strawberry yogurt cups · Let the kids spoon the fruit onto plain yogurt.",
-   "portions": {
-    "Mom": "Kiwi 70 g · Strawberries 85 g · Plain Greek yogurt 65 g",
-    "Dad": "Kiwi 95 g · Strawberries 115 g · Plain Greek yogurt 110 g"
    }
   },
   {
@@ -381,7 +348,7 @@
    "day": "Mon",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Apple-flax oats with yogurt · Serve child-size portions from the family batch."
+   "meal": "Greek yogurt bowls with berries and chia · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-04",
@@ -409,26 +376,26 @@
    "day": "Tue",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Pear, oat and kefir bowl with eggs · Stir together the kefir, yogurt, oats and pear. Serve the cooked eggs alongside.",
+   "meal": "Eggs and sourdough with berries · Scramble the eggs and serve them with sourdough, berries and a spoonful of plain Greek yogurt.",
    "portions": {
-    "Mom": "Plain kefir 90 g · Plain Greek yogurt 140 g · Rolled oats 12 g · Pears 55 g · Chia seeds 5 g · Free-range eggs 1 each · Liquid egg whites 50 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Plain kefir 170 g · Plain Greek yogurt 205 g · Rolled oats 35 g · Pears 105 g · Chia seeds 10 g · Free-range eggs 2 each · Liquid egg whites 90 g"
+    "Mom": "Free-range eggs 2 each · Liquid egg whites 100 g · Sliced sourdough 45 g (about 1.125 slices) · Strawberries 100 g · Plain Greek yogurt 100 g · Extra-virgin olive oil 4 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Free-range eggs 3 each · Liquid egg whites 160 g · Sliced sourdough 95 g (about 2.375 slices) · Strawberries 150 g · Plain Greek yogurt 155 g · Extra-virgin olive oil 8 g"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 555,
-     "protein": 39,
-     "carbs": 72,
-     "fat": 14,
-     "fiber": 9
+     "kcal": 655,
+     "protein": 45,
+     "carbs": 78,
+     "fat": 19,
+     "fiber": 7
     },
     "Dad": {
-     "kcal": 674,
-     "protein": 56,
-     "carbs": 62,
-     "fat": 23,
-     "fiber": 10
+     "kcal": 774,
+     "protein": 61,
+     "carbs": 66,
+     "fat": 28,
+     "fiber": 6
     }
    }
   },
@@ -437,10 +404,10 @@
    "day": "Tue",
    "who": "Adults",
    "slot": "Lunch",
-   "meal": "Chicken-hummus and crunchy veggie wraps · Spread hummus on the wraps and fill with chicken and thin-cut vegetables. Taylor also has raspberries on the side.",
+   "meal": "Chicken-hummus and crunchy veggie wraps · Spread hummus on the wraps and fill with chicken and thin-cut vegetables. Taylor also has raspberries on the side. Serve a raspberry side with Calvin’s portion.",
    "portions": {
     "Mom": "Boneless skinless chicken breast 120 g cooked · Hummus 45 g · Whole-wheat tortillas 45 g · Red cabbage 60 g · Carrots 85 g · Cucumbers 70 g · Extra-virgin olive oil 10 g · Pears 55 g · Raspberries 75 g",
-    "Dad": "Boneless skinless chicken breast 145 g cooked · Hummus 70 g · Whole-wheat tortillas 85 g · Red cabbage 80 g · Carrots 100 g · Cucumbers 95 g · Extra-virgin olive oil 11 g · Pears 95 g"
+    "Dad": "Boneless skinless chicken breast 145 g cooked · Hummus 70 g · Whole-wheat tortillas 85 g · Red cabbage 80 g · Carrots 100 g · Cucumbers 95 g · Extra-virgin olive oil 11 g · Pears 95 g · Raspberries 65 g"
    },
    "nutrition": {
     "Mom": {
@@ -451,11 +418,11 @@
      "fiber": 16
     },
     "Dad": {
-     "kcal": 842,
-     "protein": 60,
-     "carbs": 85,
+     "kcal": 876,
+     "protein": 61,
+     "carbs": 93,
      "fat": 30,
-     "fiber": 17
+     "fiber": 21
     }
    }
   },
@@ -502,7 +469,7 @@
    "day": "Tue",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Pear, oat and kefir bowl with eggs · Serve child-size portions from the family batch."
+   "meal": "Eggs and sourdough with berries · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-05",
@@ -530,26 +497,26 @@
    "day": "Wed",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Tomato and arugula eggs with sourdough · Scramble the eggs and serve over toast with tomato, arugula and avocado.",
+   "meal": "Greek yogurt bowls with kiwi and blueberries · Top plain Greek yogurt with diced kiwi, blueberries and chia.",
    "portions": {
-    "Mom": "Free-range eggs 1 each · Liquid egg whites 200 g · Sliced sourdough 40 g (about 1 slices) · Tomatoes 85 g · Arugula 30 g · Avocados 30 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Free-range eggs 2 each · Liquid egg whites 230 g · Sliced sourdough 95 g (about 2.4 slices) · Tomatoes 110 g · Arugula 45 g · Avocados 65 g · Extra-virgin olive oil 5 g"
+    "Mom": "Plain Greek yogurt 310 g · Kiwi 100 g · Blueberries 95 g · Chia seeds 12 g · Pumpkin seeds 12 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 425 g · Kiwi 130 g · Blueberries 140 g · Chia seeds 17 g · Pumpkin seeds 22 g · Sliced sourdough 55 g (about 1.375 slices)"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 553,
-     "protein": 41,
-     "carbs": 71,
-     "fat": 13,
-     "fiber": 9
+     "kcal": 671,
+     "protein": 45,
+     "carbs": 90,
+     "fat": 19,
+     "fiber": 14
     },
     "Dad": {
-     "kcal": 686,
-     "protein": 50,
-     "carbs": 60,
+     "kcal": 816,
+     "protein": 59,
+     "carbs": 93,
      "fat": 27,
-     "fiber": 9
+     "fiber": 16
     }
    }
   },
@@ -592,30 +559,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 696,
-     "protein": 63,
-     "carbs": 74,
-     "fat": 18,
-     "fiber": 18
+     "kcal": 592,
+     "protein": 56,
+     "carbs": 56,
+     "fat": 17,
+     "fiber": 15
     },
     "Dad": {
-     "kcal": 1046,
-     "protein": 87,
-     "carbs": 116,
-     "fat": 27,
-     "fiber": 18
+     "kcal": 893,
+     "protein": 76,
+     "carbs": 91,
+     "fat": 25,
+     "fiber": 13
     }
-   }
-  },
-  {
-   "date": "2027-01-06",
-   "day": "Wed",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Warm cinnamon pears · Bake pear wedges until tender. Kids can sprinkle cinnamon and add yogurt.",
-   "portions": {
-    "Mom": "Pears 95 g · Plain Greek yogurt 65 g · Ground cinnamon 1 g",
-    "Dad": "Pears 130 g · Plain Greek yogurt 105 g · Ground cinnamon 1 g"
    }
   },
   {
@@ -623,7 +579,7 @@
    "day": "Wed",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Tomato and arugula eggs with sourdough · Serve child-size portions from the family batch."
+   "meal": "Greek yogurt bowls with kiwi and blueberries · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-06",
@@ -651,26 +607,26 @@
    "day": "Thu",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Raspberry-kefir oats with flax · Stir the kefir and yogurt into the oats. Add raspberries, flax and cooked egg whites on the side.",
+   "meal": "Eggs and sourdough with avocado · Scramble the eggs and serve with avocado toast. Set out raspberries and a little plain Greek yogurt. Serve extra plain Greek yogurt with Taylor’s portion.",
    "portions": {
-    "Mom": "Plain kefir 90 g · Plain Greek yogurt 155 g · Rolled oats 15 g · Raspberries 60 g · Ground flaxseed 6 g · Liquid egg whites 130 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Plain kefir 180 g · Plain Greek yogurt 240 g · Rolled oats 45 g · Raspberries 85 g · Ground flaxseed 11 g · Liquid egg whites 115 g · Pumpkin seeds 11 g"
+    "Mom": "Free-range eggs 2 each · Liquid egg whites 105 g · Sliced sourdough 45 g (about 1.125 slices) · Raspberries 85 g · Plain Greek yogurt 110 g · Extra-virgin olive oil 3 g · Avocados 45 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Free-range eggs 3 each · Liquid egg whites 155 g · Sliced sourdough 95 g (about 2.375 slices) · Raspberries 110 g · Plain Greek yogurt 150 g · Extra-virgin olive oil 7 g · Avocados 80 g"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 554,
-     "protein": 44,
-     "carbs": 73,
-     "fat": 11,
-     "fiber": 11
+     "kcal": 740,
+     "protein": 48,
+     "carbs": 84,
+     "fat": 25,
+     "fiber": 14
     },
     "Dad": {
-     "kcal": 669,
-     "protein": 55,
-     "carbs": 64,
-     "fat": 22,
-     "fiber": 14
+     "kcal": 896,
+     "protein": 62,
+     "carbs": 75,
+     "fat": 39,
+     "fiber": 15
     }
    }
   },
@@ -713,30 +669,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 775,
-     "protein": 59,
-     "carbs": 73,
-     "fat": 29,
-     "fiber": 16
+     "kcal": 675,
+     "protein": 50,
+     "carbs": 60,
+     "fat": 27,
+     "fiber": 13
     },
     "Dad": {
-     "kcal": 1236,
-     "protein": 89,
-     "carbs": 120,
-     "fat": 47,
-     "fiber": 25
+     "kcal": 1101,
+     "protein": 76,
+     "carbs": 103,
+     "fat": 44,
+     "fiber": 22
     }
-   }
-  },
-  {
-   "date": "2027-01-07",
-   "day": "Thu",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Roasted strawberries with yogurt · Warm strawberries until soft, then help the kids spoon them over plain yogurt.",
-   "portions": {
-    "Mom": "Strawberries 130 g · Plain Greek yogurt 80 g",
-    "Dad": "Strawberries 160 g · Plain Greek yogurt 115 g"
    }
   },
   {
@@ -744,7 +689,7 @@
    "day": "Thu",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Raspberry-kefir oats with flax · Serve child-size portions from the family batch."
+   "meal": "Eggs and sourdough with avocado · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-07",
@@ -772,26 +717,26 @@
    "day": "Fri",
    "who": "Family",
    "slot": "Breakfast",
-   "meal": "Blueberry-banana yogurt oats with chia · Stir warm oats with banana and chia, then serve with yogurt, berries and cooked egg whites.",
+   "meal": "Greek yogurt bowls with raspberries and pumpkin seeds · Top plain Greek yogurt with raspberries, chia and pumpkin seeds. Serve extra plain Greek yogurt with Taylor’s portion.",
    "portions": {
-    "Mom": "Plain Greek yogurt 180 g · Rolled oats 15 g · Blueberries 65 g · Bananas 30 g · Chia seeds 7 g · Liquid egg whites 115 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
-    "Dad": "Plain Greek yogurt 265 g · Rolled oats 45 g · Blueberries 95 g · Bananas 75 g · Chia seeds 10 g · Liquid egg whites 120 g · Pumpkin seeds 12 g"
+    "Mom": "Plain Greek yogurt 320 g · Raspberries 105 g · Chia seeds 12 g · Pumpkin seeds 10 g · Iron-fortified cereal (18 mg iron per serving) 1 serving · 1% milk 4 fl oz · 100% orange juice 4 fl oz",
+    "Dad": "Plain Greek yogurt 430 g · Raspberries 145 g · Chia seeds 17 g · Pumpkin seeds 22 g · Sliced sourdough 60 g (about 1.5 slices)"
    },
    "iron_mg": 18,
    "nutrition": {
     "Mom": {
-     "kcal": 550,
-     "protein": 41,
-     "carbs": 80,
-     "fat": 9,
-     "fiber": 10
+     "kcal": 606,
+     "protein": 45,
+     "carbs": 73,
+     "fat": 18,
+     "fiber": 16
     },
     "Dad": {
-     "kcal": 663,
-     "protein": 52,
-     "carbs": 78,
-     "fat": 18,
-     "fiber": 13
+     "kcal": 749,
+     "protein": 60,
+     "carbs": 73,
+     "fat": 27,
+     "fiber": 18
     }
    }
   },
@@ -834,30 +779,19 @@
    },
    "nutrition": {
     "Mom": {
-     "kcal": 733,
-     "protein": 37,
-     "carbs": 72,
-     "fat": 35,
-     "fiber": 11
+     "kcal": 651,
+     "protein": 30,
+     "carbs": 61,
+     "fat": 33,
+     "fiber": 6
     },
     "Dad": {
-     "kcal": 1129,
-     "protein": 56,
-     "carbs": 112,
-     "fat": 54,
-     "fiber": 15
+     "kcal": 1013,
+     "protein": 45,
+     "carbs": 97,
+     "fat": 51,
+     "fiber": 8
     }
-   }
-  },
-  {
-   "date": "2027-01-08",
-   "day": "Fri",
-   "who": "Family",
-   "slot": "Dessert",
-   "meal": "Cocoa-raspberry yogurt cups · Stir a little cocoa into Greek yogurt and let the kids top the cups with berries.",
-   "portions": {
-    "Mom": "Plain Greek yogurt 60 g · Raspberries 60 g · Unsweetened cocoa 3 g",
-    "Dad": "Plain Greek yogurt 90 g · Raspberries 80 g · Unsweetened cocoa 4 g"
    }
   },
   {
@@ -865,7 +799,7 @@
    "day": "Fri",
    "who": "Kids",
    "slot": "Breakfast",
-   "meal": "Blueberry-banana yogurt oats with chia · Serve child-size portions from the family batch."
+   "meal": "Greek yogurt bowls with raspberries and pumpkin seeds · Serve child-size portions from the family batch."
   },
   {
    "date": "2027-01-08",
@@ -941,186 +875,6 @@
  ],
  "ingredients": [
   {
-   "id": "i1",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "594 g"
-  },
-  {
-   "id": "i2",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Rolled oats",
-   "amount": "91 g"
-  },
-  {
-   "id": "i3",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Blueberries",
-   "amount": "226 g"
-  },
-  {
-   "id": "i4",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Chia seeds",
-   "amount": "25 g"
-  },
-  {
-   "id": "i5",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "360 g"
-  },
-  {
-   "id": "i6",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children",
-   "ingredient": "Pumpkin seeds",
-   "amount": "12 g"
-  },
-  {
-   "id": "i7",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i8",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i9",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "2 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i10",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Boneless skinless chicken breast",
-   "amount": "225 g cooked"
-  },
-  {
-   "id": "i11",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Chickpeas, drained",
-   "amount": "180 g"
-  },
-  {
-   "id": "i12",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Cucumbers",
-   "amount": "195 g"
-  },
-  {
-   "id": "i13",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Tomatoes",
-   "amount": "210 g"
-  },
-  {
-   "id": "i14",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Arugula",
-   "amount": "85 g"
-  },
-  {
-   "id": "i15",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Feta",
-   "amount": "60 g"
-  },
-  {
-   "id": "i16",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Extra-virgin olive oil",
-   "amount": "28 g"
-  },
-  {
-   "id": "i17",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Sliced sourdough",
-   "amount": "110 g (about 2.8 slices)"
-  },
-  {
-   "id": "i18",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Adults",
-   "serves": "2 adults; kids’ lunch quantities are listed separately",
-   "ingredient": "Lemons",
-   "amount": "35 g"
-  },
-  {
-   "id": "i24",
-   "date": "2027-01-02",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Raspberries",
-   "amount": "264 g"
-  },
-  {
-   "id": "i25",
-   "date": "2027-01-02",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "303 g"
-  },
-  {
    "id": "i26",
    "date": "2027-01-02",
    "slot": "AM snack",
@@ -1139,42 +893,6 @@
    "amount": "100 g"
   },
   {
-   "id": "i28",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Kids",
-   "serves": "Lily and Teddy",
-   "ingredient": "Boneless skinless chicken breast",
-   "amount": "95 g cooked"
-  },
-  {
-   "id": "i29",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Kids",
-   "serves": "Lily and Teddy",
-   "ingredient": "Chickpeas, drained",
-   "amount": "70 g"
-  },
-  {
-   "id": "i30",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Kids",
-   "serves": "Lily and Teddy",
-   "ingredient": "Carrots",
-   "amount": "70 g"
-  },
-  {
-   "id": "i31",
-   "date": "2027-01-02",
-   "slot": "Lunch",
-   "who": "Kids",
-   "serves": "Lily and Teddy",
-   "ingredient": "Sliced sourdough",
-   "amount": "50 g (about 1.3 slices)"
-  },
-  {
    "id": "i32",
    "date": "2027-01-02",
    "slot": "PM snack",
@@ -1191,96 +909,6 @@
    "serves": "Lily and Teddy",
    "ingredient": "Rolled oats",
    "amount": "30 g"
-  },
-  {
-   "id": "i34",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Free-range eggs",
-   "amount": "5 each"
-  },
-  {
-   "id": "i35",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "839 g"
-  },
-  {
-   "id": "i36",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Baby spinach",
-   "amount": "185 g"
-  },
-  {
-   "id": "i37",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Mushrooms",
-   "amount": "276 g"
-  },
-  {
-   "id": "i38",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Sliced sourdough",
-   "amount": "178 g (about 4.5 slices)"
-  },
-  {
-   "id": "i39",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Extra-virgin olive oil",
-   "amount": "26 g"
-  },
-  {
-   "id": "i40",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pears",
-   "amount": "248 g"
-  },
-  {
-   "id": "i41",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i42",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i43",
-   "date": "2027-01-03",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
   },
   {
    "id": "i44",
@@ -1356,33 +984,6 @@
    "amount": "38 g"
   },
   {
-   "id": "i59",
-   "date": "2027-01-03",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Apples",
-   "amount": "395 g"
-  },
-  {
-   "id": "i60",
-   "date": "2027-01-03",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "274 g"
-  },
-  {
-   "id": "i61",
-   "date": "2027-01-03",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Ground cinnamon",
-   "amount": "2 g"
-  },
-  {
    "id": "i62",
    "date": "2027-01-03",
    "slot": "AM snack",
@@ -1454,87 +1055,6 @@
    "serves": "Lily and Teddy",
    "ingredient": "Carrots",
    "amount": "90 g"
-  },
-  {
-   "id": "i70",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "737 g"
-  },
-  {
-   "id": "i71",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Rolled oats",
-   "amount": "98 g"
-  },
-  {
-   "id": "i72",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Apples",
-   "amount": "329 g"
-  },
-  {
-   "id": "i73",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Ground flaxseed",
-   "amount": "28 g"
-  },
-  {
-   "id": "i74",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "474 g"
-  },
-  {
-   "id": "i75",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pumpkin seeds",
-   "amount": "12 g"
-  },
-  {
-   "id": "i76",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i77",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i78",
-   "date": "2027-01-04",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
   },
   {
    "id": "i79",
@@ -1610,33 +1130,6 @@
    "amount": "29 g"
   },
   {
-   "id": "i94",
-   "date": "2027-01-04",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Kiwi",
-   "amount": "288 g"
-  },
-  {
-   "id": "i95",
-   "date": "2027-01-04",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Strawberries",
-   "amount": "349 g"
-  },
-  {
-   "id": "i96",
-   "date": "2027-01-04",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "289 g"
-  },
-  {
    "id": "i97",
    "date": "2027-01-04",
    "slot": "AM snack",
@@ -1708,96 +1201,6 @@
    "serves": "Lily and Teddy",
    "ingredient": "Sliced sourdough",
    "amount": "50 g (about 1.3 slices)"
-  },
-  {
-   "id": "i105",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain kefir",
-   "amount": "409 g"
-  },
-  {
-   "id": "i106",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "576 g"
-  },
-  {
-   "id": "i107",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Rolled oats",
-   "amount": "67 g"
-  },
-  {
-   "id": "i108",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pears",
-   "amount": "251 g"
-  },
-  {
-   "id": "i109",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Chia seeds",
-   "amount": "24 g"
-  },
-  {
-   "id": "i110",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Free-range eggs",
-   "amount": "5 each"
-  },
-  {
-   "id": "i111",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "223 g"
-  },
-  {
-   "id": "i112",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i113",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i114",
-   "date": "2027-01-05",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
   },
   {
    "id": "i115",
@@ -2061,96 +1464,6 @@
    "amount": "5 g"
   },
   {
-   "id": "i148",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Free-range eggs",
-   "amount": "5 each"
-  },
-  {
-   "id": "i149",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "760 g"
-  },
-  {
-   "id": "i150",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Sliced sourdough",
-   "amount": "201 g (about 5 slices)"
-  },
-  {
-   "id": "i151",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Tomatoes",
-   "amount": "336 g"
-  },
-  {
-   "id": "i152",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Arugula",
-   "amount": "125 g"
-  },
-  {
-   "id": "i153",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Avocados",
-   "amount": "145 g"
-  },
-  {
-   "id": "i154",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Extra-virgin olive oil",
-   "amount": "5 g"
-  },
-  {
-   "id": "i155",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i156",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i157",
-   "date": "2027-01-06",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
-  },
-  {
    "id": "i158",
    "date": "2027-01-06",
    "slot": "Lunch",
@@ -2213,33 +1526,6 @@
    "serves": "3 adults; kids’ lunch quantities are listed separately",
    "ingredient": "Extra-virgin olive oil",
    "amount": "25 g"
-  },
-  {
-   "id": "i173",
-   "date": "2027-01-06",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pears",
-   "amount": "392 g"
-  },
-  {
-   "id": "i174",
-   "date": "2027-01-06",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "284 g"
-  },
-  {
-   "id": "i175",
-   "date": "2027-01-06",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Ground cinnamon",
-   "amount": "2 g"
   },
   {
    "id": "i176",
@@ -2369,96 +1655,6 @@
    "amount": "75 g"
   },
   {
-   "id": "i190",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain kefir",
-   "amount": "419 g"
-  },
-  {
-   "id": "i191",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "651 g"
-  },
-  {
-   "id": "i192",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Rolled oats",
-   "amount": "85 g"
-  },
-  {
-   "id": "i193",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Raspberries",
-   "amount": "244 g"
-  },
-  {
-   "id": "i194",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Ground flaxseed",
-   "amount": "27 g"
-  },
-  {
-   "id": "i195",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "361 g"
-  },
-  {
-   "id": "i196",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pumpkin seeds",
-   "amount": "11 g"
-  },
-  {
-   "id": "i197",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i198",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i199",
-   "date": "2027-01-07",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
-  },
-  {
    "id": "i200",
    "date": "2027-01-07",
    "slot": "Lunch",
@@ -2532,24 +1728,6 @@
    "serves": "3 adults; kids’ lunch quantities are listed separately",
    "ingredient": "Extra-virgin olive oil",
    "amount": "44 g"
-  },
-  {
-   "id": "i216",
-   "date": "2027-01-07",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Strawberries",
-   "amount": "518 g"
-  },
-  {
-   "id": "i217",
-   "date": "2027-01-07",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "335 g"
   },
   {
    "id": "i218",
@@ -2680,96 +1858,6 @@
    "amount": "35 g"
   },
   {
-   "id": "i232",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "742 g"
-  },
-  {
-   "id": "i233",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Rolled oats",
-   "amount": "85 g"
-  },
-  {
-   "id": "i234",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Blueberries",
-   "amount": "268 g"
-  },
-  {
-   "id": "i235",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Bananas",
-   "amount": "155 g"
-  },
-  {
-   "id": "i236",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Chia seeds",
-   "amount": "29 g"
-  },
-  {
-   "id": "i237",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Liquid egg whites",
-   "amount": "425 g"
-  },
-  {
-   "id": "i238",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Pumpkin seeds",
-   "amount": "12 g"
-  },
-  {
-   "id": "i239",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
-   "amount": "1 serving"
-  },
-  {
-   "id": "i240",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "1% milk",
-   "amount": "4 fl oz"
-  },
-  {
-   "id": "i241",
-   "date": "2027-01-08",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "3 adults and 2 children; fortified cereal, milk and orange juice are for Mom",
-   "ingredient": "100% orange juice",
-   "amount": "4 fl oz"
-  },
-  {
    "id": "i242",
    "date": "2027-01-08",
    "slot": "Lunch",
@@ -2840,33 +1928,6 @@
    "serves": "3 adults; kids’ lunch quantities are listed separately",
    "ingredient": "Lemons",
    "amount": "48 g"
-  },
-  {
-   "id": "i259",
-   "date": "2027-01-08",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Plain Greek yogurt",
-   "amount": "255 g"
-  },
-  {
-   "id": "i260",
-   "date": "2027-01-08",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Raspberries",
-   "amount": "245 g"
-  },
-  {
-   "id": "i261",
-   "date": "2027-01-08",
-   "slot": "Dessert",
-   "who": "Family",
-   "serves": "3 adults and 2 children",
-   "ingredient": "Unsweetened cocoa",
-   "amount": "13 g"
   },
   {
    "id": "i262",
@@ -3493,15 +2554,6 @@
    "amount": "40 g"
   },
   {
-   "id": "i331",
-   "date": "2027-01-02",
-   "slot": "Breakfast",
-   "who": "Family",
-   "serves": "Taylor’s oat bowl",
-   "ingredient": "Raspberries",
-   "amount": "30 g"
-  },
-  {
    "id": "i332",
    "date": "2027-01-05",
    "slot": "Lunch",
@@ -3527,6 +2579,789 @@
    "serves": "3 adults and 2 children",
    "ingredient": "Hummus",
    "amount": "140 g"
+  },
+  {
+   "id": "i335",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "237 g (about 5.925 slices)"
+  },
+  {
+   "id": "i336",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "4 each"
+  },
+  {
+   "id": "i337",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "414 g"
+  },
+  {
+   "id": "i338",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "1% milk",
+   "amount": "3.3 fl oz"
+  },
+  {
+   "id": "i339",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Ground cinnamon",
+   "amount": "3 g"
+  },
+  {
+   "id": "i340",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Blueberries",
+   "amount": "212 g"
+  },
+  {
+   "id": "i341",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "179 g"
+  },
+  {
+   "id": "i342",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "348 g"
+  },
+  {
+   "id": "i343",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "2 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "16 g"
+  },
+  {
+   "id": "i344",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i345",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i346",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i347",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "9 each"
+  },
+  {
+   "id": "i348",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "402 g"
+  },
+  {
+   "id": "i349",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "215 g (about 5.375 slices)"
+  },
+  {
+   "id": "i350",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pears",
+   "amount": "468 g"
+  },
+  {
+   "id": "i351",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "415 g"
+  },
+  {
+   "id": "i352",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "19 g"
+  },
+  {
+   "id": "i353",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i354",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i355",
+   "date": "2027-01-03",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i356",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "1215 g"
+  },
+  {
+   "id": "i357",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Blueberries",
+   "amount": "341 g"
+  },
+  {
+   "id": "i358",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "356 g"
+  },
+  {
+   "id": "i359",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "41 g"
+  },
+  {
+   "id": "i360",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "47 g"
+  },
+  {
+   "id": "i361",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "55 g (about 1.375 slices)"
+  },
+  {
+   "id": "i362",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i363",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i364",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i365",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "9 each"
+  },
+  {
+   "id": "i366",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "425 g"
+  },
+  {
+   "id": "i367",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "215 g (about 5.375 slices)"
+  },
+  {
+   "id": "i368",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Strawberries",
+   "amount": "415 g"
+  },
+  {
+   "id": "i369",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "420 g"
+  },
+  {
+   "id": "i370",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "19 g"
+  },
+  {
+   "id": "i371",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i372",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i373",
+   "date": "2027-01-05",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i374",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "1247 g"
+  },
+  {
+   "id": "i375",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Kiwi",
+   "amount": "395 g"
+  },
+  {
+   "id": "i376",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Blueberries",
+   "amount": "392 g"
+  },
+  {
+   "id": "i377",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "49 g"
+  },
+  {
+   "id": "i378",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "54 g"
+  },
+  {
+   "id": "i379",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "55 g (about 1.375 slices)"
+  },
+  {
+   "id": "i380",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i381",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i382",
+   "date": "2027-01-06",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i383",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Free-range eggs",
+   "amount": "9 each"
+  },
+  {
+   "id": "i384",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Liquid egg whites",
+   "amount": "434 g"
+  },
+  {
+   "id": "i385",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "215 g (about 5.375 slices)"
+  },
+  {
+   "id": "i386",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "336 g"
+  },
+  {
+   "id": "i387",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "415 g"
+  },
+  {
+   "id": "i388",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "15 g"
+  },
+  {
+   "id": "i389",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Avocados",
+   "amount": "200 g"
+  },
+  {
+   "id": "i390",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i391",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i392",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i393",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "1252 g"
+  },
+  {
+   "id": "i394",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Raspberries",
+   "amount": "424 g"
+  },
+  {
+   "id": "i395",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Chia seeds",
+   "amount": "49 g"
+  },
+  {
+   "id": "i396",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Pumpkin seeds",
+   "amount": "49 g"
+  },
+  {
+   "id": "i397",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Sliced sourdough",
+   "amount": "60 g (about 1.5 slices)"
+  },
+  {
+   "id": "i398",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "Iron-fortified cereal (18 mg iron per serving)",
+   "amount": "1 serving"
+  },
+  {
+   "id": "i399",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "1% milk",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i400",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s cereal and juice",
+   "ingredient": "100% orange juice",
+   "amount": "4 fl oz"
+  },
+  {
+   "id": "i401",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Chickpeas, drained",
+   "amount": "220 g"
+  },
+  {
+   "id": "i402",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "205 g"
+  },
+  {
+   "id": "i403",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "365 g"
+  },
+  {
+   "id": "i404",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Sliced sourdough",
+   "amount": "130 g (about 3.25 slices)"
+  },
+  {
+   "id": "i405",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Cucumbers",
+   "amount": "180 g"
+  },
+  {
+   "id": "i406",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Tomatoes",
+   "amount": "195 g"
+  },
+  {
+   "id": "i407",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Feta",
+   "amount": "65 g"
+  },
+  {
+   "id": "i408",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Lemons",
+   "amount": "27 g"
+  },
+  {
+   "id": "i409",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "2 adults",
+   "ingredient": "Extra-virgin olive oil",
+   "amount": "21 g"
+  },
+  {
+   "id": "i410",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Chickpeas, drained",
+   "amount": "65 g"
+  },
+  {
+   "id": "i411",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Cannellini beans, drained",
+   "amount": "65 g"
+  },
+  {
+   "id": "i412",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "85 g"
+  },
+  {
+   "id": "i413",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Sliced sourdough",
+   "amount": "80 g (about 2 slices)"
+  },
+  {
+   "id": "i414",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Cucumbers",
+   "amount": "85 g"
+  },
+  {
+   "id": "i415",
+   "date": "2027-01-02",
+   "slot": "Lunch",
+   "who": "Kids",
+   "serves": "Lily and Teddy",
+   "ingredient": "Tomatoes",
+   "amount": "50 g"
+  },
+  {
+   "id": "i416",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s side",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "80 g"
+  },
+  {
+   "id": "i417",
+   "date": "2027-01-02",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Calvin’s side",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "110 g"
+  },
+  {
+   "id": "i418",
+   "date": "2027-01-04",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s side",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "20 g"
+  },
+  {
+   "id": "i419",
+   "date": "2027-01-05",
+   "slot": "Lunch",
+   "who": "Adults",
+   "serves": "Calvin’s side",
+   "ingredient": "Raspberries",
+   "amount": "65 g"
+  },
+  {
+   "id": "i420",
+   "date": "2027-01-07",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s side",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "10 g"
+  },
+  {
+   "id": "i421",
+   "date": "2027-01-08",
+   "slot": "Breakfast",
+   "who": "Family",
+   "serves": "Taylor’s side",
+   "ingredient": "Plain Greek yogurt",
+   "amount": "10 g"
   }
  ],
  "grocery": [
@@ -3550,7 +3385,7 @@
    "id": "g17",
    "section": "Bakery",
    "item": "Sliced sourdough",
-   "qty": "29 slices",
+   "qty": "47 slices",
    "note": "",
    "change": ""
   },
@@ -3566,7 +3401,7 @@
    "id": "g8",
    "section": "Dairy",
    "item": "1% milk",
-   "qty": "33.7 fl oz",
+   "qty": "37 fl oz",
    "note": "",
    "change": ""
   },
@@ -3598,15 +3433,7 @@
    "id": "g1",
    "section": "Dairy",
    "item": "Plain Greek yogurt",
-   "qty": "200 oz",
-   "note": "",
-   "change": ""
-  },
-  {
-   "id": "g48",
-   "section": "Dairy",
-   "item": "Plain kefir",
-   "qty": "828 g",
+   "qty": "233 oz",
    "note": "",
    "change": ""
   },
@@ -3686,7 +3513,7 @@
    "id": "g10",
    "section": "Meat, fish and eggs",
    "item": "Boneless skinless chicken breast",
-   "qty": "7.7 lb",
+   "qty": "6.7 lb",
    "note": "Raw purchase weight, estimated from cooked portions.",
    "change": ""
   },
@@ -3694,7 +3521,7 @@
    "id": "g26",
    "section": "Meat, fish and eggs",
    "item": "Free-range eggs",
-   "qty": "16 each",
+   "qty": "32 each",
    "note": "",
    "change": ""
   },
@@ -3710,7 +3537,7 @@
    "id": "g5",
    "section": "Meat, fish and eggs",
    "item": "Liquid egg whites",
-   "qty": "122 oz",
+   "qty": "60 oz",
    "note": "This covers all seven breakfasts. Subtract any carton you already have.",
    "change": ""
   },
@@ -3774,7 +3601,7 @@
    "id": "g29",
    "section": "Pantry",
    "item": "Cannellini beans, drained",
-   "qty": "3 cans",
+   "qty": "4 cans",
    "note": "Approx. 892 g drained needed. Choose no-salt-added when available.",
    "change": ""
   },
@@ -3782,7 +3609,7 @@
    "id": "g4",
    "section": "Pantry",
    "item": "Chia seeds",
-   "qty": "78 g",
+   "qty": "139 g",
    "note": "",
    "change": ""
   },
@@ -3806,7 +3633,7 @@
    "id": "g16",
    "section": "Pantry",
    "item": "Extra-virgin olive oil",
-   "qty": "461 g",
+   "qty": "492 g",
    "note": "",
    "change": ""
   },
@@ -3830,15 +3657,7 @@
    "id": "g37",
    "section": "Pantry",
    "item": "Ground cinnamon",
-   "qty": "4 g",
-   "note": "",
-   "change": ""
-  },
-  {
-   "id": "g40",
-   "section": "Pantry",
-   "item": "Ground flaxseed",
-   "qty": "55 g",
+   "qty": "3 g",
    "note": "",
    "change": ""
   },
@@ -3878,7 +3697,7 @@
    "id": "g6",
    "section": "Pantry",
    "item": "Pumpkin seeds",
-   "qty": "95 g",
+   "qty": "198 g",
    "note": "",
    "change": ""
   },
@@ -3894,7 +3713,7 @@
    "id": "g2",
    "section": "Pantry",
    "item": "Rolled oats",
-   "qty": "506 g",
+   "qty": "80 g",
    "note": "",
    "change": ""
   },
@@ -3903,14 +3722,6 @@
    "section": "Pantry",
    "item": "Teriyaki sauce",
    "qty": "195 g",
-   "note": "",
-   "change": ""
-  },
-  {
-   "id": "g57",
-   "section": "Pantry",
-   "item": "Unsweetened cocoa",
-   "qty": "13 g",
    "note": "",
    "change": ""
   },
@@ -3934,7 +3745,7 @@
    "id": "g36",
    "section": "Produce",
    "item": "Apples",
-   "qty": "824 g",
+   "qty": "100 g",
    "note": "",
    "change": ""
   },
@@ -3942,7 +3753,7 @@
    "id": "g14",
    "section": "Produce",
    "item": "Arugula",
-   "qty": "436 g",
+   "qty": "226 g",
    "note": "",
    "change": ""
   },
@@ -3958,7 +3769,7 @@
    "id": "g43",
    "section": "Produce",
    "item": "Avocados",
-   "qty": "711 g",
+   "qty": "766 g",
    "note": "",
    "change": ""
   },
@@ -3974,7 +3785,7 @@
    "id": "g27",
    "section": "Produce",
    "item": "Baby spinach",
-   "qty": "535 g",
+   "qty": "350 g",
    "note": "",
    "change": ""
   },
@@ -3982,7 +3793,7 @@
    "id": "g25",
    "section": "Produce",
    "item": "Bananas",
-   "qty": "535 g",
+   "qty": "380 g",
    "note": "",
    "change": ""
   },
@@ -3990,7 +3801,7 @@
    "id": "g3",
    "section": "Produce",
    "item": "Blueberries",
-   "qty": "549 g",
+   "qty": "1000 g",
    "note": "",
    "change": ""
   },
@@ -4006,7 +3817,7 @@
    "id": "g24",
    "section": "Produce",
    "item": "Carrots",
-   "qty": "958 g",
+   "qty": "888 g",
    "note": "",
    "change": ""
   },
@@ -4022,7 +3833,7 @@
    "id": "g12",
    "section": "Produce",
    "item": "Cucumbers",
-   "qty": "1294 g",
+   "qty": "1364 g",
    "note": "",
    "change": ""
   },
@@ -4046,7 +3857,7 @@
    "id": "g38",
    "section": "Produce",
    "item": "Kiwi",
-   "qty": "473 g",
+   "qty": "580 g",
    "note": "",
    "change": ""
   },
@@ -4067,18 +3878,10 @@
    "change": ""
   },
   {
-   "id": "g28",
-   "section": "Produce",
-   "item": "Mushrooms",
-   "qty": "276 g",
-   "note": "",
-   "change": ""
-  },
-  {
    "id": "g23",
    "section": "Produce",
    "item": "Pears",
-   "qty": "1383 g",
+   "qty": "960 g",
    "note": "",
    "change": ""
   },
@@ -4086,7 +3889,7 @@
    "id": "g22",
    "section": "Produce",
    "item": "Raspberries",
-   "qty": "858 g",
+   "qty": "1435 g",
    "note": "",
    "change": ""
   },
@@ -4126,7 +3929,7 @@
    "id": "g47",
    "section": "Produce",
    "item": "Strawberries",
-   "qty": "952 g",
+   "qty": "500 g",
    "note": "",
    "change": ""
   },
@@ -4142,7 +3945,7 @@
    "id": "g13",
    "section": "Produce",
    "item": "Tomatoes",
-   "qty": "1516 g",
+   "qty": "1215 g",
    "note": "",
    "change": ""
   },
@@ -4164,6 +3967,7 @@
    "covers": "January 4–6",
    "steps": [
     "Wash the cucumber, pears, berries and peppers. Portion lunchbox snacks from the packages you use for school.",
+    "Wash a few days of breakfast berries and keep sliced sourdough and plain Greek yogurt easy to reach.",
     "Check the pantry, fridge and freezer against the Groceries tab, including fortified cereal, canned beans, grains and the two pizza nights’ ingredients.",
     "Brown the beef for Monday’s lunch bowls while making Sunday’s cheeseburgers. Reserve the lunch portions separately before serving dinner."
    ]
@@ -4221,43 +4025,47 @@
   {
    "date": "2027-01-02",
    "person": "Mom",
-   "grams": 29,
+   "grams": 31,
    "sources": [
     {
-     "item": "Raspberries",
-     "grams": 6.2
+     "item": "Chickpeas, drained",
+     "grams": 5.8
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 5.4
     },
     {
      "item": "Broccoli",
      "grams": 5.1
     },
     {
-     "item": "Chickpeas, drained",
-     "grams": 4.5
-    },
-    {
      "item": "Iron-fortified cereal (18 mg iron per serving)",
      "grams": 3.9
     },
     {
-     "item": "Chia seeds",
-     "grams": 2.4
+     "item": "Raspberries",
+     "grams": 3.6
     },
     {
-     "item": "Rolled oats",
-     "grams": 2.0
+     "item": "Sliced sourdough",
+     "grams": 3.3
     },
     {
      "item": "Blueberries",
-     "grams": 1.7
+     "grams": 1.6
     },
     {
      "item": "Tomatoes",
-     "grams": 1.1
+     "grams": 1.0
     },
     {
-     "item": "Arugula",
-     "grams": 0.6
+     "item": "Ground cinnamon",
+     "grams": 0.5
+    },
+    {
+     "item": "White rice, cooked",
+     "grams": 0.4
     },
     {
      "item": "Cucumbers",
@@ -4265,73 +4073,65 @@
     },
     {
      "item": "Lemons",
-     "grams": 0.4
-    },
-    {
-     "item": "White rice, cooked",
-     "grams": 0.4
+     "grams": 0.3
     }
    ]
   },
   {
    "date": "2027-01-02",
    "person": "Dad",
-   "grams": 35,
+   "grams": 39,
    "sources": [
     {
      "item": "Chickpeas, drained",
-     "grams": 7.0
+     "grams": 8.3
+    },
+    {
+     "item": "Cannellini beans, drained",
+     "grams": 7.6
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 6.2
     },
     {
      "item": "Broccoli",
      "grams": 5.9
     },
     {
-     "item": "Rolled oats",
-     "grams": 5.6
-    },
-    {
      "item": "Raspberries",
-     "grams": 5.5
-    },
-    {
-     "item": "Chia seeds",
-     "grams": 4.1
+     "grams": 5.2
     },
     {
      "item": "Blueberries",
-     "grams": 2.4
+     "grams": 2.3
     },
     {
      "item": "Tomatoes",
-     "grams": 1.4
+     "grams": 1.3
     },
     {
      "item": "White rice, cooked",
      "grams": 0.8
     },
     {
-     "item": "Arugula",
-     "grams": 0.8
-    },
-    {
-     "item": "Pumpkin seeds",
-     "grams": 0.7
-    },
-    {
-     "item": "Lemons",
-     "grams": 0.6
+     "item": "Ground cinnamon",
+     "grams": 0.5
     },
     {
      "item": "Cucumbers",
-     "grams": 0.6
+     "grams": 0.5
+    },
+    {
+     "item": "Lemons",
+     "grams": 0.4
     }
    ]
   },
   {
    "date": "2027-01-03",
    "person": "Mom",
-   "grams": 29,
+   "grams": 28,
    "sources": [
     {
      "item": "Cannellini beans, drained",
@@ -4346,16 +4146,16 @@
      "grams": 3.8
     },
     {
-     "item": "Apples",
-     "grams": 2.4
+     "item": "Pears",
+     "grams": 3.7
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 3.5
     },
     {
      "item": "Farro, cooked",
      "grams": 2.3
-    },
-    {
-     "item": "Sliced sourdough",
-     "grams": 2.1
     },
     {
      "item": "Baby potatoes",
@@ -4366,28 +4166,12 @@
      "grams": 1.7
     },
     {
-     "item": "Pears",
-     "grams": 1.6
-    },
-    {
-     "item": "Baby spinach",
-     "grams": 1.0
-    },
-    {
      "item": "Pumpkin seeds",
-     "grams": 0.7
-    },
-    {
-     "item": "Mushrooms",
      "grams": 0.7
     },
     {
      "item": "Arugula",
      "grams": 0.6
-    },
-    {
-     "item": "Ground cinnamon",
-     "grams": 0.5
     },
     {
      "item": "Tomatoes",
@@ -4402,7 +4186,7 @@
   {
    "date": "2027-01-03",
    "person": "Dad",
-   "grams": 39,
+   "grams": 37,
    "sources": [
     {
      "item": "Cannellini beans, drained",
@@ -4413,20 +4197,16 @@
      "grams": 5.9
     },
     {
-     "item": "Green beans",
-     "grams": 4.5
+     "item": "Sliced sourdough",
+     "grams": 5.8
     },
     {
      "item": "Pears",
-     "grams": 3.6
+     "grams": 4.7
     },
     {
-     "item": "Sliced sourdough",
-     "grams": 3.0
-    },
-    {
-     "item": "Apples",
-     "grams": 2.9
+     "item": "Green beans",
+     "grams": 4.5
     },
     {
      "item": "Baby potatoes",
@@ -4437,10 +4217,6 @@
      "grams": 2.3
     },
     {
-     "item": "Baby spinach",
-     "grams": 1.4
-    },
-    {
      "item": "Pumpkin seeds",
      "grams": 1.2
     },
@@ -4449,16 +4225,8 @@
      "grams": 1.0
     },
     {
-     "item": "Mushrooms",
-     "grams": 0.9
-    },
-    {
      "item": "Tomatoes",
      "grams": 0.6
-    },
-    {
-     "item": "Ground cinnamon",
-     "grams": 0.5
     },
     {
      "item": "Lemons",
@@ -4469,11 +4237,15 @@
   {
    "date": "2027-01-04",
    "person": "Mom",
-   "grams": 36,
+   "grams": 39,
    "sources": [
     {
      "item": "Black beans, drained",
      "grams": 6.4
+    },
+    {
+     "item": "Raspberries",
+     "grams": 5.5
     },
     {
      "item": "Iron-fortified cereal (18 mg iron per serving)",
@@ -4484,15 +4256,19 @@
      "grams": 3.7
     },
     {
+     "item": "Chia seeds",
+     "grams": 3.4
+    },
+    {
      "item": "Turnips",
      "grams": 2.9
     },
     {
-     "item": "Kiwi",
-     "grams": 2.1
+     "item": "Blueberries",
+     "grams": 2.0
     },
     {
-     "item": "Apples",
+     "item": "Hummus",
      "grams": 1.8
     },
     {
@@ -4500,24 +4276,8 @@
      "grams": 1.8
     },
     {
-     "item": "Hummus",
-     "grams": 1.8
-    },
-    {
-     "item": "Strawberries",
-     "grams": 1.7
-    },
-    {
      "item": "Quinoa, cooked",
      "grams": 1.7
-    },
-    {
-     "item": "Ground flaxseed",
-     "grams": 1.6
-    },
-    {
-     "item": "Rolled oats",
-     "grams": 1.6
     },
     {
      "item": "Pita bread",
@@ -4534,6 +4294,10 @@
     {
      "item": "Lemons",
      "grams": 0.8
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.6
     },
     {
      "item": "Olives",
@@ -4548,19 +4312,23 @@
   {
    "date": "2027-01-04",
    "person": "Dad",
-   "grams": 51,
+   "grams": 52,
    "sources": [
+    {
+     "item": "Raspberries",
+     "grams": 8.4
+    },
     {
      "item": "Black beans, drained",
      "grams": 8.2
     },
     {
-     "item": "Rolled oats",
-     "grams": 5.6
-    },
-    {
      "item": "Avocados",
      "grams": 5.4
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 4.8
     },
     {
      "item": "Quinoa, cooked",
@@ -4571,16 +4339,8 @@
      "grams": 3.4
     },
     {
-     "item": "Ground flaxseed",
-     "grams": 3.3
-    },
-    {
-     "item": "Apples",
-     "grams": 3.1
-    },
-    {
-     "item": "Kiwi",
-     "grams": 2.9
+     "item": "Blueberries",
+     "grams": 2.8
     },
     {
      "item": "Hummus",
@@ -4595,12 +4355,16 @@
      "grams": 2.3
     },
     {
-     "item": "Strawberries",
-     "grams": 2.3
+     "item": "Sliced sourdough",
+     "grams": 1.6
     },
     {
      "item": "Tomatoes",
      "grams": 1.3
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 1.2
     },
     {
      "item": "Cucumbers",
@@ -4609,10 +4373,6 @@
     {
      "item": "Lemons",
      "grams": 1.0
-    },
-    {
-     "item": "Pumpkin seeds",
-     "grams": 0.7
     },
     {
      "item": "Olives",
@@ -4627,7 +4387,7 @@
   {
    "date": "2027-01-05",
    "person": "Mom",
-   "grams": 29,
+   "grams": 27,
    "sources": [
     {
      "item": "Raspberries",
@@ -4642,10 +4402,6 @@
      "grams": 3.6
     },
     {
-     "item": "Pears",
-     "grams": 3.4
-    },
-    {
      "item": "Hummus",
      "grams": 2.7
     },
@@ -4658,16 +4414,20 @@
      "grams": 2.4
     },
     {
-     "item": "Chia seeds",
+     "item": "Strawberries",
+     "grams": 2.0
+    },
+    {
+     "item": "Pears",
      "grams": 1.7
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 1.4
     },
     {
      "item": "Red cabbage",
      "grams": 1.3
-    },
-    {
-     "item": "Rolled oats",
-     "grams": 1.2
     },
     {
      "item": "Cucumbers",
@@ -4685,10 +4445,6 @@
    "grams": 34,
    "sources": [
     {
-     "item": "Pears",
-     "grams": 6.2
-    },
-    {
      "item": "Sweet potatoes",
      "grams": 5.9
     },
@@ -4697,16 +4453,24 @@
      "grams": 5.1
     },
     {
+     "item": "Raspberries",
+     "grams": 4.2
+    },
+    {
      "item": "Hummus",
      "grams": 4.2
     },
     {
-     "item": "Rolled oats",
-     "grams": 3.5
+     "item": "Strawberries",
+     "grams": 3.0
     },
     {
-     "item": "Chia seeds",
-     "grams": 3.4
+     "item": "Pears",
+     "grams": 2.9
+    },
+    {
+     "item": "Sliced sourdough",
+     "grams": 2.9
     },
     {
      "item": "Carrots",
@@ -4729,7 +4493,7 @@
   {
    "date": "2027-01-06",
    "person": "Mom",
-   "grams": 35,
+   "grams": 39,
    "sources": [
     {
      "item": "Sweet potatoes",
@@ -4744,6 +4508,10 @@
      "grams": 4.4
     },
     {
+     "item": "Chia seeds",
+     "grams": 4.1
+    },
+    {
      "item": "Iron-fortified cereal (18 mg iron per serving)",
      "grams": 3.9
     },
@@ -4752,12 +4520,12 @@
      "grams": 3.4
     },
     {
-     "item": "Pears",
-     "grams": 2.9
+     "item": "Kiwi",
+     "grams": 3.0
     },
     {
-     "item": "Avocados",
-     "grams": 2.0
+     "item": "Blueberries",
+     "grams": 2.3
     },
     {
      "item": "Quinoa, cooked",
@@ -4772,20 +4540,12 @@
      "grams": 1.9
     },
     {
-     "item": "Tomatoes",
-     "grams": 1.0
-    },
-    {
      "item": "Baby spinach",
      "grams": 1.0
     },
     {
-     "item": "Ground cinnamon",
-     "grams": 0.5
-    },
-    {
-     "item": "Arugula",
-     "grams": 0.5
+     "item": "Pumpkin seeds",
+     "grams": 0.7
     },
     {
      "item": "Lemons",
@@ -4796,11 +4556,15 @@
   {
    "date": "2027-01-06",
    "person": "Dad",
-   "grams": 39,
+   "grams": 44,
    "sources": [
     {
      "item": "Cannellini beans, drained",
      "grams": 6.3
+    },
+    {
+     "item": "Chia seeds",
+     "grams": 5.8
     },
     {
      "item": "Broccoli",
@@ -4811,16 +4575,16 @@
      "grams": 4.5
     },
     {
-     "item": "Avocados",
-     "grams": 4.4
-    },
-    {
-     "item": "Pears",
-     "grams": 4.0
-    },
-    {
      "item": "Quinoa, cooked",
      "grams": 3.9
+    },
+    {
+     "item": "Kiwi",
+     "grams": 3.9
+    },
+    {
+     "item": "Blueberries",
+     "grams": 3.4
     },
     {
      "item": "Cooked beets",
@@ -4831,11 +4595,15 @@
      "grams": 2.7
     },
     {
+     "item": "Sliced sourdough",
+     "grams": 1.6
+    },
+    {
      "item": "Baby spinach",
      "grams": 1.5
     },
     {
-     "item": "Tomatoes",
+     "item": "Pumpkin seeds",
      "grams": 1.3
     },
     {
@@ -4843,16 +4611,8 @@
      "grams": 0.8
     },
     {
-     "item": "Arugula",
-     "grams": 0.7
-    },
-    {
      "item": "Lemons",
      "grams": 0.6
-    },
-    {
-     "item": "Ground cinnamon",
-     "grams": 0.5
     }
    ]
   },
@@ -4871,19 +4631,15 @@
     },
     {
      "item": "Raspberries",
-     "grams": 3.9
+     "grams": 5.5
+    },
+    {
+     "item": "Avocados",
+     "grams": 5.4
     },
     {
      "item": "Iron-fortified cereal (18 mg iron per serving)",
      "grams": 3.9
-    },
-    {
-     "item": "Strawberries",
-     "grams": 2.6
-    },
-    {
-     "item": "Avocados",
-     "grams": 2.3
     },
     {
      "item": "Red bell peppers",
@@ -4894,16 +4650,12 @@
      "grams": 2.0
     },
     {
-     "item": "Ground flaxseed",
-     "grams": 1.6
-    },
-    {
      "item": "Homemade flour tortillas",
      "grams": 1.6
     },
     {
-     "item": "Rolled oats",
-     "grams": 1.5
+     "item": "Sliced sourdough",
+     "grams": 1.4
     },
     {
      "item": "Baby spinach",
@@ -4926,11 +4678,15 @@
   {
    "date": "2027-01-07",
    "person": "Dad",
-   "grams": 56,
+   "grams": 55,
    "sources": [
     {
      "item": "Pinto beans, cooked",
      "grams": 12.2
+    },
+    {
+     "item": "Avocados",
+     "grams": 9.0
     },
     {
      "item": "Lentils, cooked",
@@ -4938,31 +4694,19 @@
     },
     {
      "item": "Raspberries",
-     "grams": 5.5
-    },
-    {
-     "item": "Rolled oats",
-     "grams": 4.5
+     "grams": 7.2
     },
     {
      "item": "Farro, cooked",
      "grams": 4.4
     },
     {
-     "item": "Avocados",
-     "grams": 3.7
-    },
-    {
-     "item": "Strawberries",
-     "grams": 3.2
-    },
-    {
      "item": "Homemade flour tortillas",
      "grams": 3.1
     },
     {
-     "item": "Ground flaxseed",
-     "grams": 3.0
+     "item": "Sliced sourdough",
+     "grams": 2.9
     },
     {
      "item": "Red bell peppers",
@@ -4981,10 +4725,6 @@
      "grams": 0.9
     },
     {
-     "item": "Pumpkin seeds",
-     "grams": 0.7
-    },
-    {
      "item": "Lemons",
      "grams": 0.4
     },
@@ -4997,18 +4737,22 @@
   {
    "date": "2027-01-08",
    "person": "Mom",
-   "grams": 33,
+   "grams": 34,
    "sources": [
+    {
+     "item": "Raspberries",
+     "grams": 6.8
+    },
     {
      "item": "Chickpeas, drained",
      "grams": 6.4
     },
     {
-     "item": "Iron-fortified cereal (18 mg iron per serving)",
-     "grams": 3.9
+     "item": "Chia seeds",
+     "grams": 4.1
     },
     {
-     "item": "Raspberries",
+     "item": "Iron-fortified cereal (18 mg iron per serving)",
      "grams": 3.9
     },
     {
@@ -5016,20 +4760,8 @@
      "grams": 3.0
     },
     {
-     "item": "Chia seeds",
-     "grams": 2.4
-    },
-    {
      "item": "Pizza dough (bread flour; on hand)",
      "grams": 1.8
-    },
-    {
-     "item": "Blueberries",
-     "grams": 1.6
-    },
-    {
-     "item": "Rolled oats",
-     "grams": 1.5
     },
     {
      "item": "Red cabbage",
@@ -5040,24 +4772,24 @@
      "grams": 1.5
     },
     {
-     "item": "Unsweetened cocoa",
+     "item": "Tomatoes",
      "grams": 1.0
     },
     {
-     "item": "Tomatoes",
-     "grams": 1.0
+     "item": "Sliced sourdough",
+     "grams": 0.9
     },
     {
      "item": "Pizza sauce",
      "grams": 0.8
     },
     {
-     "item": "Bananas",
-     "grams": 0.8
-    },
-    {
      "item": "Lemons",
      "grams": 0.7
+    },
+    {
+     "item": "Pumpkin seeds",
+     "grams": 0.6
     },
     {
      "item": "Arugula",
@@ -5072,35 +4804,31 @@
   {
    "date": "2027-01-08",
    "person": "Dad",
-   "grams": 45,
+   "grams": 46,
    "sources": [
+    {
+     "item": "Raspberries",
+     "grams": 9.4
+    },
     {
      "item": "Chickpeas, drained",
      "grams": 9.0
     },
     {
-     "item": "Raspberries",
-     "grams": 5.2
+     "item": "Chia seeds",
+     "grams": 5.8
     },
     {
      "item": "Avocados",
      "grams": 5.0
     },
     {
-     "item": "Rolled oats",
-     "grams": 4.5
-    },
-    {
-     "item": "Chia seeds",
-     "grams": 3.4
+     "item": "Sliced sourdough",
+     "grams": 3.9
     },
     {
      "item": "Pizza dough (bread flour; on hand)",
      "grams": 3.0
-    },
-    {
-     "item": "Blueberries",
-     "grams": 2.3
     },
     {
      "item": "Red cabbage",
@@ -5111,11 +4839,7 @@
      "grams": 2.0
     },
     {
-     "item": "Bananas",
-     "grams": 1.9
-    },
-    {
-     "item": "Unsweetened cocoa",
+     "item": "Pumpkin seeds",
      "grams": 1.3
     },
     {
@@ -5131,10 +4855,6 @@
      "grams": 1.0
     },
     {
-     "item": "Pumpkin seeds",
-     "grams": 0.7
-    },
-    {
      "item": "Arugula",
      "grams": 0.7
     },
@@ -5148,9 +4868,9 @@
  "meal_notes": {
   "dinner_before_week": "Friday, January 1 · Homemade pizza night. Use the bread flour, cheese, pizza sauce, mini pepperoni and mozzarella already on hand.",
   "morning": "Taylor · Hot lemon water and marshmallow root tea, one scoop Coconut Cult, and a turmeric-ginger shot. Calvin · Turmeric-ginger shot. Use the label and the amount served when logging the shot and Coconut Cult.",
-  "nutrition": "Estimates use the listed portions and generic nutrition values. Dinner includes the planned dessert. Use your product labels to account for the morning shots and Coconut Cult separately.",
+  "nutrition": "Estimates use the listed portions and generic nutrition values. Tuesday’s dinner includes a slice of birthday cake. Use your product labels to account for the morning shots and Coconut Cult separately.",
   "dates": "Grandma joins at Saturday dinner and stays through January 12 afternoon. Lily’s lunches are at home January 2–4 and packed for school starting Tuesday, January 5.",
-  "plants": "The plan rotates beans and lentils, oats, seeds, berries, greens and other vegetables across the week. Plant fiber totals are estimated from your measured portions.",
+  "plants": "The plan rotates beans and lentils, berries, greens, other vegetables, chia and pumpkin seeds. Plant fiber totals are estimated from measured portions.",
   "nutrition_source": "Generic values based on USDA FoodData Central averages."
  }
 }
