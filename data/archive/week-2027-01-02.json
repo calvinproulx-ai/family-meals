@@ -1,5 +1,5 @@
 {
- "version": "2027.01.02.3",
+ "version": "2027.01.02.4",
  "week_start": "2027-01-02",
  "title": "January 2–8, 2027 · Family meal plan",
  "iron_target": 18,
@@ -222,7 +222,7 @@
    "day": "Sun",
    "who": "Family",
    "slot": "Dinner",
-   "meal": "Sourdough cheeseburgers with crispy baby potatoes and green beans · Griddle simple beef patties, melt cheddar and serve on sourdough toast with tomato. Roast the potatoes and steam the green beans. Cook and separately pack the extra ground beef for Monday lunch.",
+   "meal": "Cheeseburgers · Griddle simple beef patties, melt cheddar and serve on sourdough toast with tomato. Serve with crispy baby potatoes and steamed green beans. Cook and separately pack the extra ground beef for Monday lunch.",
    "portions": {
     "Mom": "Lean ground beef 135 g cooked · Sliced sourdough 70 g · Shredded cheddar 17 g · Baby potatoes 95 g · Green beans 120 g · Tomatoes 40 g · Extra-virgin olive oil 5 g",
     "Dad": "Lean ground beef 185 g cooked · Sliced sourdough 100 g · Shredded cheddar 24 g · Baby potatoes 155 g · Green beans 140 g · Tomatoes 50 g · Extra-virgin olive oil 11 g"
@@ -343,25 +343,25 @@
    "day": "Mon",
    "who": "Family",
    "slot": "Dinner",
-   "meal": "Lemon chicken with roasted turnips, cucumber Greek salad and warm pita · Roast turnips and serve lemon chicken with warm pita. Toss cucumber, tomatoes, red onion, feta and olives with olive oil and lemon. Serve the kids’ cucumber and pita on the side.",
+   "meal": "Lemon chicken with roasted turnips, cucumber Greek salad and warm pita with hummus · Roast turnips and serve lemon chicken with warm pita. Toss cucumber, tomatoes, red onion, feta and olives with olive oil and lemon. Serve the kids’ cucumber, pita and hummus on the side.",
    "portions": {
-    "Mom": "Boneless skinless chicken breast 130 g cooked · Turnips 145 g · Cucumbers 85 g · Tomatoes 80 g · Red onion 20 g · Feta 20 g · Olives 12 g · Pita bread 60 g · Extra-virgin olive oil 9 g · Lemons 15 g · Garlic 4 g",
-    "Dad": "Boneless skinless chicken breast 185 g cooked · Turnips 170 g · Cucumbers 120 g · Tomatoes 110 g · Red onion 30 g · Feta 30 g · Olives 20 g · Pita bread 105 g · Extra-virgin olive oil 17 g · Lemons 20 g · Garlic 5 g"
+    "Mom": "Boneless skinless chicken breast 130 g cooked · Turnips 145 g · Cucumbers 85 g · Tomatoes 80 g · Red onion 20 g · Feta 20 g · Olives 12 g · Pita bread 60 g · Extra-virgin olive oil 9 g · Lemons 15 g · Garlic 4 g · Hummus 30 g",
+    "Dad": "Boneless skinless chicken breast 185 g cooked · Turnips 170 g · Cucumbers 120 g · Tomatoes 110 g · Red onion 30 g · Feta 30 g · Olives 20 g · Pita bread 105 g · Extra-virgin olive oil 17 g · Lemons 20 g · Garlic 5 g · Hummus 45 g"
    },
    "nutrition": {
     "Mom": {
-     "kcal": 724,
-     "protein": 59,
-     "carbs": 72,
-     "fat": 23,
-     "fiber": 11
+     "kcal": 774,
+     "protein": 61,
+     "carbs": 76,
+     "fat": 26,
+     "fiber": 13
     },
     "Dad": {
-     "kcal": 1128,
-     "protein": 88,
-     "carbs": 111,
-     "fat": 38,
-     "fiber": 15
+     "kcal": 1203,
+     "protein": 92,
+     "carbs": 117,
+     "fat": 42,
+     "fiber": 18
     }
    }
   },
@@ -585,7 +585,7 @@
    "day": "Wed",
    "who": "Family",
    "slot": "Dinner",
-   "meal": "Teriyaki chicken with broccoli, sweet potato noodles and white rice · Steam the broccoli and toss the chicken with teriyaki, carrots and edamame. Serve spiralized sweet potato noodles for Taylor and white rice for the kids and other adults.",
+   "meal": "Teriyaki chicken with broccoli, sweet potato noodles and white rice · Steam the broccoli and toss the chicken with teriyaki, carrots and edamame. Serve sweet potato noodles for Taylor and white rice for the kids and other adults.",
    "portions": {
     "Mom": "Boneless skinless chicken breast 130 g cooked · Sweet potatoes 145 g · Shelled edamame 65 g · Broccoli 135 g · Carrots 70 g · Extra-virgin olive oil 8 g · Teriyaki sauce 24 g",
     "Dad": "Boneless skinless chicken breast 172 g cooked · White rice, cooked 205 g cooked · Shelled edamame 87 g · Broccoli 155 g · Carrots 95 g · Extra-virgin olive oil 13 g · Teriyaki sauce 33 g"
@@ -3518,6 +3518,15 @@
    "serves": "Taylor’s lunch side",
    "ingredient": "Raspberries",
    "amount": "75 g"
+  },
+  {
+   "id": "i334",
+   "date": "2027-01-04",
+   "slot": "Dinner",
+   "who": "Family",
+   "serves": "3 adults and 2 children",
+   "ingredient": "Hummus",
+   "amount": "140 g"
   }
  ],
  "grocery": [
@@ -3581,7 +3590,7 @@
    "id": "g39",
    "section": "Dairy",
    "item": "Hummus",
-   "qty": "324 g",
+   "qty": "464 g",
    "note": "",
    "change": ""
   },
@@ -4460,7 +4469,7 @@
   {
    "date": "2027-01-04",
    "person": "Mom",
-   "grams": 34,
+   "grams": 36,
    "sources": [
     {
      "item": "Black beans, drained",
@@ -4488,6 +4497,10 @@
     },
     {
      "item": "Red bell peppers",
+     "grams": 1.8
+    },
+    {
+     "item": "Hummus",
      "grams": 1.8
     },
     {
@@ -4535,7 +4548,7 @@
   {
    "date": "2027-01-04",
    "person": "Dad",
-   "grams": 48,
+   "grams": 51,
    "sources": [
     {
      "item": "Black beans, drained",
@@ -4568,6 +4581,10 @@
     {
      "item": "Kiwi",
      "grams": 2.9
+    },
+    {
+     "item": "Hummus",
+     "grams": 2.7
     },
     {
      "item": "Red bell peppers",
